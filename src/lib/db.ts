@@ -71,6 +71,41 @@ async function getPglite(): Promise<PGlite> {
   return state.pglite;
 }
 
+function prepareConnectionConfig(rawUrl: string): {
+  connectionString: string;
+  useSsl: boolean;
+} {
+  let connectionString = rawUrl;
+  let useSsl =
+    rawUrl.includes('supabase') ||
+    rawUrl.includes('sslmode=require') ||
+    rawUrl.includes('sslmode=verify') ||
+    process.env.NODE_ENV === 'production';
+
+  try {
+    const parsed = new URL(rawUrl);
+    const isLocalHost =
+      parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1';
+    if (!isLocalHost) {
+      useSsl = true;
+    } else if (parsed.searchParams.get('sslmode') === 'disable') {
+      useSsl = false;
+    }
+    // Strip sslmode/ssl* query params so pg-connection-string does not override ssl.rejectUnauthorized = false
+    parsed.searchParams.delete('sslmode');
+    parsed.searchParams.delete('sslcert');
+    parsed.searchParams.delete('sslkey');
+    parsed.searchParams.delete('sslrootcert');
+    connectionString = parsed.toString();
+  } catch {
+    connectionString = rawUrl
+      .replace(/([?&])(sslmode|sslcert|sslkey|sslrootcert)=[^&]*&?/gi, '$1')
+      .replace(/[?&]$/, '');
+  }
+
+  return { connectionString, useSsl };
+}
+
 function getPool(): Pool {
   const state = getGlobalState();
   if (!state.pgPool) {
@@ -78,15 +113,11 @@ function getPool(): Pool {
     if (!dbUrl) {
       throw new Error('DATABASE_URL is not configured.');
     }
+    const { connectionString, useSsl } = prepareConnectionConfig(dbUrl);
     state.pgPool = new Pool({
-      connectionString: dbUrl,
-      max: 15,
-      ssl:
-        dbUrl.includes('supabase') ||
-        dbUrl.includes('sslmode=require') ||
-        process.env.NODE_ENV === 'production'
-          ? { rejectUnauthorized: false }
-          : undefined,
+      connectionString,
+      max: process.env.VERCEL === '1' ? 5 : 15,
+      ssl: useSsl ? { rejectUnauthorized: false } : undefined,
     });
   }
   return state.pgPool;
@@ -108,7 +139,10 @@ async function ensureSchemaInitialized(): Promise<void> {
         await db.exec(schemaSql);
         await db.exec('ALTER TABLE room_players ADD COLUMN IF NOT EXISTS auction_set TEXT');
       }
-    })();
+    })().catch((err) => {
+      state.initPromise = undefined;
+      throw err;
+    });
   }
   return state.initPromise;
 }
