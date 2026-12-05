@@ -30,8 +30,15 @@ function getGlobalState(): GlobalDbState {
   return globalForDb.__iplAuctionDb;
 }
 
+function getDatabaseUrl(): string | null {
+  const raw = process.env.DATABASE_URL?.trim();
+  if (!raw) return null;
+  const unquoted = raw.replace(/^["'](.*)["']$/, '$1').trim();
+  return unquoted.length > 0 ? unquoted : null;
+}
+
 function isRemotePostgres(): boolean {
-  return Boolean(process.env.DATABASE_URL && process.env.DATABASE_URL.trim().length > 0);
+  return getDatabaseUrl() !== null;
 }
 
 async function getPglite(): Promise<PGlite> {
@@ -39,6 +46,10 @@ async function getPglite(): Promise<PGlite> {
   if (!state.pglite) {
     if (process.env.NODE_ENV === 'test' || process.env.PGLITE_MEMORY === '1') {
       state.pglite = new PGlite('memory://');
+    } else if (process.env.VERCEL === '1') {
+      throw new Error(
+        'DATABASE_URL is not configured in Vercel Environment Variables. Add your Supabase PostgreSQL connection string in Vercel -> Settings -> Environment Variables and redeploy.'
+      );
     } else {
       const dataDir = path.resolve(process.cwd(), '.data', 'pglite');
       fs.mkdirSync(dataDir, { recursive: true });
@@ -52,12 +63,16 @@ async function getPglite(): Promise<PGlite> {
 function getPool(): Pool {
   const state = getGlobalState();
   if (!state.pgPool) {
+    const dbUrl = getDatabaseUrl();
+    if (!dbUrl) {
+      throw new Error('DATABASE_URL is not configured.');
+    }
     state.pgPool = new Pool({
-      connectionString: process.env.DATABASE_URL,
+      connectionString: dbUrl,
       max: 15,
       ssl:
-        process.env.DATABASE_URL?.includes('supabase') ||
-        process.env.DATABASE_URL?.includes('sslmode=require') ||
+        dbUrl.includes('supabase') ||
+        dbUrl.includes('sslmode=require') ||
         process.env.NODE_ENV === 'production'
           ? { rejectUnauthorized: false }
           : undefined,

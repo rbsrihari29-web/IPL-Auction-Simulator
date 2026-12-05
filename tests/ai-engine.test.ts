@@ -42,6 +42,7 @@ function makePlayer(overrides: Partial<RoomPlayerDTO> = {}): RoomPlayerDTO {
     basePriceLakhs: 150,
     isCapped: true,
     isMarquee: false,
+    auctionSet: null,
     previousFranchiseId: 'KKR',
     previousFranchiseCode: 'KKR',
     queueOrder: 1,
