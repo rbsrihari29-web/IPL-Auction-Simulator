@@ -14,26 +14,42 @@ function getListenersMap(): Map<string, Set<Listener>> {
   return globalForBus.__iplRoomListeners;
 }
 
+function cleanEnv(val: string | undefined): string | undefined {
+  const trimmed = val?.trim().replace(/^["'](.*)["']$/, '$1').trim();
+  return trimmed && trimmed.length > 0 ? trimmed : undefined;
+}
+
 function getSupabaseUrl(): string | undefined {
-  return (process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL)?.trim();
+  const raw = cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_URL) || cleanEnv(process.env.SUPABASE_URL);
+  if (!raw) return undefined;
+  try {
+    const parsed = new URL(raw);
+    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+      return parsed.toString().replace(/\/$/, '');
+    }
+  } catch {
+    return undefined;
+  }
+  return undefined;
 }
 
 export function isSupabaseRealtimeEnabled(): boolean {
   return Boolean(
     getSupabaseUrl() &&
-      (process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.SUPABASE_ANON_KEY) &&
-      process.env.SUPABASE_SERVICE_ROLE_KEY
+      (cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) || cleanEnv(process.env.SUPABASE_ANON_KEY)) &&
+      cleanEnv(process.env.SUPABASE_SERVICE_ROLE_KEY)
   );
 }
 
 function getSupabaseAdmin(): SupabaseClient | null {
   if (!isSupabaseRealtimeEnabled()) return null;
   if (!globalForBus.__supabaseAdmin) {
-    globalForBus.__supabaseAdmin = createClient(
-      getSupabaseUrl()!,
-      process.env.SUPABASE_SERVICE_ROLE_KEY!.trim(),
-      { auth: { persistSession: false } }
-    );
+    const url = getSupabaseUrl();
+    const key = cleanEnv(process.env.SUPABASE_SERVICE_ROLE_KEY);
+    if (!url || !key) return null;
+    globalForBus.__supabaseAdmin = createClient(url, key, {
+      auth: { persistSession: false },
+    });
   }
   return globalForBus.__supabaseAdmin;
 }

@@ -96,32 +96,48 @@ export default function RoomPage({
 
     // Optional Supabase Realtime subscription in production
     let cleanupSupabase: (() => void) | undefined;
-    const sbUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const sbKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-    if (sbUrl && sbKey) {
-      const client = createClient(sbUrl, sbKey);
-      const channel = client.channel(`room:${roomCode}`);
-      channel
-        .on('broadcast', { event: 'room_update' }, (msg) => {
-          const payload = msg.payload as { message?: string; deleted?: boolean };
-          if (payload?.deleted) {
-            setError('This room was closed by the admin.');
-            return;
-          }
-          if (payload?.message) setStatusBanner(payload.message);
-          void fetchLatestSnapshot();
-        })
-        .subscribe();
-      cleanupSupabase = () => {
-        void client.removeChannel(channel);
-      };
+    let supabaseActive = false;
+    const rawSbUrl = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim().replace(/^["'](.*)["']$/, '$1').trim();
+    const rawSbKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY?.trim().replace(/^["'](.*)["']$/, '$1').trim();
+    if (rawSbUrl && rawSbKey) {
+      try {
+        const parsed = new URL(rawSbUrl);
+        if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+          const client = createClient(parsed.toString().replace(/\/$/, ''), rawSbKey);
+          const channel = client.channel(`room:${roomCode}`);
+          channel
+            .on('broadcast', { event: 'room_update' }, (msg) => {
+              const payload = msg.payload as { message?: string; deleted?: boolean };
+              if (payload?.deleted) {
+                setError('This room was closed by the admin.');
+                return;
+              }
+              if (payload?.message) setStatusBanner(payload.message);
+              void fetchLatestSnapshot();
+            })
+            .subscribe();
+          cleanupSupabase = () => {
+            void client.removeChannel(channel);
+          };
+          supabaseActive = true;
+        } else {
+          console.warn('Ignoring invalid NEXT_PUBLIC_SUPABASE_URL protocol:', parsed.protocol);
+        }
+      } catch (err) {
+        console.warn('Supabase Realtime disabled due to invalid client URL:', err);
+      }
     }
 
-    // Periodic heartbeat + state reconciliation (handles disconnects cleanly)
+    // Periodic heartbeat + state reconciliation (handles disconnects & Vercel SSE limits cleanly)
+    const pollIntervalMs = supabaseActive ? 10_000 : 2_000;
+    let tickCount = 0;
     const hb = setInterval(() => {
-      void fetch(`/api/rooms/${roomCode}/heartbeat`, { method: 'POST' }).catch(() => {});
+      tickCount++;
+      if (supabaseActive || tickCount % 5 === 0) {
+        void fetch(`/api/rooms/${roomCode}/heartbeat`, { method: 'POST' }).catch(() => {});
+      }
       void fetchLatestSnapshot();
-    }, 10_000);
+    }, pollIntervalMs);
 
     return () => {
       es.close();
