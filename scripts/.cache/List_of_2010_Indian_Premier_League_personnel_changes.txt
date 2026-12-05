@@ -1,0 +1,73 @@
+{{short description|none}}
+{{Use dmy dates|date=July 2022}}
+{{Use Indian English|date=July 2022}}
+This is a list of all personnel changes for the [[2010 Indian Premier League]] (IPL).
+
+==Auction==
+The player auction was held on 19 January 2010 in [[Mumbai]], India. 97 players from cricket-playing countries other than India registered for the auction. The list of players was then shortlisted by the franchises to 66 players.<ref name=list>{{cite web|url=http://www.cricinfo.com/ipl2010/content/story/444446.html |title=66 overseas players in final IPL auction list |date=16 January 2010 |work=ESPNcricinfo |access-date=21 January 2010 |archiveurl=https://web.archive.org/web/20100119070039/http://www.cricinfo.com/ipl2010/content/story/444446.html |archivedate=19 January 2010 |url-status=live }}</ref><ref>{{cite web|url=https://shortofalength.wordpress.com/2010/01/19/2010-ipl-auction-results/|title=2010 IPL Auction Results|publisher=Short Of a Length|date=19 January 2010|access-date=23 March 2010}}</ref>
+
+===Sold players===
+{|class="wikitable sortable"
+!Player
+!Franchise
+!Sold price (USD)
+!Base price (USD)
+|-
+|{{sortname|1=Shane|2=Bond}}<sup>†</sup> || [[Kolkata Knight Riders]] || align="right"|750,000 || align="right"| 100,000
+|-
+|{{sortname|1=Kieron|2=Pollard}}<sup>†</sup> || [[Mumbai Indians]]|| align="right"|750,000 || align="right"| 200,000
+|-
+|{{sortname|1=Kemar|2=Roach}} || [[Deccan Chargers]] || align="right"|720,000 || align="right"| 100,000
+|-
+| {{sortname|1=Wayne|2=Parnell}} || [[Delhi Daredevils]] || align="right"|610,000 || align="right"| 200,000
+|-
+|{{sortname|1=Mohammad|2=Kaif}} || [[Kings XI Punjab]] || align="right"|250,000 || align="right"| 100,000
+|-
+|{{sortname|1=Eoin|2=Morgan}} || [[Royal Challengers Bangalore]] || align="right"|220,000 || align="right"| 200,000
+|-
+| {{sortname|1=Damien|2=Martyn}} || [[Rajasthan Royals]] || align="right"|100,000 || align="right"| 100,000
+|-
+|{{sortname|1=Justin|2=Kemp}} || [[Chennai Super Kings]] || align="right"|100,000 || align="right"| 100,000
+|-
+|{{sortname|1=Thissara|2=Perera}} || [[Chennai Super Kings]] || align="right"|50,000 || align="right"| 50,000
+|-
+|{{sortname|1=Adam|2=Voges}} || [[Rajasthan Royals]] || align="right"|50,000 || align="right"| 50,000
+|-
+| {{sortname|1=Yusuf|2=Abdulla}} || [[Kings XI Punjab]] || align="right"|50,000 || align="right"| 50,000
+|}
+<sup>†</sup> In the tiebreakers, Kolkata Knight Riders bid $1,300,000 for Shane Bond and Mumbai Indians bid $2,750,000 for Kieron Pollard. The players' take was capped at $750,000 each by the IPL auction rules, with the rest going to IPL kitty.<ref>{{cite web|url=http://www.iplpulse.com/ipl/kieron-pollard-most-expensive-ipl-player/|title=2010 IPL Auction|date=19 January 2010|access-date=3 April 2010| archiveurl= https://web.archive.org/web/20100412080903/http://www.iplpulse.com/ipl/kieron-pollard-most-expensive-ipl-player/| archivedate= 12 April 2010 | url-status= live}}</ref>
+
+==Under-19 players==
+Three Indian under-19 players, priced at {{INR}}800,000, were eligible to play in the competition and they were chosen by a draft system.{{citation needed|date=July 2022}}
+
+{| class="wikitable"
+! Player !! Team
+|-
+|[[Harmeet Singh (cricketer born 1987)|Harmeet Singh]] || [[Deccan Chargers]]
+|-
+|[[Harshal Patel]] || [[Mumbai Indians]]
+|}
+
+==Trades==
+The trade window was open from 15 December 2009, to 5 January 2010.<ref>{{cite news |url=https://timesofindia.indiatimes.com/sports/cricket/top-stories/IPL-3-to-start-on-March-12-in-Hyderabad/articleshow/4882127.cms |archive-url=https://web.archive.org/web/20130506114657/http://articles.timesofindia.indiatimes.com/2009-08-11/top-stories/28156697_1_ipl-chairman-lalit-modi-ipl-ii-deccan-chargers |url-status=live |archive-date=2013-05-06 |date=2009-08-11 |newspaper=[[The Times of India]] |title=IPL 3 to start on March 12 in Hyderabad |access-date=2013-09-06}}</ref>
+
+{|class="wikitable" style="text-align:center"
+! Date !! colspan=2 | Trade !! Ref
+|-
+|5 January 2010
+|align=left valign=top| To [[Delhi Daredevils]]<hr>
+* [[Moisés Henriques]]
+|align=left valign=top| To [[Kolkata Knight Riders]]<hr>
+* [[Owais Shah]]
+*[[Manoj Tiwary (cricketer)|Manoj Tiwary]]
+| <ref>{{cite news |url=http://www.thesportscampus.com/201001053297/domestic-t20/ipl-trading-window |archive-url=https://web.archive.org/web/20100119060218/http://www.thesportscampus.com/201001053297/domestic-t20/ipl-trading-window |url-status=dead |archive-date=2010-01-19 |title=Final day of IPL trade window sees KKR - Delhi Daredevils make big swap |date=2010-01-05 |publisher=The Sports Campus |access-date=2012-05-21 }}</ref><ref>{{cite news |url=http://www.espncricinfo.com/page2/content/story/442502.html |title=Little activity in IPL transfer window |first=Nagraj |last=Gollapudi |date=2010-01-05 |publisher=ESPN |work=ESPNcricinfo |access-date=2012-05-21 }}</ref>
+|}
+
+==References==
+{{Reflist}}
+
+{{Indian Premier League}}
+
+[[Category:2010 Indian Premier League]]
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

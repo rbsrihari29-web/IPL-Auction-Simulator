@@ -1,0 +1,283 @@
+{{short description|None}}
+{{Use dmy dates|date=July 2022}}
+{{Use Indian English|date=July 2022}}
+
+This is a list of all the personnel changes for the '''[[2015 Indian Premier League]]''' (IPL). Apart from the players retained by their franchises, the rest entered the pool of players put up for auction. Notable names among these were [[Yuvraj Singh]] (released by Royal Challengers Bangalore), [[Pragyan Ojha]] and [[Zaheer Khan ]](released by Mumbai Indians), [[Kevin Pietersen]] (released by Delhi Daredevils) among others.
+
+== Trading window ==
+There were 2 trading windows prior to the auction which was held on 16 February 2015. A third trading window opened after the auction. During these trading windows, franchises could trade players with other franchises.
+
+{|class="wikitable"
+|-
+!style= | S.No
+!style= | {{Tooltip|Nat|Nationality}}
+!style="width:150px"| Name
+!style="width:150px"| Moving from
+!style="width:150px"| Moving to
+!style= | {{Tooltip|Ref|Reference}}
+|-
+| 1 || {{cr|India}} || [[Iqbal Abdullah]] || [[Rajasthan Royals]] || [[Royal Challengers Bangalore]] || <ref name="transfer">{{cite news |url=http://www.iplt20.com/news/2015/announcements/5627/mandeep-singh-joins-rcb-ahead-of-2015-season |title=IPLT20.com – Mandeep Singh joins RCB ahead of 2015 season |date=5 February 2015 |publisher=IPLT20.com |access-date=13 April 2015 |archive-url=https://web.archive.org/web/20150406052543/http://www.iplt20.com/news/2015/announcements/5627/mandeep-singh-joins-rcb-ahead-of-2015-season |archive-date=6 April 2015 |url-status=dead }}</ref>
+|-
+| 2 || {{cr|India}} || [[Manvinder Bisla]] || [[Kolkata Knight Riders]] || [[Royal Challengers Bangalore]] || <ref name="transfer"/>
+|-
+| 3 || {{cr|India}} || [[Parthiv Patel]] || [[Royal Challengers Bangalore]] || [[Mumbai Indians]] || <ref name="transfer"/>
+|-
+| 4 || {{cr|India}} || [[Unmukt Chand]] || [[Rajasthan Royals]] || [[Mumbai Indians]] || <ref name="transfer"/>
+|-
+| 5 || {{cr|India}} || [[Vinay Kumar]] || [[Kolkata Knight Riders]] || [[Mumbai Indians]] || <ref name="transfer"/>
+|-
+| 6 || {{cr|India}} || [[Mandeep Singh]] || [[Kings XI Punjab]] || [[Royal Challengers Bangalore]] || <ref name="transfer"/>
+|-
+|}
+
+== Retained players ==
+Prior to the auction, teams could release players and retain those that they wanted for the next season. The salaries of the released players would be added to the salary purse of the teams which was increased to Rs. 63 crores for the 2015 edition. The salaries of the retained players was deducted from this purse.<ref name="purse">{{cite news |url=http://www.iplt20.com/news/2014/announcements/5599/123-players-retained-5-traded-across-teams-for-pepsi-ipl-2015-season |title=123 players retained, 5 traded across teams for Pepsi IPL 2015 season |date=15 December 2014 |publisher=IPLT20.com |access-date=13 April 2015 |archive-url=https://web.archive.org/web/20150407034512/http://www.iplt20.com/news/2014/announcements/5599/123-players-retained-5-traded-across-teams-for-pepsi-ipl-2015-season |archive-date=7 April 2015 |url-status=dead }}</ref>
+
+== Auction ==
+
+66 players (43 Indians and 23 Overseas) were sold at the auction. [[Yuvraj Singh]] and [[Dinesh Karthik]] fetched the highest bids of {{INR}} 16 crore and {{INR}}  10.5 crore respectively. [[Angelo Mathews]] was the most costly foreign player at {{INR}} 7.5 crore. Many prominent players such as [[Kumar Sangakkara]], [[Ross Taylor]], [[Alex Hales]], [[Cameron White]] and [[Tillakaratne Dilshan]] remained unsold at the auction.<ref name="summ">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/832783.html |title=List of players sold and unsold in IPL 2015 auction |publisher=ESPN |work=ESPNcricinfo |date=16 February 2015|access-date=13 April 2015 }}</ref>
+
+=== Sold players ===
+
+{| class="wikitable sortable"
+! scope="col" | Name 
+! scope="col" | {{Tooltip|Nat|Nationality}} 
+! scope="col" | IPL<br> Matches
+! scope="col" | IPL team(s)
+! scope="col" | [[IPL 2014]] team
+! scope="col" | Capped /<br> uncapped  
+! scope="col" | Base Price<br> in {{INR}} (in<br> lakhs)<ref>{{cite news |url= http://www.espncricinfo.com/india/content/story/832513.html|title =List of players up for auction|date=15 February 2015 |publisher=ESPNcricinfo |access-date=23 April 2015 }}</ref>
+! scope="col" | [[IPL 2015]] team 
+! scope="col" | Auctioned<br> price in {{INR}}<br> (in lakhs)
+|- 
+| [[Michael Hussey]] || {{cr|Australia}} || 55 || Chennai Super Kings / Mumbai Indians || Mumbai Indians || Capped || 150 ||Chennai Super Kings || 150
+|-
+| [[Irfan Pathan]] || {{cr|India}} || 98 || Delhi Daredevils / Kings XI Punjab / Sunrisers Hyderabad || Sunrisers Hyderabad || Capped || 150 || Chennai Super Kings || 150
+|-
+| [[Rahul Sharma (cricketer, born 1986)|Rahul Sharma]] || {{cr|India}} || 44 || Deccan Chargers / Pune Warriors India / Delhi Daredevils || Delhi Daredevils || Capped || 30  || Chennai Super Kings || 30
+|-
+| [[Kyle Abbott (cricketer)|Kyle Abbott]] || {{cr|South Africa}} || 0 ||  Kings XI Punjab|| || Capped || 30 || Chennai Super Kings || 30
+|-
+| [[Andrew Tye]] || {{cr|Australia}} || 0 ||  ||  || Uncapped || 20 || Chennai Super Kings || 20
+|-
+| [[Pratyush Singh]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Chennai Super Kings || 10
+|-
+| [[Ankush Bains]] || {{cr|India}} || 0 || Rajasthan Royals || Rajasthan Royals || Uncapped || 10 || Chennai Super Kings || 10
+|-
+| [[Eklavya Dwivedi]] || {{cr|India}} || 0 || Pune Warriors India || || Uncapped || 10|| Chennai Super Kings || 10
+|-
+| [[Yuvraj Singh]] || {{cr|India}} || 84 || Kings XI Punjab / Pune Warriors India / Royal Challengers Bangalore || Royal Challengers Bangalore || Capped || 200 || Delhi Daredevils || 1600
+|-
+| [[Angelo Mathews]] || {{cr|Sri Lanka}} || 35 || Pune Warriors India / Kolkata Knight Riders || || Capped || 150 || Delhi Daredevils || 750
+|-
+| [[Zaheer Khan]] || {{cr|India}} || 70 || Mumbai Indians / Royal Challengers Bangalore || Mumbai Indians || Capped || 100 || Delhi Daredevils || 400
+|-
+| [[Amit Mishra]] || {{cr|India}} || 86 || Deccan Chargers / Delhi Daredevils / Sunrisers Hyderabad || Sunrisers Hyderabad || Capped || 10 || Delhi Daredevils || 350
+|-
+| [[Shreyas Iyer]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Delhi Daredevils || 260
+|-
+| [[Gurinder Sandhu]] || {{cr|Australia}} || 0 ||  ||  || Capped || 30 || Delhi Daredevils || 170
+|-
+| [[Jaydev Unadkat]] || {{cr|India}} || 33 || Kolkata Knight Riders / Royal Challengers Bangalore / Delhi Daredevils || Delhi Daredevils || Capped || 50 || Delhi Daredevils || 110
+|-
+| [[Domnic Joseph]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Delhi Daredevils || 75
+|-
+| [[Albie Morkel]] || {{cr|South Africa}} || 85 || Chennai Super Kings / Royal Challengers Bangalore || Royal Challengers Bangalore || Capped || 30 || Delhi Daredevils || 30
+|-
+| [[Marcus Stoinis]] || {{cr|Australia}} || 0 ||  ||  || Uncapped || 20 || Delhi Daredevils || 25
+|-
+| [[CM Gautam]] || {{cr|India}} || 12 || Delhi Daredevils / Royal Challengers Bangalore / Mumbai Indians || Mumbai Indians || Uncapped || 20 || Delhi Daredevils || 20
+|-
+| [[Srikar Bharat]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Delhi Daredevils || 10
+|-
+| [[KK Jiyas]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Delhi Daredevils || 10
+|-
+| [[Murali Vijay]] || {{cr|India}} || 75 || Chennai Super Kings / Delhi Daredevils || Delhi Daredevils || Capped || 50 || Kings XI Punjab || 300
+|-
+| [[Nikhil Naik]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Kings XI Punjab || 30
+|-
+| [[Yogesh Golwalkar]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Kings XI Punjab || 10
+|-
+| [[KC Cariappa (cricketer)|KC Cariappa]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Kolkata Knight Riders || 240
+|-
+| [[James Neesham]] || {{cr|New Zealand}} || 4 || Delhi Daredevils || Delhi Daredevils || Capped || 30 || Kolkata Knight Riders || 50
+|-
+| [[Brad Hogg]] || {{cr|Australia}} || 10 || Rajasthan Royals ||  || Capped || 50 || Kolkata Knight Riders || 50
+|-
+| [[Aditya Garhwal]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Kolkata Knight Riders || 25
+|-
+| [[Sheldon Jackson (cricketer)|Sheldon Jackson]] || {{cr|India}} || 0 || Royal Challengers Bangalore ||  || Uncapped || 10 || Kolkata Knight Riders || 15
+|-
+| [[Sumit Narwal]] || {{cr|India}} || 7 || Rajasthan Royals ||  || Uncapped || 10 || Kolkata Knight Riders || 10
+|-
+| [[Vaibhav Rawal]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Kolkata Knight Riders || 10
+|-
+| [[Aaron Finch]] || {{cr|Australia}} || 36 || Rajasthan Royals / Delhi Daredevils / Pune Warriors India / Sunrisers Hyderabad || Sunrisers Hyderabad || Capped || 100 || Mumbai Indians || 320
+|-
+| [[Pragyan Ojha]] || {{cr|India}} || 91 || Deccan Chargers / Mumbai Indians || Mumbai Indians || Capped || 50 || Mumbai Indians || 50
+|-
+| [[Abhimanyu Mithun]] || {{cr|India}} || 16 || Royal Challengers Bangalore ||  || Capped || 30 || Mumbai Indians || 30
+|-
+| [[Mitchell McClenaghan]] || {{cr|New Zealand}} || 0 ||  ||  || Capped || 30 || Mumbai Indians || 30
+|-
+| [[Aiden Blizzard]] || {{cr|Australia}} || 7 ||  Mumbai Indians|| || Uncapped || 30 || Mumbai Indians || 30
+|-
+| [[Hardik Pandya]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Mumbai Indians || 10
+|-
+| [[Akshay Wakhare]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Mumbai Indians || 10
+|-
+| [[Nitish Rana]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Mumbai Indians || 10
+|-
+| [[Siddhesh Lad]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Mumbai Indians || 10
+|-
+| [[Jagadeesha Suchith]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Mumbai Indians || 10
+|-
+| [[Chris Morris (cricketer)|Chris Morris]] || {{cr|South Africa}} || 16 || Chennai Super Kings ||  || Capped || 50 || Rajasthan Royals || 140
+|-
+| [[Rusty Theron]] || {{cr|South Africa}} || 9 || Deccan Chargers / Kings XI Punjab ||  || Capped || 30 || Rajasthan Royals || 30
+|-
+| [[Barinder Sran]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Rajasthan Royals || 10
+|-
+| [[Dinesh Salunkhe]] || {{cr|India}} || 6 || Rajasthan Royals ||  || Uncapped || 10 || Rajasthan Royals || 10
+|-
+| [[Sagar Trivedi]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Rajasthan Royals || 10
+|-
+| [[Pardeep Sahu]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Rajasthan Royals || 10
+|-
+| [[Dinesh Karthik]] || {{cr|India}} || 106 || Delhi Daredevils / Kings XI Punjab / Mumbai Indians || Delhi Daredevils || Capped || 200 || Royal Challengers Bangalore || 1050
+|-
+| [[Darren Sammy]] || {{cr|LCA}} || 20 || Sunrisers Hyderabad || Sunrisers Hyderabad || Capped || 100 || Royal Challengers Bangalore || 280
+|-
+| [[David Wiese]] || {{cr|South Africa}} || 0 ||  ||  || Capped || 30 || Royal Challengers Bangalore || 280
+|-
+| [[Sean Abbott]] || {{cr|Australia}} || 0 ||  ||  || Capped || 50 || Royal Challengers Bangalore || 100
+|-
+| [[Adam Milne]] || {{cr|New Zealand}} || 0 ||  ||  || Capped || 30 || Royal Challengers Bangalore || 70
+|-
+| [[Sarfaraz Khan (cricketer)|Sarfaraz Khan]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Royal Challengers Bangalore || 50
+|-
+| [[Subramaniam Badrinath]] || {{cr|India}} || 95 || Chennai Super Kings ||  || Capped || 30 || Royal Challengers Bangalore || 30
+|-
+| [[Jalaj Saxena]] || {{cr|India}} || 0 || Mumbai Indians ||  Mumbai Indians || Uncapped || 10 || Royal Challengers Bangalore || 10
+|-
+| [[Shishir Bhavane]] || {{cr|India}} || 0 ||  ||  || Uncapped || 10 || Royal Challengers Bangalore || 10
+|-
+| [[Trent Boult]] || {{cr|New Zealand}} || 0 ||  ||  || Capped || 50 || Sunrisers Hyderabad || 380
+|-
+| [[Praveen Kumar (cricketer)|Praveen Kumar]] || {{cr|India}} || 85 || Kings XI Punjab / Royal Challengers Bangalore / Mumbai Indians || Mumbai Indians ||Capped || 50 || Sunrisers Hyderabad || 220
+|-
+| [[Kevin Pietersen]] || {{cr|England}} || 32 || Deccan Chargers / Delhi Daredevils / Royal Challengers Bangalore || Delhi Daredevils || Capped || 200 || Sunrisers Hyderabad || 200
+|-
+| [[Eoin Morgan]] || {{cr|England}} || 32 || Royal Challengers Bangalore / Kolkata Knight Riders ||  || Capped || 150 || Sunrisers Hyderabad || 150
+|-
+| [[Ravi Bopara]] || {{cr|England}} || 15 || Kings XI Punjab ||  || Capped || 100 || Sunrisers Hyderabad || 100
+|-
+| [[Kane Williamson]] || {{cr|New Zealand}} || 0 ||  ||  || Capped || 50 || Sunrisers Hyderabad || 60
+|-
+| [[Laxmi Ratan Shukla]] || {{cr|India}} || 46 || Kolkata Knight Riders / Delhi Daredevils || Delhi Daredevils || Capped || 30 || Sunrisers Hyderabad || 30
+|-
+| [[Padmanabhan Prasanth]]|| {{cr|India}} || 0 || Kochi Tuskers Kerala ||  || Uncapped || 10 || Sunrisers Hyderabad || 10
+|-
+| [[Hanuma Vihari]] || {{cr|India}} || 17 ||  Sunrisers Hyderabad|| || Uncapped || 10 || Sunrisers Hyderabad || 10
+|-
+| [[Siddarth Kaul]] || {{cr|India}} || 11 || Delhi Daredevils / Kolkata Knight Riders || Delhi Daredevils || Uncapped || 10 || Sunrisers Hyderabad || 10
+|-
+|}
+Source:Pepsi IPL 2015 Player Auction<ref name="auctioned">{{cite news |url= http://www.iplt20.com/playerauction|title =IPLT20.com – Indian Premier League Auction 2015|date=16 February 2015 |publisher=IPLT20.com |access-date=13 April 2015 }}</ref>
+
+==Withdrawn players==
+The following players withdrew from the tournament either due to injuries or because of other reasons.
+
+{| class="wikitable sortable" style="font-size:95%"
+|-
+! Player
+! Team
+! Reason
+|-
+|  [[James Neesham]]
+| [[Kolkata Knight Riders]]
+| Injury<ref name="inj1">{{cite news |url=http://www.espncricinfo.com/ci/content/story/857285.html |title=KKR bring in Botha, Mahmood as replacements |publisher=ESPN |work=ESPNcricinfo |date=30 March 2015 |access-date=13 April 2015 }}</ref>
+|-
+|  [[Chris Lynn]]
+| [[Kolkata Knight Riders]]
+| Hamstring Injury<ref name="inj1"/>
+|-
+|  [[Kevin Pietersen]]
+| [[Sunrisers Hyderabad]]
+| Other reasons<ref name="oth1">{{cite news |url=http://www.iplt20.com/news/2015/announcements/5655/srh-and-kevin-pietersen-reach-agreement-over-ipl-2015 |title=SRH and Kevin Pietersen reach agreement over IPL 2015 |publisher=IPLT20.com |date=25 March 2015 |access-date=13 April 2015 |archive-url=https://web.archive.org/web/20150406053205/http://www.iplt20.com/news/2015/announcements/5655/srh-and-kevin-pietersen-reach-agreement-over-ipl-2015 |archive-date=6 April 2015 |url-status=dead }}</ref>
+|-
+|  [[Kane Richardson]]
+| [[Rajasthan Royals]]
+| Personal reasons<ref name="per1">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/858179.html |title=Kane Richardson withdraws from IPL |publisher=ESPN |work=ESPNcricinfo |date=3 April 2015 |access-date=13 April 2015 }}</ref>
+|-
+|  [[Josh Hazlewood]]
+| [[Mumbai Indians]]
+| [[Australia cricket team|National team]] commitment<ref name="oth2">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/859437.html |title=Josh Hazlewood opts out of IPL |publisher=ESPN |work=ESPNcricinfo |date=9 April 2015 |access-date=13 April 2015 }}</ref>
+|-
+|  [[Aaron Finch]]
+| [[Mumbai Indians]]
+| Hamstring injury<ref name="oth3">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/861743.html |title=Finch ruled out of rest of IPL season |publisher=ESPN |work=ESPNcricinfo |date=9 April 2015 |access-date=13 April 2015 }}</ref>
+|-
+|  [[Mohammed Shami]]
+| [[Delhi Daredevils]]
+| Knee injury<ref name="oth4">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6225/shami-ruled-out-of-pepsi-ipl-2015-season |title=Shami ruled out of Pepsi IPL 2015 season |publisher=IPLT20.com |date=23 April 2015 |access-date=24 April 2015 |archive-url=https://web.archive.org/web/20150425213146/http://www.iplt20.com/news/2015/announcements/6225/shami-ruled-out-of-pepsi-ipl-2015-season |archive-date=25 April 2015 |url-status=dead }}</ref>
+|-
+|  [[Laxmi Ratan Shukla]]
+| [[Sunrisers Hyderabad]]
+| Illness<ref name="Shukla" />
+|-
+|  [[Adam Milne]]
+| [[Royal Challengers Bangalore]]
+| Heel Injury<ref name="oth5">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/865125.html |title=Milne blow for Royal Challengers |publisher=ESPN |work=ESPNcricinfo |date=22 April 2015 |access-date=23 April 2015 }}</ref>
+|-
+|  [[Corey Anderson (cricketer)|Corey Anderson]]
+| [[Mumbai Indians]]
+| Fractured Finger<ref name="oth6">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2015/content/story/865641.html |title=Injury brings Anderson's IPL to an end |publisher=ESPN |work=ESPNcricinfo |date=23 April 2015 |access-date=23 April 2015 }}</ref>
+|-
+|  [[Shaun Marsh]]
+| [[Kings XI Punjab]]
+| [[Australia cricket team|National team]] commitment<ref name="oth9">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6694/kxip-release-johnson-and-marsh |title=KXIP release Johnson and Marsh |publisher=IPL |work=IPL |date=11 May 2015 |access-date=16 May 2015 |archive-url=https://web.archive.org/web/20150514052419/http://www.iplt20.com/news/2015/announcements/6694/kxip-release-johnson-and-marsh |archive-date=14 May 2015 |url-status=dead }}</ref>
+|-
+|  [[Mitchell Johnson (cricketer)|Mitchell Johnson]]
+| [[Kings XI Punjab]]
+| [[Australia cricket team|National team]] commitment<ref name="oth9"/>
+|-
+|}
+
+===Replacement signings===
+Players were signed as replacement of contracted players who were not available to play due to injuries and national commitments. Under IPL rules, the replacements have to be chosen from the pool of players who went unsold in the auction, and cannot be paid more than the players they are replacing, though they can be paid less.
+
+{| class="wikitable sortable"
+|-
+! Player
+! Replaced
+! Team
+! class="unsortable" | Reason for replacement
+|-
+|  [[Azhar Mahmood]] ||  [[James Neesham]] || [[Kolkata Knight Riders]] || Injury<ref name="inj1"/>
+|-
+|  [[Johan Botha (cricketer)|Johan Botha]] ||  [[Chris Lynn]] || [[Kolkata Knight Riders]] || Injury<ref name="inj1"/>
+|-
+|  [[Bipul Sharma]] ||  [[Laxmi Ratan Shukla]] || [[Sunrisers Hyderabad]] || Illness<ref name="Shukla">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6096/bipul-sharma-to-replace-lr-shukla-in-srh |title=Bipul Sharma to replace LR Shukla in SRH |publisher=IPL |work=IPL |date=19 April 2015 |access-date=19 April 2015 |archive-url=https://web.archive.org/web/20150421010242/http://www.iplt20.com/news/2015/announcements/6096/bipul-sharma-to-replace-lr-shukla-in-srh |archive-date=21 April 2015 |url-status=dead }}</ref>
+|-
+|  [[Sreenath Aravind]] || [[Adam Milne]] || [[Royal Challengers Bangalore]] || Heel Injury<ref name="oth5"/>
+|-
+|  [[Ben Hilfenhaus]] ||  [[Aaron Finch]] || [[Mumbai Indians]] || Hamstring injury<ref name="oth7">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6261/hilfenhaus-replaces-finch-at-mi |title=Hilfenhaus replaces Finch at MI |publisher=IPL |work=IPL |date=24 April 2015 |access-date=25 April 2015 |archive-url=https://web.archive.org/web/20150425083432/http://www.iplt20.com/news/2015/announcements/6261/hilfenhaus-replaces-finch-at-mi |archive-date=25 April 2015 |url-status=dead }}</ref>
+|-
+|  [[Colin Munro]] ||  [[Josh Hazlewood]] || [[Mumbai Indians]] || [[Australia cricket team|National team]] commitment<ref name="oth8">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6250/colin-munro-replaces-hazlewood-in-mi-squad |title=Colin Munro replaces Hazlewood in MI squad |publisher=IPL |work=IPL |date=24 April 2015 |access-date=25 April 2015 |archive-url=https://web.archive.org/web/20150426205524/http://www.iplt20.com/news/2015/announcements/6250/colin-munro-replaces-hazlewood-in-mi-squad |archive-date=26 April 2015 |url-status=dead }}</ref>
+|-
+|  [[Alex Hales]] ||  [[Corey Anderson (cricketer)|Corey Anderson]] || [[Mumbai Indians]] || Fractured Finger<ref name="oth10">{{cite news |url=http://www.iplt20.com/news/2015/announcements/6765/hales-replaces-anderson-at-mi |title=Hales replaces Anderson at MI |publisher=IPL |work=IPL |date=14 May 2015 |access-date=16 May 2015 |archive-url=https://web.archive.org/web/20150516095054/http://www.iplt20.com/news/2015/announcements/6765/hales-replaces-anderson-at-mi |archive-date=16 May 2015 |url-status=dead }}</ref>
+|-
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.cricmetric.com/ipl/salary/2015 IPL 2015 player salary]
+
+{{Indian Premier League|state=expanded}}
+
+[[Category:Indian Premier League personnel changes]]
+[[Category:2015 Indian Premier League]]
+[[Category:Cricket player auction lists]]

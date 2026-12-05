@@ -1,0 +1,329 @@
+{{short description|None}}
+{{Use dmy dates|date=July 2022}}
+{{Use Indian English|date=July 2022}}
+
+This is a list of all '''personnel changes''' for the [[2013 Indian Premier League]] (IPL).
+
+==Retirement==
+{|class="wikitable"
+|-
+!Date
+!Name
+!Team(s) played (years)
+!Age
+! Notes || Ref.
+|-
+|align=center|18 August 2012||  [[V. V. S. Laxman]] || [[Deccan Chargers]] <small>(2008–2010)</small><br/>[[Kochi Tuskers Kerala]] <small>(2011)</small> ||align=center|37 || Went unsold at the 2012 auction. Retired from international cricket on 18 August 2012. Became the mentor-ambassador for the [[Sunrisers Hyderabad]].<ref>{{cite news |url=http://www.espncricinfo.com/ipl-hyd/content/story/597883.html |title=Tom Moody named Hyderabad's IPL coach |date=2012-12-20 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-03-16 }}</ref> || align=center| <ref>{{cite news|title=Laxman retires from international cricket|url=http://www.espncricinfo.com/india-v-new-zealand-2012/content/current/story/578096.html|publisher=ESPN |work=ESPNcricinfo |access-date=18 August 2012}}</ref>
+|-
+|align=center|29 October 2012||  [[Sourav Ganguly]] || [[Kolkata Knight Riders]] <small>(2008–2010)</small><br/>[[Pune Warriors India]] <small>(2011–2012)</small> ||align=center|40 || Retired from all forms of cricket on 28 October 2012. || align=center| <ref>{{cite news |url=https://www.bbc.co.uk/news/world-asia-india-20120122 |title=Former India cricket captain Sourav Ganguly retires |date=2012-10-29 |publisher=BBC |access-date=2013-02-02 }}</ref>
+|-
+|align=center|31 October 2012||  [[Paul Collingwood]] || [[Delhi Daredevils]] <small>(2009–2010)</small><br/>[[Rajasthan Royals]] <small>(2011–2012)</small> ||align=center|36 || Did not return after being released from his contract. || align=center| <ref>{{cite news |url=http://www.espncricinfo.com/county-cricket-2012/content/story/559767.html |title=Collingwood considered retirement after England axe |first=Jon |last=Culley |date=2012-04-04 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-05 }}</ref>
+|}
+
+==Trades==
+The trading window opened on 19 November 2012.<ref name=retain>{{cite news |url=http://www.espncricinfo.com/india/content/story/589311.html |title=Hyderabad's new owners retain 20 players |date=2012-11-01 |publisher=ESPN |work=ESPNcricinfo |access-date=2012-12-02 }}</ref>
+
+{|class="wikitable" style="text-align:center"
+! Date !! colspan=2 | Trade !! Ref
+|-
+|12 February 2013
+|align=left valign=top| To [[Delhi Daredevils]]<hr>
+* [[Ashish Nehra]]
+|align=left valign=top| To [[Pune Warriors India]]<hr>
+* [[Ross Taylor]]
+| <ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2013/content/story/604641.html |title=Delhi swap Taylor for Pune's Nehra |date=2013-02-12 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-12 }}</ref>
+|-
+|}
+
+==Signings==
+{{more citations needed|date=April 2013}}
+{| class="wikitable sortable"
+|-
+!Player
+!Team
+!class="unsortable"|Ref.
+|-
+|  {{sortname|CM|Gautam}} || [[Delhi Daredevils]] ||align=center| 
+|-
+|  {{sortname|Ishwar|Pandey}} || [[Pune Warriors India]] ||align=center| <ref>{{cite news |url=http://www.espncricinfo.com/india/content/story/602012.html |title=Pune Warriors sign Ishwar Pandey |date=2013-01-24 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-05 }}</ref>
+|-
+|  {{sortname|Parvez|Rasool}} || [[Pune Warriors India]] ||align=center| 
+|-
+|  {{sortname|Tirumalasetti|Suman}} || [[Pune Warriors India]] ||align=center| 
+|-
+|  {{sortname|Sandeep|Warrier}} || [[Royal Challengers Bangalore]] ||align=center| <ref>{{cite news |url=http://articles.timesofindia.indiatimes.com/2013-01-24/news/36526315_1_team-india-nets-royal-challengers-bangalore-sandeep-warrier |archive-url=https://web.archive.org/web/20130224020713/http://articles.timesofindia.indiatimes.com/2013-01-24/news/36526315_1_team-india-nets-royal-challengers-bangalore-sandeep-warrier |url-status=dead |archive-date=2013-02-24 |title=Kohli handpicks Sandeep into RCB |first=Prasanth |last=Menon |date=2013-01-24 |work=[[The Times of India]] |access-date=2013-02-05 }}</ref>
+|-
+|  {{sortname|Sheldon|Jackson|Sheldon Jackson (cricketer)}} || [[Royal Challengers Bangalore]] ||align=center|
+|-
+|  {{sortname|Abhinav|Mukund}} || [[Royal Challengers Bangalore]] ||align=center| <ref>{{cite news |url=http://www.espncricinfo.com/india/content/current/story/603119.html |title=The who, what and how much of the IPL 2013 auction |first=Vishal |last=Dikshit |date=2013-02-02 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-05 }}</ref>
+|-
+|  {{sortname|Sunny|Sohal}} || [[Royal Challengers Bangalore]] ||align=center| <ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2013/content/story/602090.html |title=Rajasthan Royals appoint Paddy Upton as head coach |date=2013-01-25 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-05 }}</ref>
+|-
+|  {{sortname|Lokesh|Rahul}} || [[Royal Challengers Bangalore]] ||align=center| 
+|-
+|  {{sortname|Harmeet|Singh|Harmeet Singh (cricketer born 1992)}} || [[Rajasthan Royals]] ||rowspan=2|<ref>{{cite web|url=https://www.espncricinfo.com/story/sachin-baby-harmeet-singh-among-rajasthan-royals-new-signings-623998|title=Sachin Baby, Harmeet Singh among Royals' new signings|date=7 March 2013|work=ESPNcricinfo|access-date=31 December 2020}}</ref>
+|-
+|  {{sortname|Sachin|Baby}} || [[Rajasthan Royals]]
+|-
+|  {{sortname|Sanju|Samson}} || [[Rajasthan Royals]] ||align=center| <ref>{{cite web|url=https://timesofindia.indiatimes.com/news/sanju-v-samson-signs-for-rajasthan-royals/articleshow/18356431.cms|title=Sanju V Samson signs for Rajasthan Royals|work=[[Times of India]]|first=Vijesh|last=MV|date=5 February 2013|access-date=22 April 2021}}</ref>
+|-
+|  {{sortname|Jalaj|Saxena}} || [[Mumbai Indians]] ||align=center| <ref>{{cite news |url=https://timesofindia.indiatimes.com/sports/cricket/top-stories/Confident-Saxena-ready-to-deliver/articleshow/18357880.cms |archive-url=https://archive.today/20130426161500/http://articles.timesofindia.indiatimes.com/2013-02-06/top-stories/36949154_1_jalaj-saxena-ipl-team-mumbai-indians |url-status=live |archive-date=2013-04-26 |title=Confident Saxena ready to deliver |date=2013-02-06 |work=[[The Times of India]] |access-date=2013-02-06 }}</ref>
+|-
+|  {{sortname|Rishi|Dhawan}} || [[Mumbai Indians]] ||align=center| 
+|-
+|  {{sortname|Baba|Aparajith}} || [[Chennai Super Kings]] ||align=center| 
+|-
+|  {{sortname|Vijay|Shankar}} || [[Chennai Super Kings]] ||align=center| 
+|-
+|  {{sortname|Mohit|Sharma}} || [[Chennai Super Kings]] ||align=center| 
+|-
+|  {{sortname|Ankit|Rajpoot}} || [[Chennai Super Kings]] ||align=center|
+|-
+|  {{sortname|Imtiyaz|Ahmed}} || [[Chennai Super Kings]] ||align=center|
+|-
+|  {{sortname|Ronit|More}} || [[Chennai Super Kings]] ||align=center|
+|-
+|  {{sortname|Karthikeyan|R}} || [[Chennai Super Kings]] ||align=center|
+|- style="background:#def;"
+|  {{sortname|Steve|Smith|dab=cricketer}} || [[Pune Warriors India]] ||align=center| <ref name=iqbal>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2013/content/story/603125.html |title=Tamim, Steven Smith re-signed by Pune Warriors |first=Mohammad |last=Isam |author2=Dikshit, Vishal |date=2013-02-02 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-03 }}</ref>
+|- style="background:#def;"
+|  {{sortname|Tamim|Iqbal}} || [[Pune Warriors India]] ||align=center| <ref name=iqbal/>
+|-
+|  {{sortname|Hanuma|Vihari}} || [[Sunrisers Hyderabad]] ||align=center| 
+|-
+|  {{sortname|Sachin|Rana}} || [[Sunrisers Hyderabad]] ||align=center| 
+|-
+|  {{sortname|Karn|Sharma}} || [[Sunrisers Hyderabad]] ||align=center| 
+|}
+
+{{Color box|#def|border=darkgray}} Retained players
+
+==Released players==
+In October 2012, the IPL franchise teams were offered the option of releasing any number of their players from their contracts ahead of the trading window and auction. This allowed teams to reduce player costs.<ref>{{cite news |url=http://www.espncricinfo.com/india/content/story/588732.html |title=IPL teams can use October 31 deadline to trim salaries |first=Amol |last=Karhadkar |date=2012-10-29 |publisher=ESPN |work=ESPNcricinfo |access-date=2012-12-02 }}</ref> The following players were released from their contracts.<ref name=retain/>
+
+{| class="wikitable sortable" style="font-size:97%;"
+|-
+!Player
+!Team
+!data-sort-type="currency"|Contract
+!Signed
+|-
+|  {{sortname|Darren|Bravo}} || [[Deccan Chargers]] || $100,000 || 2012
+|-
+|  {{sortname|Daniel|Christian}} || [[Deccan Chargers]] || $900,000 || 2011
+|-
+|  {{sortname|Manpreet|Gony}} || [[Deccan Chargers]] || $290,000 || 2011
+|-
+|  {{sortname|Daniel|Harris|Daniel Harris (cricketer)}} || [[Deccan Chargers]] || $70,000 || 2012
+|-
+|  {{sortname|George|Bailey|George Bailey (cricketer, born 1982)}} || [[Chennai Super Kings]] || $50,000 || 2011
+|-
+|  {{sortname|Doug|Bollinger}} || [[Chennai Super Kings]] || $700,000 || 2011
+|-
+|  {{sortname|Joginder|Sharma}} || [[Chennai Super Kings]] || $150,000 || 2011
+|-
+|  {{sortname|Suraj|Randiv}} || [[Chennai Super Kings]] || $80,000 || 2011
+|-
+|  {{sortname|Scott|Styris}} || [[Chennai Super Kings]] || $200,000 || 2011
+|-
+|  {{sortname|Gulam|Bodi}} || [[Delhi Daredevils]] || † || 2012
+|-
+|  {{sortname|Doug|Bracewell}} || [[Delhi Daredevils]] || $50,000 || 2012
+|-
+|  {{sortname|Aaron|Finch}} || [[Delhi Daredevils]] || $300,000 || 2011
+|-
+|  {{sortname|Glenn|Maxwell}} || [[Delhi Daredevils]] || † || 2012
+|-
+|  {{sortname|Venugopal|Rao|Yalaka Venugopal Rao}} || [[Delhi Daredevils]] || $700,000 || 2011
+|-
+|  {{sortname|Kyle|Abbott|dab=cricketer}} || [[Kings XI Punjab]] || † || 2012
+|-
+|  {{sortname|Ben|Cutting}} || [[Kings XI Punjab]] || † || 2012
+|-
+|  {{sortname|James|Faulkner|James Faulkner (cricketer)}} || [[Kings XI Punjab]] || $190,000 || 2012
+|-
+|  {{sortname|Ramesh|Powar}} || [[Kings XI Punjab]] || $160,000 || 2012
+|-
+|  {{sortname|Nathan|Rimmington}} || [[Kings XI Punjab]] || $20,000 || 2011
+|-
+|  {{sortname|Stuart|Broad}} || [[Kings XI Punjab]] || $400,000 || 2011
+|-
+|  {{sortname|Richard|Levi}} || [[Mumbai Indians]] || † || 2012
+|-
+|  {{sortname|Davy|Jacobs}} || [[Mumbai Indians]] || $190,000 || 2011
+|-
+|  {{sortname|Clint|McKay}} || [[Mumbai Indians]] || $110,000 || 2011
+|-
+|  {{sortname|Thisara|Perera}} || [[Mumbai Indians]] || $650,000 || 2012
+|-
+|  {{sortname|Michael|Clarke|Michael Clarke (cricketer)}} || [[Pune Warriors India]] || † || 2012
+|-
+|  {{sortname|Sourav|Ganguly}} || [[Pune Warriors India]] || † || 2011
+|-
+|  {{sortname|Callum|Ferguson}} || [[Pune Warriors India]] || $300,000 || 2011
+|-
+|  {{sortname|Nathan|McCullum}} || [[Pune Warriors India]] || $100,000 || 2011
+|-
+|  {{sortname|Jesse|Ryder}} || [[Pune Warriors India]] || $150,000 || 2011
+|-
+|  {{sortname|Graeme|Smith}} || [[Pune Warriors India]] || $500,000 || 2011
+|-
+|  {{sortname|James|Hopes}} || [[Pune Warriors India]] || $350,000 || 2011
+|-
+|  {{sortname|Johan|Botha|Johan Botha (cricketer)}} || [[Rajasthan Royals]] || $950,000 || 2011
+|-
+|  {{sortname|Dinesh|Chandimal}} || [[Rajasthan Royals]] || $50,000 || 2012
+|-
+|  {{sortname|Paul|Collingwood}} || [[Rajasthan Royals]] || $250,000 || 2011
+|-
+|  {{sortname|Owais|Shah}} || [[Rajasthan Royals]] || † || 2012
+|-
+|  {{sortname|Mohammad|Kaif}} || [[Royal Challengers Bangalore]] || $130,000 || 2011
+|-
+|  {{sortname|Charl|Langeveldt}} || [[Royal Challengers Bangalore]] || $140,000 || 2011
+|-
+|  {{sortname|Dirk|Nannes}} || [[Royal Challengers Bangalore]] || $650,000 || 2011
+|-
+|  {{sortname|Luke|Pomersbach}} || [[Royal Challengers Bangalore]] || $50,000 || 2011
+|-
+|  {{sortname|Rilee|Rossouw}} || [[Royal Challengers Bangalore]] || $20,000 || 2011
+|}
+
+†Signed as a replacement player for an undisclosed sum
+
+==Withdrawn players==
+The following players withdrew from the tournament.
+
+{| class="wikitable"
+|-
+! Player
+! Team
+! class="unsortable" | Reason
+! class="unsortable" | Ref
+|-
+|[[JP Duminy]]
+| [[Sunrisers Hyderabad]]
+| Injury
+| style="text-align:center" | <ref name=replace>{{cite news |url=http://www.wisdenindia.com/cricket-news/million-dollar-maxwell-lights-auction/48511 |title=Million-dollar Maxwell lights up IPL 6 auction |first=Saurabh |last=Somani |date=3 February 2013 |publisher=Wisden India |access-date=24 March 2013 |archive-url=https://web.archive.org/web/20131101210642/http://www.wisdenindia.com/cricket-news/million-dollar-maxwell-lights-auction/48511 |archive-date=1 November 2013 |url-status=dead }}</ref>
+|-
+| [[Varun Aaron]]
+| [[Delhi Daredevils]]
+| Injury
+| style="text-align:center" | <ref name=replace/>
+|-
+|  [[Michael Clarke (cricketer)|Michael Clarke]]
+| [[Pune Warriors India]]
+| Back and hamstring problems
+| style="text-align:center" | <ref>{{cite news |url=http://www.espncricinfo.com/australia/content/story/626782.html |title=Clarke out of the IPL, saved for the Ashes |first=Daniel |last=Brettig |date=26 March 2013 |publisher=ESPN |work=ESPNcricinfo |access-date=28 March 2013 }}</ref>
+|-
+|  [[Sreenath Aravind]]
+| [[Royal Challengers Bangalore]]
+| Injury
+| style="text-align:center" |
+|-
+|  [[Kevin Pietersen]]
+| [[Delhi Daredevils]]
+| Knee injury
+| style="text-align:center" | <ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2013/content/story/626146.html |title=Daredevils coming to terms with Pietersen's loss |first=Nagraj |last=Gollapudi |date=21 March 2013 |publisher=ESPN |work=ESPNcricinfo |access-date=24 March 2013 }}</ref>
+|}
+
+==Auction==
+
+The players' auction for the 2013 season was held on 3 February in Chennai.<ref>{{Deprecated archive|url=https://archive.today/20130216063852/http://articles.timesofindia.indiatimes.com/2013-01-09/news/36236881_1_auction-pool-ipl-rules-pune-warriors-india|title=IPL 6: Pune, Mumbai in race to buy Michael Clarke}}</ref> [[Nottinghamshire County Cricket Club]] prevented their players ([[Michael Lumb (cricketer)|Michael Lumb]], [[Alex Hales]] and [[Samit Patel]] in particular) from participating in the IPL and the auction to avoid losing them for the [[County Championship]].<ref>{{cite news |url=http://www.espncricinfo.com/county-cricket-2013/content/story/598084.html |title=Nottinghamshire stars barred from IPL deals |first=Andrew |last=McGlashan |date=2012-12-21 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-05 }}</ref>
+
+===Sold players===
+All player contracts are for this season only.<ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2013/content/current/story/603230.html |title=Million for Maxwell on day of surprises |first=Siddarth |last=Ravindran |date=2013-02-03 |publisher=ESPN |work=ESPNcricinfo |access-date=2013-02-04 }}</ref>
+
+{| class="wikitable sortable"
+|-
+! Player
+! Team
+! Base price
+! Winning bid
+|-
+| {{sortname|Christopher|Barnwell}} || [[Royal Challengers Bangalore]] || $50,000 || $50,000
+|-
+|  {{sortname|Johan|Botha|Johan Botha (cricketer)}} || [[Delhi Daredevils]] || $300,000 || $450,000
+|-
+|  {{sortname|Daniel|Christian}} || [[Royal Challengers Bangalore]] || $100,000 || $100,000
+|-
+|  {{sortname|Michael|Clarke|Michael Clarke (cricketer)}} || [[Pune Warriors India]] || $400,000 || $400,000
+|-
+|  {{sortname|Nathan|Coulter-Nile}} || [[Mumbai Indians]] || $100,000 || $450,000
+|-
+|  {{sortname|Akila|Dananjaya}} || [[Chennai Super Kings]] || $20,000 || $20,000
+|-
+|  {{sortname|Quinton|de Kock}} || [[Sunrisers Hyderabad]] || $20,000 || $20,000
+|-
+| {{sortname|Fidel|Edwards}} || [[Rajasthan Royals]] || $100,000 || $210,000
+|-
+|  {{sortname|James|Faulkner|James Faulkner (cricketer)}} || [[Rajasthan Royals]] || $100,000 || $400,000
+|-
+|  {{sortname|Manpreet|Gony}} || [[Kings XI Punjab]] || $200,000 || $500,000
+|-
+|  {{sortname|Moisés|Henriques}} || [[Royal Challengers Bangalore]] || $100,000 || $300,000
+|-
+| {{sortname|Jason|Holder}} || [[Chennai Super Kings]] || $20,000 || $20,000
+|-
+|  {{sortname|Phillip|Hughes}} || [[Mumbai Indians]] || $100,000 || $100,000
+|-
+|  {{sortname|Ben|Laughlin|Ben Laughlin (cricketer)}} || [[Chennai Super Kings]] || $20,000 || $20,000
+|-
+|  {{sortname|Glenn|Maxwell}} || [[Mumbai Indians]] || $200,000 || $1,000,000
+|-
+|  {{sortname|Nathan|McCullum}} || [[Sunrisers Hyderabad]] || $100,000 || $100,000
+|-
+|  {{sortname|Clint|McKay}} || [[Sunrisers Hyderabad]] || $100,000 || $100,000
+|-
+|  {{sortname|Ryan|McLaren}} || [[Kolkata Knight Riders]] || $50,000 || $50,000
+|-
+|  {{sortname|Ajantha|Mendis}} || [[Pune Warriors India]] || $50,000 || $725,000
+|-
+|  {{sortname|Jeevan|Mendis}} || [[Delhi Daredevils]] || $50,000 || $50,000
+|-
+|  {{sortname|Chris|Morris|Chris Morris (cricketer)}} || [[Chennai Super Kings]] || $20,000 || $625,000
+|-
+|  {{sortname|Dirk|Nannes}} || [[Chennai Super Kings]] || $200,000 || $600,000
+|-
+|  {{sortname|Abhishek|Nayar}} || [[Pune Warriors India]] || $100,000 || $675,000
+|-
+|  {{sortname|Jacob|Oram}} || [[Mumbai Indians]] || $50,000 || $50,000
+|-
+|  {{sortname|Kusal|Perera}} || [[Rajasthan Royals]] || $20,000 || $20,000
+|-
+|  {{sortname|Thisara|Perera}} || [[Sunrisers Hyderabad]] || $50,000 || $675,000
+|-
+|  {{sortname|Luke|Pomersbach}} || [[Kings XI Punjab]] || $50,000 || $300,000
+|-
+|  {{sortname|Ricky|Ponting}} || [[Mumbai Indians]] || $400,000 || $400,000
+|-
+| {{sortname|Ravi|Rampaul}} || [[Royal Challengers Bangalore]] || $50,000 || $290,000
+|-
+|  {{sortname|Kane|Richardson}} || [[Pune Warriors India]] || $100,000 || $700,000
+|-
+|  {{sortname|Jesse|Ryder}} || [[Delhi Daredevils]] || $100,000 || $260,000
+|-
+| {{sortname|Darren|Sammy}} || [[Sunrisers Hyderabad]] || $100,000 || $425,000
+|-
+|  {{sortname|Sachithra|Senanayake}} || [[Kolkata Knight Riders]] || $50,000 || $625,000
+|-
+|  {{sortname|Pankaj|Singh|Pankaj Singh (cricketer)}} || [[Royal Challengers Bangalore]] || $50,000 || $150,000
+|-
+|  {{sortname|R. P.|Singh}} || [[Royal Challengers Bangalore]] || $100,000 || $400,000
+|-
+|  {{sortname|Sudeep|Tyagi}} || [[Sunrisers Hyderabad]] || $100,000 || $100,000
+|-
+|  {{sortname|Jaydev|Unadkat}} || [[Royal Challengers Bangalore]] || $100,000 || $525,000
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [http://www.cricmetric.com/ipl/salary/2013 IPL 2013 player salary]
+
+{{Indian Premier League}}
+
+[[Category:2013 Indian Premier League|Personnel changes]]
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

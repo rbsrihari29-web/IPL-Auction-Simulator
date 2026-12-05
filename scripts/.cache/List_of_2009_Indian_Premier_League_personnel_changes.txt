@@ -1,0 +1,298 @@
+{{short description|none}}
+{{Use dmy dates|date=July 2022}}
+{{Use Indian English|date=July 2022}}
+This is a list of all personnel changes for the [[2009 Indian Premier League]] (IPL).
+
+==Retirement==
+{|class="wikitable"
+! Date || Name || Team(s) played (years) || Age || Notes || Ref.
+|-
+|align=center| 15 November 2008||  [[Shaun Pollock]] || [[Mumbai Indians]] <small>(2008)</small> ||align=center|35 || Became the bowling coach for the [[Mumbai Indians]].<ref>{{cite news |url=http://www.espncricinfo.com/ipl2009/content/story/395526.html |title=Pollock joins Mumbai Indians in new role |date=2009-03-17 |work=ESPNcricinfo |publisher=ESPN |access-date=2012-05-09 }}</ref> || align=center| <ref>{{cite news |url=http://www.espncricinfo.com/india/content/story/378352.html |title=Pollock not to return to Mumbai Indians |date=2008-11-15 |work=ESPNcricinfo |publisher=ESPN |access-date=2012-05-09 }}</ref>
+|-
+|align=center|2008||  [[Darren Lehmann]] || [[Rajasthan Royals]] <small>(2008)</small> ||align=center|38 || Became coach for the [[Deccan Chargers]]. || align=center| <ref>{{cite news |url=http://www.espncricinfo.com/india/content/story/371655.html |title=Gilchrist to lead Deccan Chargers |date=2008-09-29 |work=ESPNcricinfo |publisher=ESPN |access-date=2012-05-09 }}</ref>
+|-
+|align=center|2008||  [[Stephen Fleming]] || [[Chennai Super Kings]] <small>(2008)</small> ||align=center|35 || Became coach for the [[Chennai Super Kings]]. || align=center| 
+|}
+
+==Trades==
+Teams were reluctant to trade initially due to the troubled economic times and the general desire to concentrate on building a well-rounded team as opposed to making profits out of trades.<ref name=trade>{{cite news | url=http://www.hindu.com/thehindu/holnus/007200901231664.htm | title=7 players transferred in IPL trades |agency=[[Associated Press|AP]] |newspaper=[[The Hindu]] | date=23 January 2009 | access-date=2009-03-11 | location=Chennai, India| archive-url= https://web.archive.org/web/20090314125931/http://www.hindu.com/thehindu/holnus/007200901231664.htm| archive-date= 14 March 2009 | url-status= dead}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|17 January 2009
+|align=left valign=top| To [[Delhi Daredevils]]<hr>
+* [[Ashish Nehra]]
+|align=left valign=top| To [[Mumbai Indians]]<hr>
+* [[Shikhar Dhawan]]
+| <ref>{{cite news |url=http://www.cricbuzz.com/component/latest_cricket_news/Story/9700/ipl:-delhi-trade-dhawan-for-nehra/ |title=IPL: Delhi trade Dhawan for Nehra |date=2009-01-17 |publisher=CricBuzz |access-date=2012-05-09 }}</ref>
+|-
+|22 January 2009
+|align=left valign=top| To [[Mumbai Indians]]<hr>
+*  [[Zaheer Khan]]
+|align=left valign=top| To [[Royal Challengers Bangalore]]<hr>
+* [[Robin Uthappa]]
+| <ref>{{cite news |url=http://www.indianexpress.com/news/mumbai-indians-swap-uthappa-for-zaheer/413984/ |title=Mumbai Indians swap Uthappa for Zaheer |date=2009-01-22 |newspaper=The Indian Express |access-date=2012-05-09 }}</ref>
+|-
+|rowspan=2|—
+|colspan=2|'''Three-team trade'''
+|rowspan=2|<ref name=trade/>
+|-
+|align=left valign=top| To [[Mumbai Indians]]<hr>
+* [[Jaydev Shah]] (from Rajasthan)
+|align=left valign=top| To [[Royal Challengers Bangalore]]<hr>
+* [[Gaurav Dhiman]] (from Mumbai)
+* [[Pankaj Singh (cricketer)|Pankaj Singh]] (from Rajasthan)
+|}
+
+==Signings==
+===Pre-auction signings===   
+{{More citations needed|date=May 2012}}
+[[File:David warner t20 debut.JPG|thumb|300px|Delhi Daredevils scouts prompted management to sign [[David Warner (cricketer)|David Warner]] early in the off-season]]
+With most international players (barring members of the England squad and [[Indian Cricket League]] players) signing up for the first season on multi-season contracts, the emphasis for off-season signings for 2009 were possible up-and-coming young players from international domestic circuits. Some teams, including the [[Delhi Daredevils]] sent [[Scout (sport)|scouts]] to domestic and 'emerging player' matches held in Australia to sign up players.<ref>{{cite news | url=http://content.cricinfo.com/ipl2009/content/story/388003.html | title=Players unsold at auction available as replacements | work=ESPNcricinfo | date=27 January 2009 | access-date=2009-03-11| archiveurl= https://web.archive.org/web/20090308153822/http://content.cricinfo.com/ipl2009/content/story/388003.html| archivedate= 8 March 2009 | url-status= live}}</ref>
+{| class="wikitable"
+|-
+! Player
+! Team
+|-
+| [[Dirk Nannes]]
+| [[Delhi Daredevils]]
+|-
+| [[David Warner (cricketer)|David Warner]]
+| [[Delhi Daredevils]]
+|-
+| [[Andrew McDonald (cricketer)|Andrew McDonald]]
+| [[Delhi Daredevils]]
+|-
+| [[Ryan Harris (cricketer)|Ryan Harris]]
+| [[Deccan Chargers]]
+|-
+| [[Graham Napier]]
+| [[Mumbai Indians]]
+|-
+| [[Sachin Rana]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Monish Parmar]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Raiphi Gomez]]
+| [[Rajasthan Royals]]
+|-
+| [[Ryan McLaren]]
+| [[Mumbai Indians]]
+|-
+| [[Dillon du Preez]]
+| [[Royal Challengers Bangalore]]
+|-
+| [[Angelo Mathews]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Moises Henriques]]
+| [[Kolkata Knight Riders]]
+|}
+
+===Post Auction Signings===
+Any 'unsold' players as well as players sought after as replacements for Pakistani players who would be unable to play for their IPL team in 2009 could be signed on after the auction. 
+{|class="wikitable"
+|-
+! Player
+! Team
+|-               
+| [[Naman Ojha]]
+| [[Rajasthan Royals]]
+|-
+| [[Kamran Khan (Indian cricketer)|Kamran Khan]]
+| [[Rajasthan Royals]]
+|-
+| [[Lee Carseldine]]
+| [[Rajasthan Royals]]
+|-
+| [[Shane Harwood]]
+| [[Rajasthan Royals]]
+|-
+| [[Robert Quiney]]
+| [[Rajasthan Royals]]
+|-
+| [[Burt Cockley]]
+| [[Kings XI Punjab]]
+|}
+
+==Re-signings==
+IPL Replacement Players, filling in for players away on national duty, and some under-19 players, were recruited with a one-year contract and hence their franchises had the choice to resign them or release them as free agents.
+
+{|class="wikitable"
+|-
+! Player
+! Team
+|-               
+| [[Ajantha Mendis]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Brad Hodge]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Ravindra Jadeja]]
+| [[Rajasthan Royals]]
+|-
+| [[Dwayne Bravo]]
+| [[Mumbai Indians]]
+|-
+| [[Virat Kohli]]
+| [[Royal Challengers Bangalore]]
+|}
+
+==Withdrawals==
+Other players opted to withdraw from this particular season from the IPL, but had not ruled out returning in the future. In most cases, the reason for withdrawal was that the players wanted a break from the hectic international schedule. There had also been withdrawals due to injury. Furthermore, Pakistani cricketers had their contracts terminated or suspended due to tensions between India and Pakistan since the [[2008 Mumbai attacks]]. Most withdrawals were Australian international players, for whom the IPL would be the only break between a series against Pakistan and the upcoming long tour of England which would include [[The Ashes]] series. The withdrawals included:           
+{| class="wikitable"
+|-
+! Player
+! Team
+|-
+| [[Michael Hussey]]
+| [[Chennai Super Kings]]
+|-
+| [[Ricky Ponting]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Moises Henriques]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Sachin Rana]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Monish Parmar]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Angelo Mathews|Angelo Matthews]]
+| [[Kolkata Knight Riders]]
+|-
+| [[Andrew McDonald (cricketer)|Andrew McDonald]]
+| [[Delhi Daredevils]]
+|-
+| [[Ryan Harris (cricketer)|Ryan Harris]]
+| [[Deccan Chargers]]
+|-
+| [[Graham Napier]]
+| [[Mumbai Indians]]
+|-
+| [[Ryan McLaren]]
+| [[Mumbai Indians]]
+|-
+| [[Dillon du Preez]]
+| [[Royal Challengers Bangalore]]
+|-
+| [[Raiphi Gomez]]
+| [[Rajasthan Royals]]
+|-
+| [[Shaun Tait]]
+| [[Rajasthan Royals]]
+|}
+
+==Auction==
+[[File:Kevin_Pietersen_fielding_during_a_T20_match_against_Sri_Lanka.jpg|thumb|Kevin Pietersen was signed for a record US$1.55 million by [[Royal Challengers Bangalore]] and made captain of the team]]
+The 2009 Indian Premier League Players Auction was held on 6 February 2009 in [[Goa]], [[India]]. A total of 43 players from 9 countries were shortlisted for the auction. However, only 17 of them were sold.<ref name="espncricinfo.com">[http://www.espncricinfo.com/ipl2009/content/story/389462.html IPL auction 2009: List of players sold, ESPNcricinfo]</ref> The English duo of [[Kevin Pietersen]] and [[Andrew Flintoff]] each went for US$1.55 million, which made them the highest-paid cricketers in the [[Indian Premier League|IPL]].<ref>
+[http://www.espncricinfo.com/ipl2009/content/story/389466.html Flintoff and Pietersen most expensive buys, ESPNcricinfo]</ref><ref>[https://news.bbc.co.uk/sport2/hi/cricket/7871703.stm Sports: England players top IPL auction, BBC News]</ref><ref>[https://www.mirror.co.uk/sport/cricket/2009/02/07/kevin-pietersen-and-andrew-flintoff-to-earn-footballer-wages-after-ipl-auction-115875-21103701/ Kevin Pietersen and Andrew Flintoff to earn footballer wages after IPL auction, Daily Mirror]</ref><ref>[https://www.telegraph.co.uk/sport/cricket/twenty20/4533654/Englands-Kevin-Pietersen-and-Andrew-Flintoff-sold-for-1.55m-each-at-IPL-auction.html England's Kevin Pietersen and Andrew Flintoff sold for $1.55m each at IPL auction, The Telegraph]</ref><ref>{{cite news |title=IPL auction: Pietersen and Flintoff fetch record prices |date=7 February 2009 |work=The Hindu |url=http://www.hindu.com/2009/02/07/stories/2009020762061900.htm |url-status=dead |archive-url=https://web.archive.org/web/20090213101832/http://www.hindu.com/2009/02/07/stories/2009020762061900.htm |archive-date=13 February 2009 }}</ref><ref>{{cite news |title=Flintoff, Pietersen cash in at IPL auction |date=6 February 2009 |work=smh.com.au |url-access=limited |url=https://www.smh.com.au/sport/flintoff-pietersen-cash-in-at-ipl-auction-20090207-gdtcjp.html|archive-url=https://web.archive.org/web/20241222123642/https://www.smh.com.au/sport/flintoff-pietersen-cash-in-at-ipl-auction-20090207-gdtcjp.html|url-status=live|archive-date=22 December 2024}}</ref><ref>[http://www.cricket360.com/1023-the-expensive-and-the-unsold-highlights-of-the-ipl-auction.html The Expensive and the Unsold: Highlights of the IPL Auction, Cricket360]</ref>
+
+===Sold players===
+{| class="wikitable sortable"
+|-
+! Player
+! Team
+! Winning bid
+! Base price
+|-
+|  [[Shaun Tait]]
+| [[Rajasthan Royals]]
+| $375,000
+| $250,000
+|-
+|  [[JP Duminy]]
+| [[Mumbai Indians]]
+| $950,000
+| $300,000
+|-
+|  [[Andrew Flintoff]]
+| [[Chennai Super Kings]]
+| $1,550,000
+| $950,000
+|-
+|  [[Kevin Pietersen]]
+| [[Royal Challengers Bangalore]]
+| $1,550,000
+| $1,350,000
+|-
+|  [[Fidel Edwards]]
+| [[Deccan Chargers]]
+| $150,000
+| $150,000
+|-
+|  [[Owais Shah]]
+| [[Delhi Daredevils]]
+| $275,000
+| $150,000
+|-
+|  [[Paul Collingwood]]
+| [[Delhi Daredevils]]
+| $275,000
+| $250,000
+|-
+|  [[Tyron Henderson]]
+| [[Rajasthan Royals]]
+| $650,000
+| $100,000
+|-
+|  [[Ravi Bopara]]
+| [[Kings XI Punjab]]
+| $450,000
+| $150,000
+|-
+|  [[Thilan Thushara]]
+| [[Chennai Super Kings]]
+| $140,000
+| $100,000
+|-
+|  [[Jesse Ryder]]
+| [[Royal Challengers Bangalore]]
+| $160,000
+| $100,000
+|-
+|  [[Kyle Mills]]
+| [[Mumbai Indians]]
+| $150,000
+| $150,000
+|-
+|  [[Dwayne Smith]]
+| [[Deccan Chargers]]
+| $100,000
+| $100,000
+|-
+|  [[Jerome Taylor]]
+| [[Kings XI Punjab]]
+| $150,000
+| $150,000
+|-
+|  [[Mohammad Ashraful]]
+| [[Mumbai Indians]]
+| $75,000
+| $75,000
+|-
+|  [[Mashrafe Mortaza]]
+| [[Kolkata Knight Riders]]
+| $600,000
+| $50,000
+|-
+|  [[George Bailey (cricketer, born 1982)|George Bailey]]
+| [[Chennai Super Kings]]
+| $50,000
+| $50,000
+|}
+
+Source:<ref name="espncricinfo.com"/><ref>[https://web.archive.org/web/20100326081316/http://sify.com/sports/ipl-2009-auction-the-complete-lowdown-news-cricket-jegtaocifej.html IPL 2009 auction: The complete lowdown, sify.com]</ref>
+
+==References==
+{{Reflist}}
+
+{{Indian Premier League}}
+
+[[Category:2009 Indian Premier League]]
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #070b14;
+  --bg-surface: #0d1424;
+  --bg-elevated: #131d33;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-gold: #f59e0b;
+  --accent-emerald: #10b981;
+  --accent-crimson: #ef4444;
+  --accent-sky: #38bdf8;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "tnum" on, "lnum" on;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@keyframes flagWave {
+  0% {
+    transform: perspective(260px) rotateY(-8deg) skewY(-2deg) scaleX(0.98);
+  }
+  25% {
+    transform: perspective(260px) rotateY(7deg) skewY(2.5deg) scaleX(1.01);
+  }
+  50% {
+    transform: perspective(260px) rotateY(-6deg) skewY(-1.5deg) scaleX(0.99);
+  }
+  75% {
+    transform: perspective(260px) rotateY(9deg) skewY(2deg) scaleX(1.02);
+  }
+  100% {
+    transform: perspective(260px) rotateY(-8deg) skewY(-2deg) scaleX(0.98);
+  }
+}
+
+@keyframes flagShimmer {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-flag-wave {
+  transform-origin: left center;
+  animation: flagWave 1.45s ease-in-out infinite;
+}
+
+.animate-flag-shimmer {
+  animation: flagShimmer 1.3s ease-in-out infinite;
+}

@@ -1,0 +1,719 @@
+{{short description|None}}
+{{use Indian English|date=September 2018}}
+{{Use dmy dates|date=August 2022}}
+This is a list of all '''auctions and personnel signings''' for the '''[[2008 Indian Premier League]]''' (IPL).
+
+==Team Auction==
+The auctions for team ownership were held on 24 January 2008. The base price of each team was set at {{USD}}50 million. The auction fetched a total amount of {{USD}}723.59 million against the combined base price of {{USD}}400 million. [[Mumbai]] was the most expensive team, costing over {{USD}}111.9 million. The auction also led to controversy regarding the [[conflict of interest]] with then [[Board of Control for Cricket in India|BCCI]] secretary [[N. Srinivasan]] holding a stake in the [[Chennai]] team.<ref>{{Cite news|url=http://www.espncricinfo.com/ipl/content/story/333193.html|title=Big business and Bollywood grab stakes in IPL|work=ESPNcricinfo|date=24 January 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=http://www.rediff.com/cricket/2008/jan/24bids.htm|title=Mukesh Ambani, Mallya, SRK win IPL bids|website=Rediff.com|date=24 January 2008|access-date=24 September 2018}}</ref>
+{| class="wikitable sortable"  style="text-align:center"
+! scope="col" |Team
+! scope="col" |City
+! scope="col" |Franchise Owner(s)
+! scope="col" |Cost<br>(in {{USD}} millions)
+|-
+|[[Royal Challengers Bangalore]] ||[[Bangalore]]||[[Vijay Mallya]]'s [[United Spirits]]||111.60
+|-
+|[[Chennai Super Kings]] ||[[Chennai]]||[[India Cements]]||91.00
+|-
+|[[Delhi Daredevils]] ||[[Delhi]]||[[GMR Group]]||84.00
+|-
+|[[Deccan Chargers]] ||[[Hyderabad]]||[[Deccan Chronicle]]||107.00
+|-
+|[[Rajasthan Royals]] ||[[Jaipur]]||Emerging Media-led consortium||67.00
+|-
+|[[Kolkata Knight Riders]] ||[[Kolkata]]||[[Shah Rukh Khan]]'s [[Red Chillies Entertainment]]||75.09
+|-
+|[[Kings XI Punjab]] ||[[Mohali]]||[[Preity Zinta]], [[Ness Wadia]], [[Karan Paul]] and [[Dabur]]'s [[Mohit Burman]]||76.00
+|-
+|[[Mumbai Indians]] ||[[Mumbai]]||[[Mukesh Ambani]]'s [[Reliance Industries]]||111.90
+|}
+
+==Player's Auction==
+===Icon players===
+Icon player was a status given to five players of the [[Indian Premier League]] to ensure that top drawer players will represent their respective home city sides, which was important for the league to increase fan support and interest among the locals. The icon players received 15% percent more money than the highest paid player of the team bought in the auction. Initially four icon players were designated but later on the request of [[Delhi Daredevils]], [[Virender Sehwag]]'s name was added to the list. [[Deccan Chargers]] also asked for Icon Player status to be given to [[VVS Laxman]], but he declined the offer in order to allow the franchise to spend more money on other players and still not breach the [[US$]]5 million salary cap.<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/337920.html|title=Icon status for Sehwag but not Laxman |work=ESPNcricinfo|date=19 February 2008|access-date=24 September 2018}}</ref><ref>{{cite news| url=http://www.telegraphindia.com/1080221/jsp/sports/story_8930131.jsp| archive-url=https://web.archive.org/web/20080228012420/http://www.telegraphindia.com/1080221/jsp/sports/story_8930131.jsp| url-status=dead| archive-date=28 February 2008|title=Laxman truly is special|work=The Telegraph|date=21 February 2008|access-date=24 September 2018}}</ref><ref name="auc1">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/338106.html|title=How the teams stack up |work=ESPNcricinfo|date=20 February 2008|access-date=24 September 2018}}</ref>
+{| class="wikitable collapsible sortable" 
+! scope="col"|Name
+! scope="col"|Team
+! scope="col"|Highest bid by the team<br>(in {{USD}} thousands)
+! scope="col"|Salary<br>(in {{USD}} thousands)
+|-
+| [[Sachin Tendulkar]]||[[Mumbai Indians]]||975||1121
+|-
+| [[Sourav Ganguly]]||[[Kolkata Knight Riders]]||950||1093
+|-
+| [[Rahul Dravid]]||[[Royal Challengers Bangalore]]||900||1035
+|-
+| [[Yuvraj Singh]]||[[Kings XI Punjab]]||925||1064
+|-
+| [[Virender Sehwag]]||[[Delhi Daredevils]]||725||834
+|}
+
+===Auction-1===
+The first auction was held on 20 February 2008. The total salary cap was set at {{USD}}5 million with a minimum of {{USD}} 3.3 million to be spend. Players were divided into categories with Category-A, B, C and D representing prominent players. Remaining wicket-keepers, all-rounders, batsmen and bowlers were kept in category-E, F, G and H, respectively. 77 players signed up for auction including 48 foreign players.<ref name=sign>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/337930.html|title=All set for action at the auction|work=ESPNcricinfo|date=19 February 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/338001.htmll|title=Players on the auction list |work=ESPNcricinfo|date=20 February 2008|access-date=24 September 2018}}</ref> 75 players were auctioned with [[Mohammad Yousuf (cricketer, born 1974)|Mohammed Yousuf]] and [[Ashwell Prince]] remaining unsold. [[MS Dhoni]] was the costliest player at {{USD}}1.5 million. [[Andrew Symonds]] was the most costly foreign player. The unsold players were paid their base price by the BCCI.<ref name="auc1"/><ref>{{Cite news|url=https://www.thehindu.com/todays-paper/tp-sports/Dhoni-gets-the-highest-price-at-IPL-auction/article15170655.ece|archive-url=https://web.archive.org/web/20230823143919/https://www.thehindu.com/todays-paper/tp-sports/Dhoni-gets-the-highest-price-at-IPL-auction/article15170655.ece|url-status=live|archive-date=23 August 2023|title=Dhoni gets the highest price at IPL auction  |newspaper=The Hindu|date=21 February 2008|url-access=subscription|access-date=24 September 2018}}</ref> Jaipur was fined for not reaching the minimum spending of {{USD}}3 million.<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/338103.html|title=Jaipur franchise to be penalised|work=ESPNcricinfo|date=20 February 2008|access-date=24 September 2018}}</ref>  
+{| class="wikitable collapsible sortable" 
+! scope="col"|No.
+! scope="col"|Category
+! scope="col"|Name
+! scope="col"|Nationality
+! scope="col"|Speciality
+! scope="col"|Base Price<br>(in {{USD}} thousands)
+! scope="col"|Team
+! scope="col"|Auctioned Price<br>(in {{USD}} thousands)
+|-
+| 1||A||[[Shane Warne]]||{{flagicon|AUS}} Australia||[[Bowling (cricket)|Bowler]]||450||[[Rajasthan Royals]]||450
+|-
+| 2||A||[[Mahendra Singh Dhoni|MS Dhoni]]||{{flagicon|IND}} India||[[Wicketkeeper]]||400||[[Chennai Super Kings]]||1500
+|-
+| 3||A||[[Adam Gilchrist]]||{{flagicon|AUS}} Australia||Wicket keeper||300||[[Deccan Chargers]]||700
+|-
+| 4||A||[[Shoaib Akhtar]]||{{flagicon|PAK}} Pakistan||Bowler||250||[[Kolkata Knight Riders]]||425
+|-
+| 5||A||[[Mahela Jayawardene]]||{{flagicon|SL}} Sri Lanka||[[Batting (cricket)|Batsman]]||250||[[Kings XI Punjab]]||475
+|-
+| 6||A||[[Muttiah Muralitharan]]||{{flagicon|SL}} Sri Lanka||Bowler||250||[[Chennai Super Kings]]||600
+|-
+| 7||B||[[Anil Kumble]]||{{flagicon|IND}} India||Bowler||250||[[Royal Challengers Bangalore]]||500
+|-
+| 8||B||[[Glenn McGrath]]{{ref label|rounding|REC|REC}}||{{flagicon|AUS}} Australia||Bowler||350||[[Delhi Daredevils]]||350
+|-
+| 9||B||[[Mohammad Yousuf (cricketer, born 1974)|Mohammed Yousuf]]{{ref label|rounding|REC|REC}}||{{flagicon|PAK}} Pakistan||Batsman||350||Unsold||
+|-
+| 10||B||[[Harbhajan Singh]]||{{flagicon|IND}} India||Bowler||250||[[Mumbai Indians]]||850
+|-
+| 11||B||[[Sanath Jayasuriya]]||{{flagicon|SL}} Sri Lanka||[[All-rounder|Allrounder]]||250||[[Mumbai Indians]]||975
+|-
+| 12||B||[[Kumar Sangakkara]]||{{flagicon|SL}} Sri Lanka||Wicketkeeper-batsman||250||[[Kings XI Punjab]]||700
+|-
+| 13||C||[[Ricky Ponting]]||{{flagicon|AUS}} Australia||Batsman||335||[[Kolkata Knight Riders]]||400
+|-
+| 14||C||[[Brett Lee]]||{{flagicon|AUS}} Australia||Bowler||300||[[Kings XI Punjab]]||900
+|-
+| 15||C||[[Andrew Symonds]]||{{flagicon|AUS}} Australia||Allrounder||250||[[Deccan Chargers]]||1350
+|-
+| 16||C||[[Michael Hussey]]{{ref label|rounding|REC|REC}}||{{flagicon|AUS}} Australia||Batsman||250||[[Chennai Super Kings]]||250
+|-
+| 17||C||[[Daniel Vettori]]||{{flagicon|NZ}} New Zealand||Bowler||250||[[Delhi Daredevils]]||625
+|-
+| 18||C||[[Matthew Hayden]]||{{flagicon|AUS}} Australia||Batsman||225||[[Chennai Super Kings]]||375
+|-
+| 19||C||[[Brendon McCullum]]||{{flagicon|NZ}} New Zealand||Wicketkeeper||175||[[Kolkata Knight Riders]]||700
+|-
+| 20||C||[[Jacob Oram]]||{{flagicon|NZ}} New Zealand||Allrounder||200||[[Chennai Super Kings]]||675
+|-
+| 21||D||[[Stephen Fleming]]||{{flagicon|NZ}} New Zealand||Batsman||350||[[Chennai Super Kings]]||350
+|-
+| 22||D||[[Graeme Smith]]||{{flagicon|RSA}} South Africa||Batsman||250||[[Rajasthan Royals]]||250
+|-
+| 23||D||[[Herschelle Gibbs]]||{{flagicon|RSA}} South Africa||Batsman||250||[[Deccan Chargers]]||575
+|-
+| 24||D||[[Chris Gayle]]||{{flagicon|JAM}} [[West Indies cricket team|West Indies]]||Allrounder||250||[[Kolkata Knight Riders]]||800
+|-
+| 25||D||[[Shoaib Malik]]||{{flagicon|PAK}} Pakistan||Allrounder||300||[[Delhi Daredevils]]||500
+|-
+| 26||D||[[Shahid Afridi]]||{{flagicon|PAK}} Pakistan||Allrounder||225||[[Deccan Chargers]]||675
+|-
+| 27||D||[[Younis Khan]]||{{flagicon|PAK}} Pakistan||Batsman||225||[[Rajasthan Royals]]||225
+|-
+| 28||D||[[Mohammad Asif (cricketer)|Mohammad Asif]]||{{flagicon|PAK}} Pakistan||Bowler||225||[[Delhi Daredevils]]||650
+|-
+| 29||D||[[Jacques Kallis]]||{{flagicon|RSA}} South Africa||Allrounder||225||[[Royal Challengers Bangalore]]||900
+|-
+| 30||D||[[Zaheer Khan]]||{{flagicon|IND}} India||Bowler||200||[[Royal Challengers Bangalore]]||450
+|-
+| 31||D||[[Sreesanth]]||{{flagicon|IND}} India||Bowler||200||[[Kings XI Punjab]]||625
+|-
+| 32||E||[[Dinesh Karthik]]||{{flagicon|IND}} India||Wicketkeeper||200||[[Delhi Daredevils]]||525
+|-
+| 33||E||[[AB de Villiers]]||{{flagicon|RSA}} South Africa||Wicketkeeper||200||[[Delhi Daredevils]]||300
+|-
+| 34||E||[[Mark Boucher]]||{{flagicon|RSA}} South Africa||Wicketkeeper||200||[[Royal Challengers Bangalore]]||450
+|-
+| 35||E||[[Parthiv Patel]]||{{flagicon|IND}} India||Wicketkeeper||150||[[Chennai Super Kings]]||325
+|-
+| 36||E||[[Kamran Akmal]]||{{flagicon|PAK}} Pakistan||Wicketkeeper||150||[[Rajasthan Royals]]||150
+|-
+| 37||E||[[Tatenda Taibu]]{{ref label|rounding|REC|REC}}||{{flagicon|ZIM}} Zimbabwe||Wicketkeeper||125||[[Kolkata Knight Riders]]||125
+|-
+| 38||F||[[Albie Morkel]]||{{flagicon|RSA}} South Africa||Allrounder||225||[[Chennai Super Kings]]||675
+|-
+| 39||F||[[Ajit Agarkar]]||{{flagicon|IND}} India||Allrounder||200||[[Kolkata Knight Riders]]||350
+|-
+| 40||F||[[Shaun Pollock]]||{{flagicon|RSA}} South Africa||Allrounder||200||[[Mumbai Indians]]||550
+|-
+| 41||F||[[Irfan Pathan]]||{{flagicon|IND}} India||Allrounder||200||[[Kings XI Punjab]]||925
+|-
+| 42||F||[[Scott Styris]]||{{flagicon|NZ}} New Zealand||Allrounder||175||[[Deccan Chargers]]||175
+|-
+| 43||F||[[Farveez Maharoof]]||{{flagicon|SL}} Sri Lanka||Allrounder||150||[[Delhi Daredevils]]||225
+|-
+| 44||F||[[Tillakaratne Dilshan]]||{{flagicon|SL}} Sri Lanka||Allrounder||152||[[Delhi Daredevils]]||250
+|-
+| 45||F||[[Cameron White]]||{{flagicon|AUS}} Australia||Allrounder||100||[[Royal Challengers Bangalore]]||500
+|-
+| 46||F||[[Yusuf Pathan]]||{{flagicon|IND}} India||Allrounder||100||[[Rajasthan Royals]]||475
+|-
+| 47||F||[[Joginder Sharma]]||{{flagicon|IND}} India||Allrounder||100||[[Chennai Super Kings]]||225
+|-
+| 48||G||[[Ramnaresh Sarwan]]{{ref label|rounding|REC|REC}}||{{flagicon|Guyana}} West Indies||Batsman||225||[[Kings XI Punjab]]||225
+|-
+| 49||G||[[Simon Katich]]{{ref label|rounding|REC|REC}}||{{flagicon|AUS}} Australia||Batsman||200||[[Kings XI Punjab]]||200
+|-
+| 50||G||[[Justin Langer]]{{ref label|rounding|REC|REC}}||{{flagicon|AUS}} Australia||Batsman||200||[[Rajasthan Royals]]||200
+|-
+| 51||G||[[Gautam Gambhir]]||{{flagicon|IND}} India||Batsman||220||[[Delhi Daredevils]]||725
+|-
+| 52||G||[[Robin Uthappa]]||{{flagicon|IND}} India||Batsman||200||[[Mumbai Indians]]||800
+|-
+| 53||G||[[Shivnarine Chanderpaul]]{{ref label|rounding|REC|REC}}||{{flagicon|Guyana}} West Indies||Batsman||200||[[Royal Challengers Bangalore]]||200
+|-
+| 54||G||[[Ashwell Prince]]{{ref label|rounding|REC|REC}}||{{flagicon|RSA}} South Africa||Batsman||175||Unsold||
+|-
+| 55||G||[[VVS Laxman]]||{{flagicon|IND}} India||Batsman||150||[[Deccan Chargers]]||375
+|-
+| 56||G||[[Wasim Jaffer]]||{{flagicon|IND}} India||Batsman||150||[[Royal Challengers Bangalore]]||150
+|-
+| 57||G||[[Rohit Sharma]]||{{flagicon|IND}} India||Batsman||150||[[Deccan Chargers]]||750
+|-
+| 58||G||[[Loots Bosman]]{{ref label|rounding|REC|REC}}||{{flagicon|RSA}} South Africa||Batsman||150||[[Mumbai Indians]]||175
+|-
+| 59||G||[[Mohammad Kaif]]||{{flagicon|IND}} India||Batsman||125||[[Rajasthan Royals]]||675
+|-
+| 60||G||[[Suresh Raina]]||{{flagicon|IND}} India||Batsman||125||[[Chennai Super Kings]]||650
+|-
+| 61||G||[[Manoj Tiwary (cricketer)|Manoj Tiwary]]||{{flagicon|IND}} India||Batsman||100||[[Delhi Daredevils]]||675
+|-
+| 62||G||[[Chamara Silva]]||{{flagicon|SL}} Sri Lanka||Batsman||100||[[Deccan Chargers]]||100
+|-
+| 63||G||[[David Hussey]]||{{flagicon|AUS}} Australia||Batsman||100||[[Kolkata Knight Riders]]||625
+|-
+| 64||H||[[Nathan Bracken]]||{{flagicon|AUS}} Australia||Bowler||225||[[Royal Challengers Bangalore]]||325
+|-
+| 65||H||[[R P Singh]]||{{flagicon|IND}} India||Bowler||200||[[Deccan Chargers]]||875
+|-
+| 66||H||[[Murali Kartik]]||{{flagicon|IND}} India||Bowler||200||[[Kolkata Knight Riders]]||425
+|-
+| 67||H||[[Makhaya Ntini]]||{{flagicon|RSA}} South Africa||Bowler||200||[[Chennai Super Kings]]||200
+|-
+| 68||H||[[Lasith Malinga]]||{{flagicon|SL}} Sri Lanka||Bowler||200||[[Mumbai Indians]]||350
+|-
+| 69||H||[[Chaminda Vaas]]||{{flagicon|SL}} Sri Lanka||Bowler||200||[[Deccan Chargers]]||200
+|-
+| 70||H||[[Ramesh Powar]]||{{flagicon|IND}} India||Bowler||150||[[Kings XI Punjab]]||170
+|-
+| 71||H||[[Umar Gul]]||{{flagicon|PAK}} Pakistan||Bowler||150||[[Kolkata Knight Riders]]||150
+|-
+| 72||H||[[Dale Steyn]]||{{flagicon|RSA}} South Africa||Bowler||150||[[Royal Challengers Bangalore]]||325
+|-
+| 73||H||[[Dilhara Fernando]]||{{flagicon|SL}} Sri Lanka||Bowler||150||[[Mumbai Indians]]||150
+|-
+| 74||H||[[Ishant Sharma]]||{{flagicon|IND}} India||Bowler||150||[[Kolkata Knight Riders]]||950
+|-
+| 75||H||[[Piyush Chawla]]||{{flagicon|IND}} India||Bowler||125||[[Kings XI Punjab]]||400
+|-
+| 76||H||[[Munaf Patel]]||{{flagicon|IND}} India||Bowler||100||[[Rajasthan Royals]]||275
+|-
+| 77||H||[[Nuwan Zoysa]]||{{flagicon|SL}} Sri Lanka||Bowler||100||[[Deccan Chargers]]||110
+|}
+:{{note label|rounding|REC|REC}} '''REC''': Players unsold originally but were brought back.
+
+===Auction-2===
+The second IPL auction for foreign players took place in Mumbai on 11 March 2008. 26 players including unsold players from auction-1 signed up for the auction. The base price was set at {{USD}}50,000.<ref name="interim">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/341883.html|title=Rajasthan best placed for second auction|work=ESPNcricinfo|date=10 March 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=https://www.smh.com.au/sport/watson-yousuf-head-list-for-second-ipl-auction-20080311-gds4q9.html|archive-url=https://web.archive.org/web/20180923235356/https://www.smh.com.au/sport/watson-yousuf-head-list-for-second-ipl-auction-20080311-gds4q9.html|url-status=live|archive-date=23 September 2018|title=Watson, Yousuf head list for second IPL auction|website=The Sydney Morning Herald|date=11 March 2008|url-access=limited|access-date=24 September 2018}}</ref> 14 players were sold in the auction. [[James Hopes]] was the costliest player at {{USD}}300,000. [[Dimitri Mascarenhas]] became the first English player to sign up for IPL. [[Mohammad Yousuf (cricketer, born 1974)|Mohammed Yousuf]] again remained unsold in 2nd auction due to continuing dispute with [[Indian Cricket League]].<ref>{{Cite web|url=http://www.espncricinfo.com/pakistan/content/story/343156.html|title=Yousuf's IPL future to be decided on March 29|work=ESPNcricinfo|date=19 March 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/344474.html|title=Yousuf's IPL status in limbo till April 30|work=ESPNcricinfo|date=30 March 2008|access-date=24 September 2018}}</ref> IPL allowed teams to cross 8 foreign players limit. Players sold lower than their signed up price were paid the remaining amount by IPL.<ref name="auc2">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/342020.html|title=Hopes the biggest draw in low-profile auction|work=ESPNcricinfo|date=11 March 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=http://www.rediff.com/cricket/2008/mar/12hopes.htm|title=Hopes tops bid in second IPL auction|website=Rediff.com|date=12 March 2008|access-date=24 September 2018}}</ref><ref name="auc2toi">{{Cite web|url=https://timesofindia.indiatimes.com/news/Misbah-ul-Haq-to-play-for-Bangalore/articleshow/2891550.cms|title=Misbah-ul Haq to play for Bangalore|website=TimesofIndia|date=11 March 2008|access-date=24 September 2018}}</ref>
+
+{| class="wikitable collapsible sortable" 
+! scope="col"|No.
+! scope="col"|Name
+! scope="col"|Nationality
+! scope="col"|Speciality
+! scope="col"|Team
+! scope="col"|Auctioned Price<br>(in {{USD}} thousands)
+|-
+|1||[[Mohammad Yousuf (cricketer, born 1974)|Mohammed Yousuf]]||{{flagicon|PAK}} Pakistan||Batsman||Unsold|| 
+|-
+|2||[[Morne Morkel]]||{{flagicon|RSA}} South Africa||Bowler||[[Rajasthan Royals]]||60
+|-
+|3||[[Ashwell Prince]]||{{flagicon|RSA}} South Africa||Batsman||[[Mumbai Indians]]||175
+|-
+|4||[[Kyle Mills]]||{{flagicon|NZ}} New Zealand||Bowler||[[Kings XI Punjab]]||150
+|-
+|5||[[Mohammad Hafeez]]||{{flagicon|PAK}} Pakistan||All-rounder||[[Kolkata Knight Riders]]||100
+|-
+|6||[[Ross Taylor]]||{{flagicon|NZ}} New Zealand||Batsman||[[Royal Challengers Bangalore]]||100
+|-
+|7||[[Peter Fulton]]||{{flagicon|NZ}} New Zealand||Batsman||Unsold||
+|-
+|8||[[Jamie How]]||{{flagicon|NZ}} New Zealand||Batsman||Unsold||
+|-
+|9||[[Jeetan Patel]]||{{flagicon|NZ}} New Zealand||Allrounder||Unsold||
+|-
+|10||[[Chris Martin]]||{{flagicon|NZ}} New Zealand||Bowler||Unsold||
+|-
+|11||[[James Franklin (cricketer)|James Franklin]]||{{flagicon|NZ}} New Zealand||Allrounder||Unsold||
+|-
+|12||[[Brad Hodge]]||{{flagicon|AUS}} Australia||Allrounder||Unsold||
+|-
+|13||[[Shane Watson]]||{{flagicon|AUS}} Australia||Allrounder||[[Rajasthan Royals]]||125
+|-
+|14||[[Phil Jaques]]||{{flagicon|AUS}} Australia||Batsman||Unsold||
+|-
+|15||[[James Hopes]]||{{flagicon|AUS}} Australia||Allrounder||[[Kings XI Punjab]]||300
+|-
+|16||[[Brett Geeves]]||{{flagicon|AUS}} Australia||Bowler||[[Delhi Daredevils]]||50
+|-
+|17||[[Luke Pomersbach]]||{{flagicon|AUS}} Australia||Batsman||[[Kings XI Punjab]]||50
+|-
+|18||[[Prasanna Jayawardene]]||{{flagicon|SL}} Sri Lanka||Wicketkeeper||Unsold||
+|-
+|19||[[Mohammad Ashraful]]||{{flagicon|BAN}} Bangladesh||Batsman||Unsold||
+|-
+|20||[[Mashrafe Mortaza]]||{{flagicon|BAN}} Bangladesh||Allrounder||Unsold||
+|-
+|21||[[Misbah-ul-Haq]]||{{flagicon|PAK}} Pakistan||Batsman||[[Royal Challengers Bangalore]]||125
+|-
+|22||[[Salman Butt]]||{{flagicon|PAK}} Pakistan||Batsman||[[Kolkata Knight Riders]]||100
+|-
+|23||[[Yasir Hameed]]||{{flagicon|PAK}} Pakistan||Batsman||Unsold||
+|-
+|24||[[Dimitri Mascarenhas]]||{{flagicon|ENG}} England||Allrounder||[[Rajasthan Royals]]||100
+|-
+|25||[[Sohail Tanvir]]||{{flagicon|PAK}} Pakistan||Bowler||[[Rajasthan Royals]]||100
+|-
+|26||[[Abdur Razzak (cricketer)|Abdur Razzak]]||{{flagicon|BAN}} Bangladesh||Bowler||[[Royal Challengers Bangalore]]||50 
+|}
+
+===Under-19 Draft===
+Along with 2nd Auction, the 15 players from winners of [[2008 Under-19 Cricket World Cup]] along with [[Viraj Kadbe]] were picked upon [[Draft (sports)|draft system]] based upon US [[National Football League]]. The franchises were randomly allotted numbers from 1 to 8. The franchise assigned the number 1 got the choice of picking player first and then the second franchise and so on. After eight players were picked, the order of the bidding reversed.<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/341772.html|title=Draft system for Under-19 players|work=ESPNcricinfo|date=10 March 2008|access-date=24 September 2018}}</ref>  Delhi was the first team and chose [[Pradeep Sangwan]]. [[Deccan Chargers]] passed on both of their drafts. [[Delhi Daredevils]] also picked only one of the draft while [[Chennai Super Kings]] picked three players. The players with Ranji experience were paid {{USD}} 50,000 and remaining {{USD}} 30,000.<ref>{{Cite web|url=http://archive.indianexpress.com/news/skipper-virat-top-pick-in-ipl-s-under19-draft/283343/|title=Skipper Virat top pick in IPL's under-19 draft|website=Indian Express|date=11 March 2008|access-date=24 September 2018}}</ref><ref name="auc2"/><ref name="auc2toi"/>
+{| class="wikitable collapsible sortable" 
+! scope="col"|Name
+! scope="col"|Team
+! scope="col"|Salary<br>(in {{USD}} thousands)
+|-
+| [[Pradeep Sangwan]]||[[Delhi Daredevils]]||50
+|-
+| [[Virat Kohli]]||[[Royal Challengers Bangalore]]||50
+|-
+| [[Saurabh Tiwary]]||[[Mumbai Indians]]||50
+|-
+| [[Taruwar Kohli]]||[[Rajasthan Royals]]||30
+|-
+| [[Siddarth Kaul]]||[[Kolkata Knight Riders]]||50
+|-
+| [[Tanmay Srivastava]]||[[Kings XI Punjab]]||50
+|-
+| [[Abhinav Mukund]]||[[Chennai Super Kings]]||50
+|-
+| [[Napoleon Einstein]]||[[Chennai Super Kings]]||30
+|-
+| [[Ajitesh Argal]]||[[Kings XI Punjab]]||50
+|-
+| [[Iqbal Abdulla]]||[[Kolkata Knight Riders]]||30
+|-
+| [[R Jadeja]]||[[Rajasthan Royals]]||50
+|-
+| [[Manish Pandey]]||[[Mumbai Indians]]||30
+|-
+| [[Shreevats Goswami]]||[[Royal Challengers Bangalore]]||30
+|-
+| [[Perry Goyal]]||Unsold||
+|-
+| [[Siva Kumar]]||Unsold||
+|-
+| [[Viraj Kadbe]]||[[Chennai Super Kings]]||30
+|}
+
+==Player's Signing==
+IPL franchise could sign Indian players at any time.<ref name="nsign">{{Cite news|url=https://www.thehindu.com/todays-paper/tp-sports/BCCI-for-one-year-IPL-contract-for-u-22-and-19-players/article15173194.ece|title=BCCI for one-year IPL contract for u-22 and 19 players |newspaper=The Hindu|date=25 February 2008|url-access=subscription|access-date=24 September 2018}}</ref> The base price for  was fixed at $50,000 for the Ranji Trophy players and $20,000 for those having not played the Ranji Trophy. Franchises had to pick minimum four under-22 Indian players from their designated catchment area in their squad. [[Praveen Kumar (cricketer)|Praveen Kumar]] was claimed to be signed by both Delhi and Bangalore franchise, with the player later confirming that he had joined the Royal Challengers Bangalore.<ref name="pk">{{Cite web|url=http://www.espncricinfo.com/ci/content/story/339424.html|title=Praveen Kumar for the Bangalore Challengers |work=ESPNcricinfo|date=22 February 2008|access-date=24 September 2018}}</ref> The following players were signed before the tournament.  
+{| class="wikitable collapsible sortable" style="font-size:95%"
+|-
+! scope="col"| Name
+! scope="col"|Nationality
+! scope="col"| Team
+! scope="col"| Signing date
+! scope="col"| Ref
+|- 
+| [[Praveen Kumar (cricketer)|Praveen Kumar]]||{{flagicon|IND}} India||[[Royal Challengers Bangalore]]||23 February 2008||<ref name="pk"/>
+|-
+| [[Yo Mahesh]]||{{flagicon|IND}} India||rowspan="5"|[[Delhi Daredevils]]||rowspan="5"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Shikhar Dhawan]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Mithun Manhas]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Rajat Bhatia]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Mayank Tehlan]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Sunil Joshi]]||{{flagicon|IND}} India||rowspan="7"|[[Royal Challengers Bangalore]]||rowspan="7"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Balachandra Akhil]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Vinay Kumar]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Bharat Chipli]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[J. Arunkumar]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[KP Appanna]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Devraj Patil]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Shadab Jakati]]||{{flagicon|IND}} India||rowspan="5"|[[Chennai Super Kings]]||rowspan="5"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Sudeep Tyagi]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[R Ashwin]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Srikkanth Anirudha]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[S Badrinath]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Pinal Shah]]||{{flagicon|IND}} India||rowspan="4"|[[Mumbai Indians]]||rowspan="4"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Abhishek Nayar]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Ajinkya Rahane]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Yogesh Takawale]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Sanjay Bangar]]||{{flagicon|IND}} India||rowspan="9"|[[Deccan Chargers]]||rowspan="9"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Yalaka Venugopal Rao|Venugopal Rao]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Arjun Yadav]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Dwaraka Ravi Teja]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Pragyan Ojha]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Doddapaneni Kalyankrishna]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[P Vijay Kumar]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Sarvesh Kumar]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Halhadar Das]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[VRV Singh]]||{{flagicon|IND}} India||rowspan="3"|[[Kings XI Punjab]]||rowspan="3"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Karan Goel]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Uday Kaul]]||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Pankaj Singh (cricketer)|Pankaj Singh]]||{{flagicon|IND}} India||rowspan="3"|[[Rajasthan Royals]]||rowspan="3"|Up to 10 March 2008||<ref name="interim"/>
+|-
+| [[Anup Revandkar]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Dinesh Salunkhe]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="interim"/>
+|-
+| [[Wriddhiman Saha]]||{{flagicon|IND}} India||rowspan="4"|[[Kolkata Knight Riders]]||rowspan="4"|11 March 2008||<ref name="interkol">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/341969.html|title=Ganguly to lead Kolkata Knight Riders |work=ESPNcricinfo|date=11 March 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Laxmi Ratan Shukla]]||{{flagicon|IND}} India||<ref name="interkol"/>
+|-
+| [[Rohan Banerjee]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="interkol"/>
+|-
+| [[Saurasish Lahiri]]||{{flagicon|IND}} India||<ref name="interkol"/>
+|-
+| [[Aakash Chopra]]||{{flagicon|IND}} India||rowspan="2"|[[Kolkata Knight Riders]]||rowspan="2"|13 March 2008||<ref name="indkol">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/342338.html|title=Chopra and Pujara join Kolkata franchise |work=ESPNcricinfo |date=13 March 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Cheteshwar Pujara]]||{{flagicon|IND}} India||<ref name="indkol"/>
+|-
+| [[Ashish Nehra]]||{{flagicon|IND}} India||[[Mumbai Indians]]||rowspan="2"|14 March 2008||<ref name="indmidd">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/342455.html|title=Nehra for Mumbai Indians, Mishra for Delhi |work=ESPNcricinfo |date=14 March 2008|access-date=24 September 2018}}</ref> 
+|-
+| [[Amit Mishra]]||{{flagicon|IND}} India||[[Delhi Daredevils]]||<ref name="indmidd"/>
+|-
+| [[Luke Ronchi]]||{{flagicon|NZ}} New Zealand||[[Mumbai Indians]]||26 March 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/343978.html|title=Mumbai pick up exciting Ronchi for three years|work=ESPNcricinfo |date=26 March 2008|access-date=24 September 2018}}</ref>  
+|-
+| [[Lakshmipathy Balaji]]||{{flagicon|IND}} India||[[Chennai Super Kings]]||29 March 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/343135.html|title=Balaji joins Chennai Super Kings|work=ESPNcricinfo |date=29 March 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Shaun Marsh]]||{{flagicon|AUS}} Australia||[[Kings XI Punjab]]||rowspan="2"|9 April 2008||<ref name="aus2">{{Cite web|url=http://www.espncricinfo.com/australia/content/story/345650.html|title=Shaun Marsh joins Mohali|work=ESPNcricinfo|date=9 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Dominic Thornely]]||{{flagicon|AUS}} Australia||[[Mumbai Indians]]||<ref name="aus2"/>
+|-
+| [[Darren Lehmann]]||{{flagicon|AUS}} Australia||[[Rajasthan Royals]]||15 April 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/346434.html|title=Lehmann in as cover for Graeme Smith|work=ESPNcricinfo |date=15 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Neravanda Aiyappa]]||{{flagicon|IND}} India||[[Royal Challengers Bangalore]]||Up to 15 April 2008||<ref name="rcbsqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338086.html|title=Bangalore Royal Challengers Squad / Players|work=ESPNcricinfo |date=15 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Palani Amarnath]]||{{flagicon|IND}} India||rowspan="5"|[[Chennai Super Kings]]||rowspan="5"|Up to 15 April 2008||<ref name="csksqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338085.html|title=Chennai Super Kings Squad / Players|work=ESPNcricinfo |date=8 May 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Arun Karthik]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="csksqu"/>
+|-
+| [[Manpreet Gony]]||{{flagicon|IND}} India||<ref name="csksqu"/>
+|-
+| [[Selvam Suresh Kumar|Suresh Kumar]]||{{flagicon|IND}} India||<ref name="csksqu"/>
+|-
+| [[Vidyut Sivaramakrishnan]]||{{flagicon|IND}} India||<ref name="csksqu"/>
+|-
+| [[Yogesh Nagar]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||rowspan="2"|[[Delhi Daredevils]]||rowspan="2"|Up to 15 April 2008||<ref name="ddsqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338089.html|title=Delhi Daredevils Squad / Players|work=ESPNcricinfo |date=8 May 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Tejashwi Yadav]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="ddsqu"/>
+|-
+| [[Pankaj Dharmani]]||{{flagicon|IND}} India||rowspan="7"|[[Kings XI Punjab]]||rowspan="7"|Up to 15 April 2008||<ref name="kxipsqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338083.html|title=Kings XI Punjab Squad / Players|work=ESPNcricinfo |date=1 May 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Rishi Dhawan]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Gagandeep Singh (cricketer, born 1981)|Gagandeep Singh]]||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Sahil Kukreja]]||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Wilkin Mota]]||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Nitin Saini]]||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Sunny Sohal]]||{{flagicon|IND}} India||<ref name="kxipsqu"/>
+|-
+| [[Ashoke Dinda]]||{{flagicon|IND}} India||rowspan="4"|[[Kolkata Knight Riders]]||rowspan="4"|Up to 15 April 2008||<ref name="kkrsqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338088.html|title=Kolkata Knight Riders Squad / Players|work=ESPNcricinfo |date=13 May 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Debabrata Das]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="kkrsqu"/>
+|-
+| [[Ranadeb Bose]]||{{flagicon|IND}} India||<ref name="kkrsqu"/>
+|-
+| [[Yashpal Singh (cricketer)|Yashpal Singh]]||{{flagicon|IND}} India||<ref name="kkrsqu"/>
+|-
+| [[Ankeet Chavan]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||rowspan="9"|[[Mumbai Indians]]||rowspan="9"|Up to 15 April 2008||<ref name="misqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338082.html|title=Mumbai Indians Squad / Players|work=ESPNcricinfo |date=20 May 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Gaurav Dhiman]]||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Siddharth Chitnis]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Rajesh Pawar]]||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Rohan Raje]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Vikrant Yeligati]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Musavir Khote]]||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Dhawal Kulkarni]]{{ref label|rounding|N-RAN|N-RAN}}||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Swapnil Singh]]||{{flagicon|IND}} India||<ref name="misqu"/>
+|-
+| [[Niraj Patel]]||{{flagicon|IND}} India||rowspan="8"|[[Rajasthan Royals]]||rowspan="8"|Up to 15 April 2008||<ref name="rrsqu">{{Cite web|url=http://www.espncricinfo.com/ipl/content/squad/338084.html|title=Rajasthan Royals Squad / Players|work=ESPNcricinfo |date=26 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Jaydev Shah]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Mahesh Rawat]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Aditya Angle]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Sumit Khatri]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Parag More]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Siddharth Trivedi]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|-
+| [[Swapnil Asnodkar]]||{{flagicon|IND}} India||<ref name="rrsqu"/>
+|}
+:{{note label|rounding|N-RAN|N-RAN}} '''N-RAN''': Players having not played [[Ranji Trophy]] at the time of tournament.4
+
+==Withdrawn and Replacement players==
+Players were signed as replacement of contracted players who were not available to play due to injuries and national commitments. Under IPL rules, the replacements cannot be paid more than the players they are replacing, though they can be paid less.<ref name="interimkol">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/351444.html|title=Franchises can sign foreign recruits till final - IPL |work=ESPNcricinfo|date=18 May 2008|access-date=24 September 2018}}</ref> The following players withdrew from the tournament either due to injuries or because of other reasons.  
+{| class="wikitable sortable" style="font-size:95%"
+! scope="col"|Players
+! scope="col"|Nationality
+! scope="col"|Team
+! scope="col"|Reason
+! scope="col"|Announcement date
+! scope="col"|Replacement Player
+! scope="col"|Nationality
+! scope="col"|Signing date
+! scope="col"|Ref
+|-
+|[[Justin Langer]]||{{flagicon|AUS}} Australia||Rajasthan Royals||Pre-existing contract with [[Somerset County Cricket Club|Somerset County]]||23 February 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/339367.html|title=David Hussey in doubt, Langer pulls out|work=ESPNcricinfo |date=23 February 2008|access-date=24 September 2018}}</ref> 
+|-
+|[[Morne Morkel]]||{{flagicon|RSA}} South Africa||Rajasthan Royals||Pre-existing contract with [[Yorkshire County Cricket Club|Yorkshire County]]||14 March 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/england/content/story/342433.html|title=Morne Morkel will play for Yorkshire|work=ESPNcricinfo |date=14 March 2008|access-date=24 September 2018}}</ref> 
+|-
+|[[Shoaib Akhtar]]||{{flagicon|PAK}} Pakistan||Kolkata Knight Riders||Banned due to disciplinary reasons by [[Pakistan Cricket Board|PCB]] ||3 April 2008||colspan="3"|Allowed to play back on 4 May after suspension of Ban||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/344908.html|title=Shoaib cannot play in IPL|work=ESPNcricinfo |date=3 April 2008|access-date=24 September 2018}}</ref><ref>{{Cite web|url=http://www.espncricinfo.com/pakistan/content/story/349950.html|title=Shoaib cleared to play in IPL |work=ESPNcricinfo |date=4 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Sudeep Tyagi]]||{{flagicon|IND}} India||Chennai Super Kings||Stress Fracture in the Back ||||||||||<ref>{{Cite web|url=https://www.crictracker.com/10-facts-about-sudeep-tyagi/|title=10 facts about Sudeep Tyagi|website=CricTracker |date=17 September 2015|access-date=24 September 2018}}</ref> 
+|-
+|[[Nathan Bracken]]||{{flagicon|AUS}} Australia||Royal Challengers Bangalore||Knee Surgery Recovery||14 April 2008||[[Ashley Noffke]]||{{flagicon|AUS}} Australia||14 April 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/346280.html|title=Noffke makes last-minute IPL dash |work=ESPNcricinfo|date=14 April 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Lasith Malinga]]||{{flagicon|SL}} Sri Lanka||Mumbai Indians||Knee Injury||19 April 2008||[[Dwayne Bravo]]||{{flagicon|Trinidad and Tobago}} West Indies||19 April 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/346972.html|title=Bravo signs with Mumbai Indians |work=ESPNcricinfo|date=19 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Brendon McCullum]]
+|{{flagicon|NZ}} New Zealand|| rowspan="2" |Kolkata Knight Riders|| colspan="2" rowspan="2" |Replacement for players on International duty|| rowspan="2" |[[Brad Hodge]]|| rowspan="2" |{{flagicon|AUS}} Australia|| rowspan="2" |26 April 2008|| rowspan="2" |<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/347643.html|title=Hodge joins IPL for five weeks|work=ESPNcricinfo|date=26 April 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Ricky Ponting]]
+|{{flagicon|AUS}} Australia
+|-
+|[[Brett Lee]]||{{flagicon|AUS}} Australia||rowspan="3"|Kings XI Punjab||rowspan="2"|International Duty||rowspan="2"|28 April 2008||||||||<ref name="intduty">{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/347487.html|title=Missing in action |work=ESPNcricinfo |date=24 April 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Simon Katich]]||{{flagicon|AUS}} Australia||||||||<ref name="intduty"/>
+|-
+|[[Kyle Mills]]||{{flagicon|NZ}} New Zealand||International Duty||28 April 2008||||||||<ref name="intduty"/>
+|-
+|[[Harbhajan Singh]]||{{flagicon|IND}} India||Mumbai Indians||Banned after [[2008 Indian Premier League#Sreesanth – Harbhajan Singh altercation|slapping]] [[S. Sreesanth|Sreesanth]]||28 April 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/347804.html|title=Harbhajan banned for rest of IPL season |work=ESPNcricinfo|date=28 April 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Chris Gayle]]||{{flagicon|JAM}} West Indies||Kolkata Knight Riders||Groin Injury and International Duty||29 April 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/347881.html|title=Groin injury forces Gayle out of IPL |work=ESPNcricinfo |date=29 April 2008|access-date=24 September 2018}}</ref><ref name="intduty"/>
+|-
+|[[Daniel Vettori]]||{{flagicon|NZ}} New Zealand||Delhi Daredevils||rowspan="4"|International Duty||rowspan="3"|30 April 2008||||||||<ref name="intduty"/>
+|-
+|[[Brendon McCullum]]||{{flagicon|NZ}} New Zealand||Kolkata Knight Riders||||||||<ref name="intduty"/>
+|-
+|[[Jacob Oram]]||{{flagicon|NZ}} New Zealand||Chennai Super Kings||||||||<ref name="intduty"/>
+|-
+|[[Ross Taylor]]||{{flagicon|NZ}} New Zealand||Royal Challengers Bangalore||1 May 2008||||||||<ref name="intduty"/>
+|-
+|[[Ricky Ponting]]||{{flagicon|AUS}} Australia||Kolkata Knight Riders||rowspan="5"|International Duty||rowspan="5"|1 May 2008||||||||<ref name="intduty"/>
+|-
+|[[Matthew Hayden]]||{{flagicon|AUS}} Australia||rowspan="2"|Chennai Super Kings||||||||<ref name="intduty"/>
+|-
+|[[Michael Hussey]]||{{flagicon|AUS}} Australia||||||||<ref name="intduty"/>
+|-
+|[[Andrew Symonds]]||{{flagicon|AUS}} Australia|| Deccan Chargers||||||||<ref name="intduty"/>
+|-
+|[[Ashley Noffke]]||{{flagicon|AUS}} Australia||Royal Challengers Bangalore||||||||<ref name="intduty"/>
+|-
+|[[Brad Hodge]]||{{flagicon|AUS}} Australia||Kolkata Knight Riders||International Duty||9 May 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/350484.html|title=Kolkata monitoring Hodge's next move |work=ESPNcricinfo |date=9 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Dimitri Mascarenhas]]||{{flagicon|ENG}} England||Rajasthan Royals||County duty with [[Hampshire County Cricket Club|Hampshire]]||12 May 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/348011.html|title=Rajasthan receive Mascarenhas boost |work=ESPNcricinfo |date=30 April 2008|access-date=24 September 2018}}</ref>
+|-
+| [[Makhaya Ntini]]
+|{{flagicon|RSA}} South Africa||Chennai Super Kings||colspan="2"|Replacement for players on International duty||[[Chamara Kapugedera]]||{{flagicon|SL}} Sri Lanka||8 May 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/350409.html|title=Morkel saves the day for Chennai|work=ESPNcricinfo|date=8 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[V. V. S. Laxman]]||{{flagicon|IND}} India||Deccan Chargers||Hairline Fracture||12 May 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/350822.html|title=Hairline fracture puts Laxman out of IPL |work=ESPNcricinfo |date=12 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Cheteshwar Pujara]]||{{flagicon|IND}} India||rowspan="5"|Kolkata Knight Riders||rowspan="5"|Withdrawn by the team||rowspan="5"|13 May 2008||||||||<ref name="kkrwd">{{Cite news|url=https://economictimes.indiatimes.com/indian-premier-league/five-kolkata-knight-riders-players-asked-to-leave-team-hotel/articleshow/3058414.cms|title=Five Kolkata Knight Riders players asked to leave team hotel 
+|newspaper=The Economic Times |date=13 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Ranadeb Bose]]||{{flagicon|IND}} India||||||||<ref name="kkrwd"/>
+|-
+|[[Yashpal Singh (cricketer)|Yashpal Singh]]||{{flagicon|IND}} India||||||||<ref name="kkrwd"/>
+|-
+|[[Saurasish Lahiri]]||{{flagicon|IND}} India||||||||<ref name="kkrwd"/>
+|-
+|[[Rohan Banerjee]]||{{flagicon|IND}} India||||||||<ref name="kkrwd"/>
+|-
+|[[Shivnarine Chanderpaul]]||{{flagicon|Guyana}} West Indies||Royal Challengers Bangalore||rowspan="2"|International Duty||rowspan="2"|15 May 2008||||||||<ref name="intduty"/>
+|-
+|[[Ramnaresh Sarwan]]||{{flagicon|Guyana}} West Indies||Kings XI Punjab||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/345077.html|title=Franchises confident despite missing stars |work=ESPNcricinfo |date=4 April 2008|access-date=24 September 2018}}</ref>
+|-
+|rowspan="2"|[[Dwayne Bravo]]||rowspan="2"|{{flagicon|Trinidad and Tobago}} West Indies||rowspan="2"|Mumbai Indians||rowspan="2"|International Duty||rowspan="2"|17 May 2008||[[Andre Nel]]||{{flagicon|RSA}} South Africa||17 May 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/351297.html|title=Mumbai sign Nel as Bravo's replacement |work=ESPNcricinfo |date=17 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Dwayne Smith]]||{{flagicon|Barbados}} West Indies||19 May 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/351628.html|title=Dwayne Smith added to Mumbai squad |work=ESPNcricinfo |date=19 May 2008|access-date=24 September 2018}}</ref>
+|-
+|colspan="2"| ||Kolkata Knight Riders||colspan="2"|Replacement for players on International duty||[[Ajantha Mendis]]||{{flagicon|SL}} Sri Lanka||18 May 2008||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/351420.html|title=Another power-cut at Eden Gardens|work=ESPNcricinfo|date=18 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Stephen Fleming]]||{{flagicon|NZ}} New Zealand||Chennai Super Kings||Birth of his child||29 May 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/352828.html|title=Fleming out of IPL |work=ESPNcricinfo |date=29 May 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Graeme Smith]]||{{flagicon|RSA}} South Africa||Rajasthan Royals||Hamstring Injury||31 May 2008||||||||<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/353091.html|title=Injured Smith ruled out of IPL final |work=ESPNcricinfo |date=31 May 2008|access-date=24 September 2018}}</ref>
+|}
+
+==Support staff appointments==
+{| class="wikitable collapsible sortable" style="font-size:95%"
+! scope="col"|Staff
+! scope="col"|Nationality
+! scope="col"|Team
+! scope="col"|Role
+! scope="col"|Announcement date
+! scope="col"|Ref
+|-
+|[[Greg Shipperd]]
+|{{flagicon|AUS}} Australia
+|Delhi Daredevils
+|Coach
+|19 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ci/content/story/337862.html|title=Greg Shipperd to coach Delhi Daredevils |work=ESPNcricinfo |date=19 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Tom Moody]]
+|{{flagicon|AUS}} Australia
+|Kings XI Punjab
+|Coach
+|18 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/337682.html|title=Moody to coach Mohali franchise |work=ESPNcricinfo |date=18 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[John Buchanan (Australian cricketer)|John Buchanan]]
+|{{flagicon|AUS}} Australia
+|Kolkata Knight Riders
+|Coach
+|20 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/338090.html|title=Buchanan to coach IPL's Kolkata franchise |work=ESPNcricinfo |date=20 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Robin Singh (cricketer)|Robin Singh]]
+|{{flagicon|IND}} India
+|Deccan Chargers
+|Coach
+|21 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/339180.html|title=Bangalore line up Martin Crowe |work=ESPNcricinfo |date=21 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Kepler Wessels]]
+|{{flagicon|RSA}} South Africa
+|Chennai Super Kings
+|Coach
+|27 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/339856.html|title=Kepler Wessels to coach Chennai Super Kings| work=ESPNcricinfo|date=27 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Shane Warne]]
+|{{flagicon|AUS}} Australia
+|Rajasthan Royals
+|Coach
+|28 February 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/340110.html|title=Warne to captain and coach in IPL|work=ESPNcricinfo |date=28 February 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Venkatesh Prasad]]
+|{{flagicon|IND}} India
+|Royal Challengers Bangalore
+|Coach
+|13 March 2008
+|<ref name="rcbsta">{{Cite web|url=http://www.indiantelevision.com/headlines/y2k8/mar/mar139.php|title=IPL's Bangalore Royal Challengers unveils logo|website=Indian Television |date=13 March 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Martin Crowe]]
+|{{flagicon|NZ}} New Zealand
+|Royal Challengers Bangalore
+|Chief Cricket Officer
+|13 March 2008
+|<ref name="rcbsta"/>
+|-
+|[[Charu Sharma]]
+|{{flagicon|IND}} India
+|Royal Challengers Bangalore
+|CEO
+|13 March 2008
+|<ref name="rcbsta"/>
+|-
+|[[Neil Maxwell]]
+|{{flagicon|AUS}} Australia
+|Kings XI Punjab
+|CEO
+|18 March 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/343051.html|title=Neil Maxwell appointed CEO of Mohali team |work=ESPNcricinfo|date=18 March 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Jeremy Snape]]
+|{{flagicon|ENG}} England
+|Rajasthan Royals
+|Performance Coach
+|8 April 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/345617.html|title=Snape joins IPL in coaching role |work=ESPNcricinfo|date=8 April 2008|access-date=24 September 2018}}</ref>
+|-
+|[[Lalchand Rajput]]
+|{{flagicon|IND}} India
+|Mumbai Indians
+|Coach
+|8 April 2008
+|{{citation needed|date=May 2026}}
+|-
+|[[Harsha Bhogle]]
+|{{flagicon|IND}} India
+|Mumbai Indians
+|Team Advisor
+|8 April 2008
+|{{citation needed|date=May 2026}}
+|-
+|[[Dennis Lillee]]
+|{{flagicon|AUS}} Australia
+|Delhi Daredevils
+|Bowling consultant
+|17 April 2008
+|<ref>{{Cite web|url=http://www.espncricinfo.com/ipl/content/story/346792.html|title=Lillee joins Delhi Daredevils as bowling consultant |work=ESPNcricinfo|date=17 April 2008|access-date=24 September 2018}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.espncricinfo.com/ipl/content/squad?object=313494 ESPNcricinfo- Indian Premier League, 2007/08-Squads]
+
+{{Indian Premier League}}
+
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]
+[[Category:2008 Indian Premier League|auctions and personnel]]

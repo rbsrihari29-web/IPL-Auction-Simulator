@@ -1,0 +1,441 @@
+{{short description|None}}
+{{Use dmy dates|date=October 2020}}
+
+This is a list of all '''personnel changes''' for the '''[[2016 Indian Premier League]]'''.
+
+==Draft==
+Following the two-year suspension of [[Chennai Super Kings]] and [[Rajasthan Royals]], two new franchises [[Rising Pune Supergiants]] and [[Gujarat Lions]] were established. These two franchises were allowed to draft a maximum of five players each from the Chennai and Rajasthan teams. The draft took place on 15 December 2015 and the following players were bought:<ref name=amol>{{cite web |last=Amol |title=Pune picks Dhoni, Rajkot recruits Raina |url=https://www.thehindu.com/sport/cricket/ipl/IPL-2016-Pune-picks-Dhoni-Ashwin-Rajkot-recuits-Raina-Jadeja/article60577407.ece |archive-url=https://web.archive.org/web/20231120021834/https://www.thehindu.com/sport/cricket/ipl/IPL-2016-Pune-picks-Dhoni-Ashwin-Rajkot-recuits-Raina-Jadeja/article60577407.ece |url-status=live |archive-date=20 November 2023 |publisher=The Hindu |url-access=limited |access-date=5 January 2016}}</ref>
+
+{| class="wikitable"  style="text-align:center"
+|-
+!No.
+!style="text-align:center;"|Player
+!style="text-align:center;"|Salary<ref>{{Cite web |url=http://www.iplt20.com/news/2016/announcements/7035/ipl-actual-salary-details-of-retained-players |title=Actual Salary details of retained players |access-date=2016-02-03 |archive-url=https://web.archive.org/web/20160131151915/http://www.iplt20.com/news/2016/announcements/7035/ipl-actual-salary-details-of-retained-players |archive-date=2016-01-31 |url-status=dead }}</ref>
+|-
+!colspan="3"|'''[[Rising Pune Supergiants]]'''
+|-
+| 1
+
+|style="text-align:left;"|[[Mahendra Singh Dhoni]]
+|style="text-align:right;"|{{INRConvert|125|m}}
+|-
+| 2
+
+|style="text-align:left;"|[[Ajinkya Rahane]]
+|style="text-align:right;"|{{INRConvert|80|m}}
+|-
+| 3
+
+|style="text-align:left;"|[[Ravichandran Ashwin]]
+|style="text-align:right;"|{{INRConvert|75|m}}
+|-
+| 4
+
+|style="text-align:left;"|[[Steve Smith (cricketer)|Steve Smith]]
+|style="text-align:right;"|{{INRConvert|40|m}}
+|-
+| 5
+
+|style="text-align:left;"|[[Faf du Plessis]]
+|style="text-align:right;"|{{INRConvert|47.5|m}}
+|-
+!colspan="3"|'''[[Gujarat Lions]]'''
+|-
+| 1
+
+|style="text-align:left;"|[[Suresh Raina]]
+|style="text-align:right;"|{{INRConvert|95|m}}
+|-
+| 2
+
+|style="text-align:left;"|[[Ravindra Jadeja]]
+|style="text-align:right;"|{{INRConvert|55|m}}
+|-
+| 3
+
+|style="text-align:left;"|[[Brendon McCullum]]
+|style="text-align:right;"|{{INRConvert|32.5|m}}
+|-
+| 4
+
+|style="text-align:left;"|[[James Faulkner (cricketer)|James Faulkner]]
+|style="text-align:right;"|{{INRConvert|51|m}}
+|-
+| 5
+
+|style="text-align:left;"|[[Dwayne Bravo]]
+|style="text-align:right;"|{{INRConvert|40|m}}
+|-
+|}
+
+==Retained players==
+Prior to the auction, teams could release players and retain those that they wanted for the next season. The salaries of the released players would be added to the salary purse of the teams which was increased to Rs. 66 crores for the 2016 edition. The salaries of the retained players was deducted from this purse.<ref name="purse">{{cite news |url=http://www.iplt20.com/news/2015/announcements/7026/vivo-ipl-2016-player-retention-list |title=VIVO IPL 2016 Player retention list |date=31 December 2015 |publisher=IPLT20.com |access-date=31 December 2015 |archive-url=https://web.archive.org/web/20160103012511/http://www.iplt20.com/news/2015/announcements/7026/vivo-ipl-2016-player-retention-list |archive-date=3 January 2016 |url-status=dead }}</ref><ref name="scap">{{cite news |url=http://www.espncricinfo.com/india/content/story/956963.html |title=Pietersen, Steyn among franchise releases |publisher=ESPN |work=ESPNcricinfo |access-date=31 December 2015 }}</ref>
+
+==Transfers==
+The first trading window was open between 15 and 31 December 2015, and the second was open from 11 to 25 January 2016. After the players auction on 6 February 2016, a third window was open between 8 February and 19 February 2016.<ref name=amol/>
+
+The following transfers were made during the trading windows:
+
+{| class="wikitable"  
+|-
+!Player
+!From
+!To
+!{{Tooltip|Ref|Reference}}
+|-
+| [[Kedar Jadhav]] || [[Delhi Daredevils]] || [[Royal Challengers Bangalore]] || <ref>{{cite web|title=IPL 2016: Royal Challengers Bangalore rope in Kedar Jadhav|url=https://www.indiatoday.in/sports/cricket/story/ipl-2016-royal-challengers-bangalore-rope-in-kedar-jadhav-279841-2015-12-31|publisher=India Today|access-date=5 January 2016}}</ref>
+|-
+| [[Albie Morkel]] || [[Delhi Daredevils]] || [[Rising Pune Supergiants]] || <ref name="DD to RPS">{{cite web|url=http://www.espncricinfo.com/indian-premier-league-2016/content/story/971547.html|title=Albie Morkel, Saurabh Tiwary join Rising Pune Supergiants|publisher=ESPNcricinfo|access-date=11 February 2016}}</ref>
+|-
+| [[Saurabh Tiwary]] || [[Delhi Daredevils]] || [[Rising Pune Supergiants]] || <ref name="DD to RPS"/>
+|-
+| [[KL Rahul]] || [[Sunrisers Hyderabad]] || [[Royal Challengers Bangalore]] || <ref name="SRH to RCB">{{cite web|url=http://www.espncricinfo.com/indian-premier-league-2016/content/story/973211.html|title=KL Rahul, Parvez Rasool join Royal Challengers Bangalore|publisher=ESPNcricinfo|access-date=16 February 2016}}</ref>
+|-
+| [[Parvez Rasool]] || [[Sunrisers Hyderabad]] || [[Royal Challengers Bangalore]] || <ref name="SRH to RCB"/>
+|}
+
+==Auction==
+The players auction for the 2016 Indian Premier League was held in [[Bangalore]] on 6 February 2016. All the eight franchises had taken part in the auction.<ref>{{cite web|title=IPL 2016 from April 9 to May 29, players' auction on Feb 6|url=http://www.ibnlive.com/cricketnext/news/ipl-2016-from-april-9-to-may-29-players-auction-on-feb-6-1174375.html|publisher=IBNLive|access-date=5 January 2016}}</ref>
+
+===Sold players===
+Out of the 351 cricketers shortlisted, 94 were sold at the auction. 66 of these players were Indian and the remaining 28 were overseas cricketers. A total of {{INR}}136 crore was spent by the eight franchises at the auction.<ref>{{cite news|title=A total of 94 players sold at the VIVO IPL Player Auction|url=http://www.iplt20.com/news/2016/more-news/7048/a-total-of-94-players-sold-at-the-vivo-ipl-player-auction|access-date=19 April 2016|work=iplt20.com|archive-url=https://web.archive.org/web/20160419152505/http://www.iplt20.com/news/2016/more-news/7048/a-total-of-94-players-sold-at-the-vivo-ipl-player-auction|archive-date=19 April 2016|url-status=dead}}</ref><ref>{{cite news|title=List of players sold and unsold at IPL auction 2016|url=http://www.espncricinfo.com/indian-premier-league-2016/content/story/969473.html|access-date=19 April 2016|work=ESPNcricinfo}}</ref>
+
+{| class="wikitable sortable"
+|-
+! Player
+! Team
+! Base price<br>(in {{INR}} lakhs)
+! Winning bid<br>(in {{INR}} lakhs)
+|-
+| {{sortname|Kevin|Pietersen}} || [[Rising Pune Supergiant]] || 200 || 300
+|-
+|  {{sortname|Dwayne|Smith}} || [[Gujarat Lions]] || 50 || 230
+|-
+|  {{sortname|Ishant|Sharma}} || [[Rising Pune Supergiant]] || 200 || 380
+|-
+|  {{sortname|Shane|Watson}} || [[Royal Challengers Bangalore]] || 200 || 950
+|-
+|  {{sortname|Ashish|Nehra}} || [[Sunrisers Hyderabad]] || 200 || 550
+|-
+|  {{sortname|Yuvraj|Singh}} || [[Sunrisers Hyderabad]] || 200 || 700
+|-
+|  {{sortname|Dale|Steyn}} || [[Gujarat Lions]] || 150 || 230
+|-
+|  {{sortname|Sanju|Samson}} || [[Delhi Daredevils]] || 200 || 420
+|-
+| {{sortname|Jos|Buttler}} || [[Mumbai Indians]] || 150 || 380
+|-
+|  {{sortname|Dinesh|Karthik}} || [[Gujarat Lions]] || 200 || 230
+|-
+|  {{sortname|Irfan|Pathan}} || [[Rising Pune Supergiant]] || 100 || 100
+|-
+|  {{sortname|Chris|Morris|Chris Morris (cricketer)}} || [[Delhi Daredevils]] || 50 || 700
+|-
+| {{sortname|Colin|Munro}} || [[Kolkata Knight Riders]] || 30 || 30
+|-
+|  {{sortname|Stuart|Binny}} || [[Royal Challengers Bangalore]] || 200 || 200
+|-
+|  {{sortname|Mitchell|Marsh}} || [[Rising Pune Supergiant]] || 200 || 480
+|-
+|  {{sortname|Dhawal|Kulkarni}} || [[Gujarat Lions]] || 200 || 230
+|-
+|  {{sortname|John|Hastings|John Hastings (cricketer)}} || [[Kolkata Knight Riders]] || 100 || 130
+|-
+|  {{sortname|Praveen|Kumar|dab=cricketer}} || [[Gujarat Lions]] || 50 || 350
+|-
+| {{sortname|Tim|Southee}} || [[Mumbai Indians]] || 100 || 250
+|-
+|  {{sortname|Mohit|Sharma}} || [[Kings XI Punjab]] || 150 || 650
+|-
+|  {{sortname|Carlos|Brathwaite}} || [[Delhi Daredevils]] || 30 || 420
+|-
+|  {{sortname|Marcus|Stoinis}} || [[Kings XI Punjab]] || 30 || 55
+|-
+| {{sortname|Mustafizur|Rahman}} || [[Sunrisers Hyderabad]] || 50 || 140
+|-
+|  {{sortname|Jaydev|Unadkat}} || [[Kolkata Knight Riders]] || 30 || 160
+|-
+|  {{sortname|Kyle|Abbott|Kyle Abbott (cricketer)}} || [[Kings XI Punjab]] || 30 || 210
+|-
+|  {{sortname|Barinder|Sran}} || [[Sunrisers Hyderabad]] || 50 || 120
+|-
+|  {{sortname|Abhimanyu|Mithun}} || [[Sunrisers Hyderabad]] || 30 || 30
+|-
+|  {{sortname|R. P.|Singh}} || [[Rising Pune Supergiant]] || 30 || 30
+|-
+|  {{sortname|Travis|Head}} || [[Royal Challengers Bangalore]] || 30 || 50
+|-
+|  {{sortname|Sachin|Baby}} || [[Royal Challengers Bangalore]] || 10 || 10
+|-
+|  {{sortname|Karun|Nair}} || [[Delhi Daredevils]] || 10 || 400
+|-
+|  {{sortname|Paras|Dogra}} || [[Gujarat Lions]] || 10 || 400
+|-
+|  {{sortname|Ishan|Kishan}} || [[Gujarat Lions]] || 10 || 35
+|-
+|  {{sortname|Rishabh|Pant}} || [[Delhi Daredevils]] || 10 || 190
+|-
+|  {{sortname|Eklavya|Dwivedi}} || [[Gujarat Lions]] || 20 || 100
+|-
+|  {{sortname|Aditya|Tare}} || [[Sunrisers Hyderabad]] || 20 || 120
+|-
+|  {{sortname|Iqbal|Abdulla}} || [[Royal Challengers Bangalore]] || 10 || 10
+|-
+|  {{sortname|Deepak|Hooda}} || [[Sunrisers Hyderabad]] || 10 || 420
+|-
+|  {{sortname|Ankit|Sharma|Ankit Sharma (cricketer)}} || [[Rising Pune Supergiant]] || 10 || 10
+|-
+|  {{sortname|Pawan|Negi}} || [[Delhi Daredevils]] || 30 || 850
+|-
+|  {{sortname|Rajat|Bhatia}} || [[Rising Pune Supergiant]] || 30 || 60
+|-
+|  {{sortname|Pradeep|Sangwan}} || [[Gujarat Lions]] || 20 || 20
+|-
+|  {{sortname|Nathu|Singh|Nathu Singh (cricketer)}} || [[Mumbai Indians]] || 10 || 320
+|-
+|  {{sortname|Ishwar|Pandey}} || [[Rising Pune Supergiant]] || 20 || 20
+|-
+|  {{sortname|Ankit|Rajpoot}} || [[Kolkata Knight Riders]] || 10 || 150
+|-
+|  {{sortname|Pravin|Tambe}} || [[Gujarat Lions]] || 10 || 20
+|-
+|  {{sortname|Shivil|Kaushik}} || [[Gujarat Lions]] || 10 || 10
+|-
+|  {{sortname|Sarabjit|Ladda}} || [[Gujarat Lions]] || 10 || 10
+|-
+|  {{sortname|Murugan|Ashwin}} || [[Rising Pune Supergiant]] || 10 || 450
+|-
+|  {{sortname|KC|Cariappa|KC Cariappa (cricketer)}} || [[Kings XI Punjab]] || 10 || 80
+|-
+|  {{sortname|Aaron|Finch}} || [[Gujarat Lions]] || 100 || 100
+|-
+| {{sortname|Sam|Billings}} || [[Delhi Daredevils]] || 30 || 30
+|-
+|  {{sortname|Tirumalasetti|Suman}} || [[Sunrisers Hyderabad]] || 10 || 10
+|-
+|  {{sortname|Ankush|Bains}} || [[Rising Pune Supergiant]] || 10 || 10
+|-
+|  {{sortname|Umang|Sharma}} || [[Gujarat Lions]] || 10 || 10
+|-
+|  {{sortname|Peter|Handscomb}} || [[Rising Pune Supergiant]] || 30 || 30
+|-
+|  {{sortname|Jitesh|Sharma}} || [[Mumbai Indians]] || 10 || 10
+|-
+|  {{sortname|Armaan|Jaffer}} || [[Kings XI Punjab]] || 10 || 10
+|-
+|  {{sortname|Jason|Holder}} || [[Kolkata Knight Riders]] || 50 || 70
+|-
+| {{sortname|Thisara|Perera}} || [[Rising Pune Supergiant]] || 100 || 100
+|-
+|  {{sortname|Ben|Cutting}} || [[Sunrisers Hyderabad]] || 50 || 50
+|-
+|  {{sortname|Andrew|Tye}} || [[Gujarat Lions]] || 30 || 50
+|-
+|  {{sortname|Praveen|Dubey}} || [[Royal Challengers Bangalore]] || 10 || 35
+|-
+|  {{sortname|Rajagopal|Sathish}} || [[Kolkata Knight Riders]] || 20 || 20
+|-
+|  {{sortname|Vijay|Shankar|Vijay Shankar (cricketer)}} || [[Sunrisers Hyderabad]] || 10 || 35
+|-
+|  {{sortname|Shadab|Jakati}} || [[Gujarat Lions]] || 20 || 20
+|-
+|  {{sortname|Akshay|Karnewar}} || [[Royal Challengers Bangalore]] || 10 || 10
+|-
+|  {{sortname|Akshdeep|Nath}} || [[Gujarat Lions]] || 10 || 10
+|-
+|  {{sortname|Manan|Sharma}} || [[Kolkata Knight Riders]] || 10 || 10
+|-
+|  {{sortname|Baba|Aparajith}} || [[Rising Pune Supergiant]] || 10 || 10
+|-
+|  {{sortname|Deepak|Chahar}} || [[Rising Pune Supergiant]] || 10 || 10
+|-
+|  {{sortname|Kishore|Kamath}} || [[Mumbai Indians]] || 10 || 140
+|-
+|  {{sortname|Pardeep|Sahu}} || [[Kings XI Punjab]] || 10 || 10
+|-
+|  {{sortname|Krunal|Pandya}} || [[Mumbai Indians]] || 10 || 200
+|-
+|  {{sortname|Deepak|Punia|dab=cricketer}} || [[Mumbai Indians]] || 10 || 10
+|-
+|  {{sortname|Swapnil|Singh}} || [[Kings XI Punjab]] || 10 || 10
+|-
+|  {{sortname|Khaleel|Ahmed}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|  {{sortname|Jaydev|Shah}} || [[Gujarat Lions]] || 20 || 20
+|-
+|  {{sortname|Pratyush|Singh}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|  {{sortname|Ashok|Dinda}} || [[Rising Pune Supergiant]] || 50 || 50
+|-
+|  {{sortname|Kane|Richardson}} || [[Royal Challengers Bangalore]] || 200 || 200
+|-
+| {{sortname|Samuel|Badree}} || [[Royal Challengers Bangalore]] || 50 || 50
+|-
+|  {{sortname|Joel|Paris}} || [[Delhi Daredevils]] || 30 || 30
+|-
+|  {{sortname|Scott|Boland}} || [[Rising Pune Supergiant]] || 50 || 50
+|-
+|  {{sortname|Vikramjeet|Malik}} || [[Royal Challengers Bangalore]] || 20 || 20
+|-
+|  {{sortname|Pawan|Suyal}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|  {{sortname|Adam|Zampa}} || [[Rising Pune Supergiant]] || 30 || 30
+|-
+|  {{sortname|Amit|Mishra|Amit Mishra (cricketer, born 1991)}} || [[Gujarat Lions]] || 10 || 10
+|-
+|  {{sortname|Jaskaran|Singh|Jaskaran Singh (cricketer, born 1991)}} || [[Rising Pune Supergiant]] || 10 || 10
+|-
+|  {{sortname|Chama|Milind}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|  {{sortname|Vikas|Tokas}} || [[Royal Challengers Bangalore]] || 10 || 10
+|-
+|  {{sortname|Farhaan|Behardien}} || [[Kings XI Punjab]] || 30 || 30
+|-
+|  {{sortname|Akhil|Herwadkar}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|  {{sortname|Mahipal|Lomror}} || [[Delhi Daredevils]] || 10 || 10
+|-
+|}
+
+==Support staff changes==
+* In October 2015, [[Jacques Kallis]] was appointed head coach of the [[Kolkata Knight Riders]]. Kallis, who was the batting consultant during the 2015 season, replaced [[Trevor Bayliss]] at the position.<ref>{{cite web|title=IPL: Jacques Kallis appointed KKR head coach|url=https://timesofindia.indiatimes.com/news/IPL-Jacques-Kallis-appointed-KKR-head-coach/articleshow/49484884.cms|publisher=Times of India|access-date=5 January 2016}}</ref>
+* In October 2015, [[Simon Katich]] was appointed assistant coach of [[Kolkata Knight Riders]], replacing [[Vijay Dahiya]].<ref>{{cite web|title=Simon Katich named KKR assistant coach|url=http://www.espncricinfo.com/ipl-kolkata/content/story/934438.html|publisher=ESPNcricinfo|access-date=5 January 2016}}</ref>
+* In December 2015, [[Anil Kumble]] stepped down as the mentor of [[Mumbai Indians]].<ref>{{cite web|title=Anil Kumble quits Mumbai Indians over conflict issue|url=http://indianexpress.com/article/sports/cricket/anil-kumble-steps-down-as-chief-mentor-of-mumbai-indians/|publisher=The Indian Express|access-date=5 January 2016}}</ref>
+* In December 2015, [[Gary Kirsten]] was sacked as the [[Delhi Daredevils]] head coach.<ref>{{cite web|last1=Gollapudi|first1=Nagraj|title=Daredevils remove Kirsten as head coach|url=http://www.espncricinfo.com/india/content/story/949371.html|publisher=ESPNcricinfo|access-date=5 January 2016}}</ref>
+* In January 2016, [[Stephen Fleming]] was appointed as the head coach of [[Rising Pune Supergiants]].
+* In February 2016, [[Virender Sehwag]] was appointed as the mentor of [[Kings XI Punjab]].
+* In February 2016, [[Brad Hodge]] was appointed as the coach of [[Gujarat Lions]].
+* In February 2016, [[Rising Pune Supergiants]] appointed [[Hrishikesh Kanitkar]] as their assistant coach.
+* In February 2016, [[Gujarat Lions]] appointed [[Heath Streak]] as their bowling coach.
+* In February 2016, [[Rising Pune Supergiants]] appointed [[Eric Simons]] as their bowling coach.
+* In March 2016, [[Paddy Upton]] was appointed head coach of the [[Delhi Daredevils]], while [[Rahul Dravid]] was appointed as the team's mentor.
+
+==Withdrawn players==
+The following players withdrew from the tournament either due to injuries or because of other reasons.<ref>{{cite news|title=11 Players Retired Hurt, 2016 Indian Premier League Crippled by Injuries|url=http://sports.ndtv.com/indian-premier-league-2016/news/258067-11-players-retire-hurt-2016-indian-premier-league-crippled-by-injuries|access-date=3 May 2016|work=NDTV Sports}}</ref>
+
+{| class="wikitable sortable" style="font-size:95%"
+|-
+! Player
+! Team
+! Reason
+! Announcement date
+! Replacement
+! Signing date
+|-
+|  [[Joel Paris]]
+| [[Delhi Daredevils]]
+| Shin injury
+| 7 April 2016
+| 
+|
+|-
+|  [[Shaun Marsh]]
+| [[Kings XI Punjab]]
+| Back injury
+| 2 May 2016
+|  [[Hashim Amla]]
+| 3 May 2016
+|-
+|  [[Glenn Maxwell]]
+| [[Kings XI Punjab]]
+| Side strain
+| 16 May 2016
+| 
+|
+|-
+|  [[Marcus Stoinis]]
+| [[Kings XI Punjab]]
+| Personal reasons
+| 17 May 2016
+| 
+|
+|-
+|  [[John Hastings (cricketer)|John Hastings]]
+| [[Kolkata Knight Riders]]
+| Ankle injury
+| 18 April 2016
+|  [[Shaun Tait]]
+| 11 May 2016
+|-
+|  [[Lendl Simmons]]
+| [[Mumbai Indians]]
+| Lower back injury
+| 13 April 2016
+|  [[Martin Guptill]]
+| 13 April 2016
+|-
+|  [[Lasith Malinga]]
+| [[Mumbai Indians]]
+| Knee injury
+| 17 April 2016
+|  [[Jerome Taylor]]
+| 27 April 2016
+|-
+|  [[Kevin Pietersen]]
+| [[Rising Pune Supergiants]]
+| Calf injury
+| 23 April 2016
+|  [[Usman Khawaja]]
+| 28 April 2016
+|-
+|  [[Faf du Plessis]]
+| [[Rising Pune Supergiants]]
+| Broken finger
+| 28 April 2016
+|  [[George Bailey (cricketer, born 1982)|George Bailey]]
+| 2 May 2016
+|-
+|  [[Mitchell Marsh]]
+| [[Rising Pune Supergiants]]
+| Side strain
+| 1 May 2016
+| 
+| 
+|-
+|  [[Steve Smith (cricketer)|Steve Smith]]
+| [[Rising Pune Supergiants]]
+| Wrist injury
+| 1 May 2016
+|  
+| 
+|-
+|  [[Samuel Badree]]
+| [[Royal Challengers Bangalore]]
+| Shoulder injury
+| 21 April 2016
+|  [[Tabraiz Shamsi]]
+| 21 April 2016
+|-
+|  [[Mitchell Starc]]
+| [[Royal Challengers Bangalore]]
+| Fitness issue
+| 25 April 2016
+|  [[Chris Jordan (cricketer)|Chris Jordan]]
+| 25 April 2016
+|-
+|  [[Adam Milne]]
+| [[Royal Challengers Bangalore]]
+| Hamstring injury
+| 6 May 2016
+|  
+| 
+|-
+|  [[Ashish Nehra]]
+| [[Sunrisers Hyderabad]]
+| Hamstring injury
+| 19 May 2016
+|  
+| 
+|-
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+
+{{Indian Premier League}}
+
+[[Category:2016 Indian Premier League|personnel changes]]
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

@@ -1,0 +1,792 @@
+{{short description|None}}
+{{Use dmy dates|date=December 2020}}
+
+This is a list of all personnel changes for the [[2011 Indian Premier League]] (IPL).
+
+==Retirement==
+{|class="wikitable"
+! Date || Name || Team(s) played (years) || Age || Notes || Ref.
+|-
+|align=center|16 May 2010|| [[Shane Bond]] || [[Kolkata Knight Riders]] <small>(2010)</small> ||align=center|34 ||  ||align=center|<ref>{{cite news |url=http://www.espncricinfo.com/newzealand/content/story/459605.html |title=Shane Bond retires from all cricket |first=Brydon |last=Coverdale |date=2010-05-14 |work=ESPNcricinfo |publisher=ESPN |access-date=2012-05-20 }}</ref>
+|-
+|align=center|16 September 2010|| [[Andrew Flintoff]] || [[Chennai Super Kings]] <small>(2009)</small> ||align=center|32 || Had missed the 2010 season due to injury.<ref>{{cite news |url=https://www.telegraph.co.uk/sport/cricket/andrewflintoff/6991156/Andrew-Flintoffs-latest-injury-likely-to-cost-him-1-million-IPL-contract.html |title=Andrew Flintoff's latest injury likely to cost him £1 million IPL contract |first=Nick |last=Hoult |date=2010-01-14 |work=The Telegraph|access-date=2012-05-20 }}</ref> ||align=center|<ref>{{cite news |url=http://www.espn.co.uk/cricket/sport/story/45510.html |title=Flintoff announces retirement from cricket |date=2010-09-16 |work=ESPNcricinfo |publisher=ESPN |access-date=2012-05-20 }}</ref>
+|-
+|align=center|December 2010|| [[Matthew Hayden]] || [[Chennai Super Kings]] <small>(2008–2010)</small> ||align=center|39 || Declined participation in the auction. ||align=center|<ref>{{cite news |url=http://www.trinidadexpress.com/sports/LARA_IN_DEMAND-112222109.html |title=Lara in Demand |date=2010-12-20 |publisher=Trinidad Express |access-date=2012-05-20 }}</ref>
+|-
+|align=center|4 January 2011||[[Anil Kumble]] || [[Royal Challengers Bangalore]] <small>(2008–2010)</small> ||align=center|40 || Became a mentor for the [[Royal Challengers Bangalore]]. || align=center|<ref>{{cite news |url=http://timesofindia.indiatimes.com/sports/cricket/ipl-2012/news/Kumble-retires-from-all-forms-of-cricket/articleshow/7214684.cms |title=Kumble retires from all forms of cricket |date=2011-01-04 |work=The Times of India|access-date=2012-05-20 }}</ref>
+|-
+|align=center|29 January 2011||[[Nathan Bracken]] || [[Royal Challengers Bangalore]] <small>(2008–2010)</small> ||align=center|33 || Declined participation in the auction. ||align=center|<ref>{{cite news |url=http://www.espncricinfo.com/ci/content/story/498663.html |title=Knee injury forces Nathan Bracken to retire |first=Peter |last=English |date=2011-01-29 |publisher=ESPN |work=ESPNcricinfo |access-date=2012-05-21 }}</ref>
+|}
+
+==Retained players==
+{| class="wikitable collapsible" style="text-align:center"
+|-
+!No
+!Player
+!{{Tooltip|Nat|Nationality}}
+!Salary
+|-
+!colspan="5"|[[Chennai Super Kings]]
+|-
+| 1
+| [[Mahendra Singh Dhoni]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,800,000
+|-
+| 2
+| [[Suresh Raina]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,300,000
+|-
+| 3
+| [[Murali Vijay]]
+|{{sort|India|{{flagicon|India}}}}
+| $900,000
+|-
+| 4
+| [[Albie Morkel]]
+|{{sort|India|{{flagicon|South Africa}}}}
+| $500,000
+|-
+!colspan="5"|[[Delhi Daredevils]]
+|-
+| 5
+| [[Virender Sehwag]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,800,000
+|-
+!colspan="5"|[[Mumbai Indians]]
+|-
+| 6
+| [[Sachin Tendulkar]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,800,000
+|-
+| 7
+| [[Harbhajan Singh]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,300,000
+|-
+| 8
+| [[Kieron Pollard]]
+|{{sort|India|{{flagicon|TTO}}}}
+| $900,000
+|-
+| 9
+| [[Lasith Malinga]]
+|{{sort|India|{{flagicon|Sri Lanka}}}}
+| $500,000
+|-
+!colspan="5"|[[Rajasthan Royals]]
+|-
+| 10
+| [[Shane Warne]]
+|{{sort|India|{{flagicon|Australia}}}}
+| $1,800,000
+|-
+| 11
+| [[Shane Watson]]
+|{{sort|Australia|{{flagicon|Australia}}}}
+| $1,300,000
+|-
+!colspan="5"|[[Royal Challengers Bangalore]]
+|-
+| 12
+| [[Virat Kohli]]
+|{{sort|India|{{flagicon|India}}}}
+| $1,800,000
+|}
+
+==Auction==
+The players auction for the [[2011 Indian Premier League]] (fourth season) was held on 8 and 9 January 2011 at the ITC Royal Gardenia, Bangalore.<ref>{{cite news|title=IPL 4 auction: Ten bidders, 350 players, 16 hrs and $75m |url=http://timesofindia.indiatimes.com/iplarticleshow/7237640.cms |access-date=8 January 2011 |newspaper=[[The Times of India]]|date=7 January 2011 |url-status=dead |archiveurl=https://web.archive.org/web/20110111012233/http://timesofindia.indiatimes.com/iplarticleshow/7237640.cms |archivedate=11 January 2011 }}</ref> The auction comprised 350 players (reduced from an initial list of 416 players) put for auction in [[English auction]]. Each player in the auction pool had a bidding base price under which franchise owners could not bid. Players were allowed to set their base price between $200,000 to $400,000.
+
+There are reports that some teams spent $12&nbsp;million on players, despite the salary cap being $9&nbsp;million.<ref>{{citation|url=http://content.cricketnirvana.com/news/international/2011/january/news-20110111-195.html|publisher=cricketnirvana|title=A farce in the name of salary cap}}</ref>
+
+===Sold players===
+{| class="wikitable sortable"
+|-
+! Player
+! Team
+! Winning bid
+! Base price
+|-
+| {{sortname|Gautam|Gambhir}}
+| [[Kolkata Knight Riders]]
+| $2,400,000
+| $200,000
+|-
+| {{sortname|Yusuf|Pathan}}
+| [[Kolkata Knight Riders]]
+| $2,100,000
+| $300,000
+|-
+| {{sortname|Robin|Uthappa}}
+| [[Pune Warriors India]]
+| $2,100,000
+| $200,000
+|-
+| {{sortname|Rohit|Sharma}}
+| [[Mumbai Indians]]
+| $2,000,000
+| $200,000
+|-
+| {{sortname|Irfan|Pathan}}
+| [[Delhi Daredevils]]
+| $1,900,000
+| $200,000
+|-
+| {{sortname|Yuvraj|Singh}}
+| [[Pune Warriors India]]
+| $1,800,000
+| $400,000
+|-
+| {{sortname|Saurabh|Tiwary}}
+| [[Royal Challengers Bangalore]]
+| $1,600,000
+| $100,000
+|-
+| {{sortname|Mahela|Jayawardene}}
+| [[Kochi Tuskers Kerala]]
+| $1,500,000
+| $400,000
+|-
+| {{sortname|David|Hussey}}
+| [[Kings XI Punjab]]
+| $1,400,000
+| $200,000
+|-
+| {{sortname|Dale|Steyn}}
+| [[Deccan Chargers]]
+| $1,200,000
+| $200,000
+|-
+| {{sortname|Muttiah|Muralitharan}}
+| [[Kochi Tuskers Kerala]]
+| $1,100,000
+| $300,000
+|-
+| {{sortname|Cameron|White}}
+| [[Deccan Chargers]]
+| $1,100,000
+| $300,000
+|-
+| {{sortname|Jacques|Kallis}}
+| [[Kolkata Knight Riders]]
+| $1,100,000
+| $300,000
+|-
+| {{sortname|AB|de Villiers}}
+| [[Royal Challengers Bangalore]]
+| $1,100,000
+| $400,000
+|-
+| {{sortname|Ross|Taylor}}
+| [[Rajasthan Royals]]
+| $1,000,000
+| $400,000
+|-
+| {{sortname|Angelo|Mathews}}
+| [[Pune Warriors India]]
+| $950,000
+| $200,000
+|-
+| {{sortname|Ravindra|Jadeja}}
+| [[Kochi Tuskers Kerala]]
+| $950,000
+| $100,000
+|-
+| {{sortname|Johan|Botha|Johan Botha (cricketer)}}
+| [[Rajasthan Royals]]
+| $950,000
+| $200,000
+|-
+| {{sortname|Dinesh|Karthik}}
+| [[Kings XI Punjab]]
+| $900,000
+| $200,000
+|-
+| {{sortname|Piyush|Chawla}}
+| [[Kings XI Punjab]]
+| $900,000
+| $100,000
+|-
+| [[Sreesanth]]
+| [[Kochi Tuskers Kerala]]
+| $900,000
+| $200,000
+|-
+| {{sortname|Adam|Gilchrist}}
+| [[Kings XI Punjab]]
+| $900,000
+| $400,000
+|-
+| {{sortname|Zaheer|Khan}}
+| [[Royal Challengers Bangalore]]
+| $900,000
+| $300,000
+|-
+| {{sortname|Dan|Christian}}
+| [[Deccan Chargers]]
+| $900,000
+| $50,000
+|-
+| {{sortname|Ravichandran|Ashwin}}
+| [[Chennai Super Kings]]
+| $850,000
+| $100,000
+|-
+| {{sortname|Ashish|Nehra}}
+| [[Pune Warriors India]]
+| $850,000
+| $200,000
+|-
+| {{sortname|Andrew|Symonds}}
+| [[Mumbai Indians]]
+| $850,000
+| $300,000
+|-
+| {{sortname|Subramaniam|Badrinath}}
+| [[Chennai Super Kings]]
+| $800,000
+| $100,000
+|-
+| {{sortname|Praveen|Kumar|dab=cricketer}}
+| [[Kings XI Punjab]]
+| $800,000
+| $200,000
+|-
+| {{sortname|Abhishek|Nayar}}
+| [[Kings XI Punjab]]
+| $800,000
+| $50,000
+|-
+| {{sortname|David|Warner|David Warner (cricketer)}}
+| [[Delhi Daredevils]]
+| $750,000
+| $200,000
+|-
+| {{sortname|Umesh|Yadav}}
+| [[Delhi Daredevils]]
+| $750,000 
+| $50,000
+|-
+| {{sortname|Munaf|Patel}}
+| [[Mumbai Indians]]
+| $700,000
+| $100,000
+|-
+| {{sortname|Venugopal|Rao|Yalaka Venugopal Rao}}
+| [[Delhi Daredevils]]
+| $700,000 
+| $100,000
+|-
+| {{sortname|Kumar|Sangakkara}}
+| [[Deccan Chargers]]
+| $700,000
+| $300,000
+|-
+| {{sortname|Cheteshwar|Pujara}}
+| [[Royal Challengers Bangalore]]
+| $700,000
+| $100,000
+|-
+| {{sortname|Doug|Bollinger}}
+| [[Chennai Super Kings]]
+| $700,000
+| $200,000
+|-
+| {{sortname|Dirk|Nannes}}
+| [[Royal Challengers Bangalore]]
+| $650,000
+| $200,000
+|-
+| {{sortname|Tillakaratne|Dilshan}}
+| [[Royal Challengers Bangalore]]
+| $650,000
+| $400,000
+|-
+| {{sortname|Kevin|Pietersen}}
+| [[Deccan Chargers]]
+| $650,000
+| $400,000
+|-
+| {{sortname|Daniel|Vettori}}
+| [[Royal Challengers Bangalore]]
+| $550,000
+| $400,000
+|-
+| {{sortname|Pragyan|Ojha}}
+| [[Deccan Chargers]]
+| $500,000
+| $200,000
+|-
+| {{sortname|Rahul|Dravid}}
+| [[Rajasthan Royals]]
+| $500,000
+| $400,000
+|-
+| {{sortname|Graeme|Smith}}
+| [[Pune Warriors India]]
+| $500,000
+| $400,000
+|-
+| {{sortname|RP|Singh}}
+| [[Kochi Tuskers Kerala]]
+| $500,000
+| $200,000
+|-
+| {{sortname|Lakshmipathy|Balaji}}
+| [[Kolkata Knight Riders]]
+| $500,000 
+| $100,000
+|-
+| {{sortname|Manoj|Tiwari|Manoj Tiwary (cricketer)}}
+| [[Kolkata Knight Riders]]
+| $475,000
+| $100,000
+|-
+| {{sortname|Morné|Morkel}}
+| [[Delhi Daredevils]]
+| $475,000
+| $100,000
+|-
+| {{sortname|Brendon|McCullum}}
+| [[Kochi Tuskers Kerala]]
+| $475,000
+| $400,000
+|-
+| {{sortname|Vinay|Kumar}}
+| [[Kochi Tuskers Kerala]]
+| $475,000 
+| $100,000
+|-
+| {{sortname|Ishant|Sharma}}
+| [[Deccan Chargers]]
+| $450,000
+| $200,000
+|-
+| {{sortname|Brad|Hodge}}
+| [[Kochi Tuskers Kerala]]
+| $425,000
+| $200,000
+|-
+| {{sortname|Shakib Al|Hasan}}
+| [[Kolkata Knight Riders]]
+| $425,000
+| $200,000
+|-
+| {{sortname|Michael|Hussey}}
+| [[Chennai Super Kings]]
+| $425,000
+| $200,000
+|-
+| {{sortname|Brett|Lee}}
+| [[Kolkata Knight Riders]]
+| $400,000
+| $400,000
+|-
+| {{sortname|Shaun|Marsh}}
+| [[Kings XI Punjab]]
+| $400,000
+| $400,000
+|-
+| {{sortname|Stuart|Broad}}
+| [[Kings XI Punjab]]
+| $400,000
+| $400,000
+|-
+| {{sortname|VVS|Laxman}}
+| [[Kochi Tuskers Kerala]]
+| $400,000
+| $300,000
+|-
+| {{sortname|Murali|Kartik}}
+| [[Pune Warriors India]]
+| $400,000
+| $200,000
+|-
+| {{sortname|Ashok|Dinda}}
+| [[Delhi Daredevils]]
+| $375,000 
+| $100,000
+|-
+| {{sortname|Eoin|Morgan}}
+| [[Kolkata Knight Riders]]
+| $350,000
+| $200,000
+|-
+| {{sortname|James|Hopes}}
+| [[Delhi Daredevils]]
+| $350,000
+| $200,000
+|-
+| {{sortname|Ryan|Harris|Ryan Harris (cricketer)}}
+| [[Kings XI Punjab]]
+| $325,000
+| $200,000
+|-
+| {{sortname|Brad|Haddin}}
+| [[Kolkata Knight Riders]]
+| $325,000
+| $200,000
+|-
+| {{sortname|Callum|Ferguson}}
+| [[Pune Warriors India]]
+| $300,000
+| $200,000
+|-
+| {{sortname|Aaron|Finch}}
+| [[Delhi Daredevils]]
+| $300,000
+| $100,000
+|-
+| {{sortname|Amit|Mishra}}
+| [[Deccan Chargers]]
+| $300,000
+| $100,000
+|-
+| {{sortname|Shikhar|Dhawan}}
+| [[Deccan Chargers]]
+| $300,000
+| $100,000
+|-
+| {{sortname|JP|Duminy}}
+| [[Deccan Chargers]]
+| $300,000
+| $200,000
+|-
+| {{sortname|Shaun|Tait}}
+| [[Rajasthan Royals]]
+| $300,000 
+| $300,000
+|-
+| {{sortname|Parthiv|Patel}}
+| [[Kochi Tuskers Kerala]]
+| $290,000
+| $100,000
+|-
+| {{sortname|Mitchell|Marsh}}
+| [[Pune Warriors India]]
+| $290,000 
+| $100,000
+|-
+| {{sortname|Manpreet|Gony}}
+| [[Deccan Chargers]]
+| $290,000
+| $50,000
+|-
+| {{sortname|Naman|Ojha}}
+| [[Delhi Daredevils]]
+| $270,000
+| $100,000
+|-
+| {{sortname|Tim|Paine}}
+| [[Pune Warriors India]]
+| $270,000
+| $100,000
+|-
+| {{sortname|Abhimanyu|Mithun}}
+| [[Royal Challengers Bangalore]]
+| $260,000
+| $100,000
+|-
+| {{sortname|Jaydev|Unadkat}}
+| [[Kolkata Knight Riders]]
+| $250,000
+| $50,000
+|-
+| {{sortname|Paul|Collingwood}}
+| [[Rajasthan Royals]]
+| $250,000
+| $200,000
+|-
+| {{sortname|Sudeep|Tyagi}}
+| [[Chennai Super Kings]]
+| $240,000
+| $50,000
+|-
+| {{sortname|Ajit|Agarkar}}
+| [[Delhi Daredevils]]
+| $210,000
+| $100,000
+|-
+| {{sortname|Steve|Smith|dab=cricketer}}
+| [[Pune Warriors India]]
+| $200,000
+| $200,000
+|-
+| {{sortname|Dwayne|Bravo}}
+| [[Chennai Super Kings]]
+| $200,000
+| $200,000
+|-
+| {{sortname|Owais|Shah}}
+| [[Kochi Tuskers Kerala]]
+| $200,000
+| $200,000
+|-
+| {{sortname|Scott|Styris}}
+| [[Chennai Super Kings]]
+| $200,000
+| $100,000
+|-
+| {{sortname|Davy|Jacobs}}
+| [[Mumbai Indians]]
+| $190,000
+| $20,000
+|-
+| {{sortname|Ramesh|Powar}}
+| [[Kochi Tuskers Kerala]]
+| $180,000
+| $100,000
+|-
+| {{sortname|Wayne|Parnell}}
+| [[Pune Warriors India]]
+| $160,000 
+| $100,000
+|-
+| {{sortname|Ryan|ten Doeschate}}
+| [[Kolkata Knight Riders]]
+| $150,000
+| $50,000
+|-
+| {{sortname|Jesse|Ryder}}
+| [[Pune Warriors India]]
+| $150,000
+| $100,000
+|-
+| {{sortname|Joginder|Sharma}}
+| [[Chennai Super Kings]]
+| $150,000 
+| $100,000
+|-
+| {{sortname|Charl|Langeveldt}}
+| [[Royal Challengers Bangalore]]
+| $140,000 
+| $100,000
+|-
+| {{sortname|Mohammad|Kaif}}
+| [[Royal Challengers Bangalore]]
+| $130,000
+| $100,000
+|-
+| {{sortname|Francois du|Plessis}}
+| [[Chennai Super Kings]]
+| $120,000
+| $20,000
+|-
+| {{sortname|Clint|McKay}}
+| [[Mumbai Indians]]
+| $110,000 
+| $100,000
+|-
+| {{sortname|Nathan|McCullum}}
+| [[Pune Warriors India]]
+| $100,000
+| $100,000
+|-
+| {{sortname|James|Franklin|James Franklin (cricketer)}}
+| [[Mumbai Indians]]
+| $100,000
+| $100,000
+|-
+| {{sortname|Wriddhiman|Saha}}
+| [[Chennai Super Kings]]
+| $100,000
+| $100,000
+|-
+| {{sortname|Jerome|Taylor}}
+| [[Pune Warriors India]]
+| $100,000
+| $100,000
+|-
+| {{sortname|James|Pattinson}}
+| [[Kolkata Knight Riders]]
+| $100,000
+| $100,000
+|-
+| {{sortname|Alfonso|Thomas}}
+| [[Pune Warriors India]]
+| $100,000
+| $50,000
+|-
+| {{sortname|Nuwan|Kulasekara}}
+| [[Chennai Super Kings]]
+| $100,000 
+| $100,000
+|-
+| {{sortname|Matthew|Wade}}
+| [[Delhi Daredevils]]
+| $100,000 
+| $100,000
+|-
+| {{sortname|Dimitri|Mascarenhas}}
+| [[Kings XI Punjab]]
+| $100,000
+| $100,000
+|-
+| {{sortname|Colin|Ingram|Colin Ingram (cricketer)}}
+| [[Delhi Daredevils]]
+| $100,000 
+| $100,000
+|-
+| {{sortname|Ben|Hilfenhaus}}
+| [[Chennai Super Kings]]
+| $100,000
+| $100,000
+|-
+| {{sortname|Pankaj|Singh|Pankaj Singh (cricketer)}}
+| [[Rajasthan Royals]]
+| $95,000 
+| $50,000
+|-
+| {{sortname|Rusty|Theron}}
+| [[Deccan Chargers]]
+| $85,000
+| $50,000
+|-
+| {{sortname|Suraj|Randiv}}
+| [[Chennai Super Kings]]
+| $80,000
+| $50,000
+|-
+| {{sortname|John|Hastings|John Hastings (cricketer)}}
+| [[Kochi Tuskers Kerala]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Andrew|McDonald|Andrew McDonald (cricketer)}}
+| [[Delhi Daredevils]]
+| $80,000 
+| $50,000
+|-
+| {{sortname|Thissara|Perera}}
+| [[Kochi Tuskers Kerala]]
+| $80,000
+| $50,000
+|-
+| {{sortname|Michael|Lumb|Michael Lumb (cricketer)}}
+| [[Deccan Chargers]]
+| $80,000
+| $50,000
+|-
+| {{sortname|Michael|Klinger}}
+| [[Kochi Tuskers Kerala]]
+| $75,000
+| $20,000
+|-
+| {{sortname|Johan|van der Wath}}
+| [[Royal Challengers Bangalore]]
+| $50,000
+| $50,000
+|-
+| {{sortname|Moises|Henriques}}
+| [[Mumbai Indians]]
+| $50,000
+| $50,000
+|-
+| {{sortname|George|Bailey|George Bailey (cricketer, born 1982)}}
+| [[Chennai Super Kings]]
+| $50,000
+| $50,000
+|-
+| {{sortname|Roelof|van der Merwe}}
+| [[Delhi Daredevils]]
+| $50,000 
+| $50,000
+|-
+| {{sortname|Luke|Pomersbach}}
+| [[Royal Challengers Bangalore]]
+| $50,000
+| $20,000
+|-
+| {{sortname|Rilee|Rossouw}}
+| [[Royal Challengers Bangalore]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Nuwan|Pradeep}}
+| [[Royal Challengers Bangalore]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Chris|Lynn}}
+| [[Deccan Chargers]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Travis|Birt}}
+| [[Delhi Daredevils]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Nathan|Rimmington}}
+| [[Kings XI Punjab]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Jonathan|Vandiar}}
+| [[Royal Challengers Bangalore]]
+| $20,000 
+| $20,000
+|-
+| {{sortname|Aiden|Blizzard}}
+| [[Mumbai Indians]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Robert|Frylinck}}
+| [[Delhi Daredevils]]
+| $20,000
+| $20,000
+|-
+| {{sortname|Stephen|O'Keefe}}
+| [[Kochi Tuskers Kerala]]
+| $20,000
+| $20,000
+|}
+
+==Replacement signings==
+Many franchises signed players after the IPL auction, as replacement of contracted players who were not available to play due to injuries and national commitments. Under IPL rules, the replacements had to be chosen from the pool of players who went unsold in the January auction, and could not be paid more than the players they were replacing, though they could be paid less.<ref name=autogenerated1>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/509830.html Indian Premier League 2011: Kings XI Punjab sign David Miller | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+
+{| class="wikitable sortable"
+|-
+! Player
+! Replaced
+! Team
+! Price
+! class="unsortable" | Reason for replacement
+|-
+|  [[Tim Southee]] ||  [[Ben Hilfenhaus]] || [[Chennai Super Kings]] ||$100,000 || Injury<ref>[http://www.chennaisuperkings.com/news/NewsContent.aspx?NewsID=343 The Official Website of Chennai Super Kings – CHAMPIONS 2011<!-- Bot generated title -->]</ref>
+|-
+|  [[Chris Gayle]] ||  [[Dirk Nannes]] ||[[Royal Challengers Bangalore]] ||$650,000 || Injury – side strain<ref>{{cite news| url=https://timesofindia.indiatimes.com/sports/cricket/ipl-2011/news/Gayle-arrives-to-replace-injured-Nannes/articleshow/8032025.cms | archive-url=https://web.archive.org/web/20120606143819/http://articles.timesofindia.indiatimes.com/2011-04-20/news/29451530_1_chris-gayle-rcb-dwayne-bravo | url-status=live | archive-date=6 June 2012 | work=[[The Times of India]] | title=Gayle arrives to replace injured Nannes | date=20 April 2011}}</ref>
+|-
+|  [[Jacob Oram]] ||  [[Paul Collingwood]] ||[[Rajasthan Royals]] ||$250,000 || Injury – damaged cartilage in right knee<ref>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/509760.html IPL 2011: Jacob Oram takes injured Paul Collingwood's IPL place | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+|-
+|  [[Ryan McLaren]] ||  [[Stuart Broad]] ||[[Kings XI Punjab]] ||$250,000 || Injury – side strain<ref>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/508522.html IPL news: Kings XI Punjab sign Ryan McLaren | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+|-
+|  [[David Miller (South African cricketer)|David Miller]] ||  [[Dimitri Mascarenhas]] ||[[Kings XI Punjab]] ||$100,000 || Surgery – to fix achilles heel injury<ref name=autogenerated1 />
+|-
+|  [[Mark Boucher]] ||  [[Brad Haddin]] ||[[Kolkata Knight Riders]] ||$325,000 || Injury – middle finger<ref>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/513063.html Indian Premier League 2011: Haddin ruled out of IPL with finger injury | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+|-
+|  [[Sourav Ganguly]] ||  [[Ashish Nehra]] ||[[Pune Warriors India]] ||$400,000 || Injury – finger<ref>[http://sports.ndtv.com/ipl/news/item/172906-ganguly-joins-ipl-to-play-for-pune-warriors IPL 4: Sourav Ganguly to play for Pune Warriors | News | NDTVSports.com<!-- Bot generated title -->]</ref>
+|-
+|  [[James Faulkner (cricketer)|James Faulkner]] ||  [[Angelo Mathews]] ||[[Pune Warriors India]] ||$100,000 || Injury – leg<ref>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/511364.html Indian Premier League 2011: James Faulkner replaces Angelo Mathews in Pune squad | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+|-
+|  [[Ray Price (cricketer)|Ray Price]] ||  [[Moises Henriques]] ||[[Mumbai Indians]] ||$50,000 || Injury – adductor muscle<ref>[http://www.espncricinfo.com/indian-premier-league-2011/content/story/512305.html Indian Premier League 2011: Zimbabwe's Ray Price joins Mumbai Indians squad | Cricket News | Indian Premier League 2011 | ESPNcricinfo<!-- Bot generated title -->]</ref>
+|-
+|  [[Dilhara Fernando]] ||  [[Clint McKay]] ||[[Mumbai Indians]] ||$100,000 || Injury – stress fracture in left foot
+|}
+
+==See also==
+* [[List of 2010 Indian Premier League personnel changes]]
+* [[2011 Indian Premier League]]
+
+==References==
+{{reflist}}
+
+{{Indian Premier League}}
+
+[[Category:2011 Indian Premier League|Personnel changes]]
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

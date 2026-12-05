@@ -1,0 +1,677 @@
+{{short description|none}}
+{{Use Indian English|date=January 2014}}
+{{Use dmy dates|date=January 2014}}
+This is a list of all '''personnel changes''' for the '''[[2014 Indian Premier League]]'''(IPL). This was the second season after 2011 to have all players, apart from a selection of retained players, return to the auction pool (first in [[List of 2011 Indian Premier League personnel changes|2011]]).<ref name=auction>{{cite news |url=http://timesofindia.indiatimes.com/sports/cricket/ipl/news/IPL-teams-can-retain-5-players-for-Rs-39-crore/articleshow/26754410.cms |title=IPL teams can retain 5 players for Rs 39 crore |work=The Times of India |date=3 December 2013 |access-date=16 December 2013 |last=Basu |first=Indranil }}</ref>
+
+==Retirement==
+{|class="wikitable"
+|-
+!Date
+!Name
+!Team(s) played (years)
+!Age
+! Notes 
+|-
+|align=center|18 May 2013|| [[Adam Gilchrist]]<ref>{{cite news|title=Kings XI go down with a bang |first=Sidharth |last=Monga |date=18 May 2013 |url=http://www.espncricinfo.com/indian-premier-league-2013/content/story/636575.html |publisher=ESPN |work=ESPNcricinfo |access-date=29 January 2014 }}</ref> || [[Deccan Chargers]] <small>(2008–2010)</small><br/>[[Kings XI Punjab]] <small>(2011–2013)</small> ||align=center|41 ||
+|-
+|align=center|October 2013|| [[Ricky Ponting]]<ref>{{cite news|title=Ricky Ponting will retire from all forms of cricket in October |date=20 June 2013 |url=https://www.bbc.com/sport/0/cricket/22992059 |publisher=BBC |access-date=29 January 2014 }}</ref> || [[Kolkata Knight Riders]] <small>(2008)</small><br/>[[Mumbai Indians]] <small>(2013)</small> ||align=center|38 || Was not included in the squad for the [[2013 Champions League Twenty20]]
+|-
+|align=center|6 October 2013||  [[Sachin Tendulkar]]<ref name=clt20>{{cite news |url=http://www.espncricinfo.com/champions-league-twenty20-2013/content/story/677039.html |title=Two legends, but only one perfect finish |first=Devashish |last=Fuloria |date=6 October 2013 |publisher=ESPN |work=ESPNcricinfo |access-date=29 January 2014 }}</ref> || Mumbai Indians <small>(2008–2013)</small> ||align=center|40 ||
+|-
+|align=center|6 October 2013||[[Rahul Dravid]]<ref name=clt20/> ||[[Royal Challengers Bangalore]]<small>(2008–2010)</small><br/>[[Rajasthan Royals]] <small>(2011–2013)</small> ||align=center|40 ||
+|}
+
+==Retained players==
+All IPL franchise teams were allowed to retain a maximum of five players (at most four Indian capped players) and the rest of the players entered the auction pool. Teams had until 10 January 2014 to announce their list of retained players.<ref name=auction/>
+
+<div class="thumb floatright">
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Team summary
+|-
+! Team !! Retained !! Rights<br/>to match !! Salary cap<br/>deduction !! Purse Left
+|-
+| style="text-align:left" | Bangalore || 3 || 1 || {{INR}}29.5 crores<ref name=rcb>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708403.html |title=RCB retain Kohli, Gayle and de Villiers |date=9 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}4.76 m) || {{INR}}30.5 crores
+|-
+| style="text-align:left" | Chennai || 5 || 1 || {{INR}}39 crores<ref name=csk>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708517.html |title=CSK retain Dhoni, Raina, Ashwin, Jadeja, Bravo |date=9 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}6.29 m) || {{INR}}21 crores
+|-
+| style="text-align:left" | Delhi ||  0 || 3 || {{INR}}0 crores<ref name=delhi>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708765.html |title=Daredevils don't retain any players |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref> || {{INR}}60 crores
+|-
+| style="text-align:left" | Hyderabad ||  2 || 2 || {{INR}}22 crores<ref name=hyde>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708745.html |title=Sunrisers retain Dhawan and Steyn |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}3.55 m) || {{INR}}38 crores
+|-
+| style="text-align:left" | Punjab || 2 || 2  || {{INR}}16.5 crores<ref name=kings>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708729.html |title=Kings XI surprise with Vohra and Miller retention |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}2.66 m) || {{INR}}43.5 crores
+|-
+| style="text-align:left" | Kolkata ||  2 || 2 || {{INR}}22 crores<ref name=kolk>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708715.html |title=Knight Riders retain Gambhir and Narine |first=Nagraj |last=Gollapudi |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}3.55 m) || {{INR}}38 crores
+|-
+| style="text-align:left" | Mumbai ||  5 || 1 || {{INR}}39 crores<ref name=mumb>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708649.html |title=Mumbai retain Rohit, Malinga, Pollard, Harbhajan and Rayudu |first=Nagraj |last=Gollapudi |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}6.29 m) || {{INR}}21 crores
+|-
+| style="text-align:left" | Rajasthan || 5 || 1 || {{INR}}37.5 crores<ref name=rr>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/708569.html |title=Royals retain Samson, Binny, Rahane, Watson, Faulkner |first=Nagraj |last=Gollapudi |date=10 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=10 January 2014 }}</ref><br/>({{USD}}6.05 m) || {{INR}}22.5 crores
+|}
+</div>
+
+{| class="wikitable sortable"
+|-
+! Nat
+! Player
+! Team                            
+! Price In INR lakh 
+|-
+| {{flagicon|IND}}
+| {{sortname|Mahendra Singh|Dhoni}}
+| [[Chennai Super Kings]]<ref name=csk/>
+| 1250
+|-
+| {{flagicon|IND}}
+| {{sortname|Suresh|Raina}}
+| [[Chennai Super Kings]]<ref name=csk/>
+| 950
+|-
+| {{flagicon|IND}}
+| {{sortname|Ravichandran|Ashwin}}
+| [[Chennai Super Kings]]<ref name=csk/>  
+| 750                            
+|-                                
+| {{flagicon|IND}}
+| {{sortname|Ravindra|Jadeja}}
+| [[Chennai Super Kings]]<ref name=csk/>   
+| 550
+|-
+| {{flagicon|TTO}}
+| {{sortname|Dwayne|Bravo}}
+| [[Chennai Super Kings]]<ref name=csk/>  
+| 400                            
+|-
+| {{flagicon|RSA}}
+| {{sortname|David|Miller|dab=South African cricketer}}
+| [[Kings XI Punjab]]<ref name=kings/>                      
+| 1250                           
+|-
+| {{flagicon|IND}}
+| {{sortname|Manan|Vohra}}
+| [[Kings XI Punjab]]<ref name=kings/>                      
+| 400
+|-
+| {{flagicon|IND}}
+| {{sortname|Gautam |Gambhir}}
+| [[Kolkata Knight Riders]]<ref name=kolk/> 
+| 1250
+|-
+| {{flagicon|TTO}}
+| {{sortname|Sunil|Narine}}
+| [[Kolkata Knight Riders]]<ref name=kolk/> 
+| 950
+|-
+| {{flagicon|IND}}
+| {{sortname|Rohit|Sharma}}
+| [[Mumbai Indians]]<ref name=mumb/> 
+| 1250                           
+|-
+| {{flagicon|SL}}
+| {{sortname|Lasith|Malinga}}
+| [[Mumbai Indians]]<ref name=mumb/> 
+| 950
+|-
+| {{flagicon|TTO}}
+| {{sortname|Kieron|Pollard}}
+| [[Mumbai Indians]]<ref name=mumb/> 
+| 750
+|-
+| {{flagicon|IND}}
+| {{sortname|Harbhajan|Singh}}
+| [[Mumbai Indians]]<ref name=mumb/> 
+| 550
+|-
+| {{flagicon|IND}}
+| {{sortname|Ambati|Rayudu}}
+| [[Mumbai Indians]]<ref name=mumb/> 
+| 400                           
+|-
+| {{flagicon|AUS}}
+| {{sortname|Shane|Watson}}
+| [[Rajasthan Royals]]<ref name=rr/>   
+| 1250                           
+|-
+| {{flagicon|AUS}}
+| {{sortname|James|Faulkner|James Faulkner (cricketer)}}
+| [[Rajasthan Royals]]<ref name=rr/>   
+| 950
+|-
+| {{flagicon|IND}}
+| {{sortname|Ajinkya|Rahane}}
+| [[Rajasthan Royals]]<ref name=rr/>   
+| 750
+|-
+| {{flagicon|IND}}
+| {{sortname|Stuart|Binny}}
+| [[Rajasthan Royals]]<ref name=rr/>   
+| 550                            
+|-
+| {{flagicon|IND}}
+| {{sortname|Sanju|Samson}}
+| [[Rajasthan Royals]]<ref name=rr/>   
+| 400
+|-
+| {{flagicon|IND}}
+| {{sortname|Virat|Kohli}}
+| [[Royal Challengers Bangalore]]<ref name=rcb/>
+| 1250
+|-
+| {{flagicon|JAM}}
+| {{sortname|Chris|Gayle}}
+| [[Royal Challengers Bangalore]]<ref name=rcb/>
+| 950
+|-
+| {{flagicon|RSA}}
+| {{sortname|AB|de Villiers}}
+| [[Royal Challengers Bangalore]]<ref name=rcb/>
+| 750
+|-
+| {{flagicon|IND}}
+| {{sortname|Shikhar|Dhawan}}
+| [[Sunrisers Hyderabad]]<ref name=hyde/>
+| 1250
+|-
+| {{flagicon|RSA}}
+| {{sortname|Dale|Steyn}}
+| [[Sunrisers Hyderabad]]<ref name=hyde/>
+| 950
+|}
+
+==Auction==
+The players auction took place on 12 and 13 February at Bangalore. On 12 February, capped players (players that were selected to play for their home country anytime before) were auctioned. Next day uncapped players were auctioned. Franchise-selected unsold capped and uncapped players were auctioned at the end of 2nd day.<ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/703627.html |title=IPL franchises allowed to retain up to five players |date=24 December 2013 |publisher=ESPN |work=ESPNcricinfo |access-date=5 January 2014 }}</ref><ref>{{cite news |url=http://timesofindia.indiatimes.com/liveblog/30258096.cms |title=IPL 7 Players' Auction Full Coverage |date=13 February 2014  |publisher=Times of India |access-date=16 February 2014 }}</ref>
+
+A total of 912 players entered the auction. On 29 January 2014, the first list of 233 capped players was announced in the auction but the list did not contain any Pakistani players while big names such as [[Michael Clarke (cricketer)|Michael Clarke]], [[Stuart Broad]] and [[Kumar Sangakkara]] were conspicuous by their absence.<ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/713671.html |title=Johnson, Haddin valued at top base price for IPL auction |date=29 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=31 January 2014 }}</ref><ref name="auctionlistcap">{{cite news |url=http://static.espncricinfo.com/db/DOWNLOAD/100/0123/2014_Auction_Register__Capped___to_franchises_25_Jan.pdf |title=2014 Auction Register – CAPPED PLAYERS – as at 25 January 2014 |date=9 February 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=31 January 2014 }}</ref> On 30 January 2014, the list was updated with uncapped players making a long list of 895 players (224 capped and 651 uncapped) which had to be shortlisted by IPL teams for auction by 3 February. [[Pinal Shah]] who was mistakenly added in the list of capped players in first list was moved to list of uncapped players. Three international [[List of International Cricket Council members#Associate Members|associate]] players were kept in list of uncapped players but [[Ryan ten Doeschate]], only associate player who has played in IPL, was kept in the list of capped players.<ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/714115.html |title=IPL longlist features 651 uncapped players |date=30 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=31 January 2014 }}</ref><ref name="auctionlistpre">{{cite news |url=http://static.cricinfo.com/db/DOWNLOAD/100/0125/IPL_2014_Auction_Register__29_Ja.pdf |title=2014 Auction Register – as at 29 January 2014 |date=30 January 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=31 January 2014 }}</ref> The list was shortlisted to 514 players including 219 capped players (50 Indians and 169 overseas players) and 292 uncapped players (255 Indians and 37 overseas players) by IPL teams.<ref name="auctionlistfin">{{cite news |url=http://www.iplt20.com/news/2014/announcements/4272/list-of-players-featuring-in-2014-pepsi-ipl-player-auction |title=List of players featuring in 2014 Pepsi IPL Player Auction |date=6 February 2014 |access-date=7 February 2014 |url-status=dead |archiveurl=https://web.archive.org/web/20140210095352/http://www.iplt20.com/news/2014/announcements/4272/list-of-players-featuring-in-2014-pepsi-ipl-player-auction |archivedate=10 February 2014 |df=dmy-all }}</ref> Three associate capped players including Ryan ten Doeschate were kept under the uncapped section.<ref>{{cite news |url=https://timesofindia.indiatimes.com/sports/cricket/ipl/news/Associate-players-in-uncapped-pool-for-IPL-7/articleshow/29963974.cms |archive-url=https://archive.today/20140210123053/http://articles.timesofindia.indiatimes.com/2014-02-07/news/47125511_1_uncapped-players-reserve-price-doeschate |url-status=live |archive-date=10 February 2014 |title=Associate players in 'uncapped' pool for IPL 7|date=7 February 2014|work=[[The Times of India]] |access-date=10 February 2014 }}</ref> Seventeen players (6 capped foreigners and 10 uncapped Indians) including names like [[Kemar Roach]] and [[Rikki Clarke]] who were not in the initial player lists were also added to the final auction list. After withdrawal of three capped players, the list was further shortened to 511 players (216 capped and 295 uncapped).<ref name="withdraw">{{cite news |url=http://www.espncricinfo.com/ci/content/story/717915.html |title=Haddin pulls out of IPL, cites family reasons |date=10 February 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=11 February 2014 }}</ref>
+
+===Summary===
+154 players (104 Indians and 50 Overseas) were sold at auction. [[Yuvraj Singh]] fetched the highest bid of {{INRConvert|1=14|2=c}}. [[Kevin Pietersen]] was the most costly foreign player. Among uncapped players [[Karn Sharma]] was most expensive at {{INRConvert|1=3.75|2=c}}.<ref>{{cite news |url=http://www.iplt20.com/news/2014/announcements/4294/2014-pepsi-ipl-player-auction-concludes |title=2014 Pepsi IPL Player Auction concludes |date=13 February 2014 |publisher=IPL |access-date=13 February 2014 |url-status=dead |archiveurl=https://web.archive.org/web/20140221185016/http://www.iplt20.com/news/2014/announcements/4294/2014-pepsi-ipl-player-auction-concludes |archivedate=21 February 2014 |df=dmy-all }}</ref> Many prominent Indian players such as [[Praveen Kumar (cricketer)|Praveen Kumar]], [[Subramaniam Badrinath]], [[Abhimanyu Mithun]] and [[R. P. Singh]] remain unsold. Almost all current Sri Lankan and English cricketers including the names of [[Mahela Jayawardene]], [[Tillakaratne Dilshan]], [[Ian Bell]] and [[Alex Hales]] remain unsold.<ref>{{cite news |url=http://www.cricbuzz.com/cricket-news/61736/2014-ipl-auctions-news-day-2 |title=2014 IPL auctions – News (Day 2) |date=13 February 2014 |publisher=Cricbuzz |access-date=15 February 2014 }}</ref><ref>{{cite news |url=http://www.cricketcountry.com/articles/ipl-2014-auction-sri-lankan-players-remaining-unsold-takes-everyone-by-surprise-97121 |title=IPL 2014 Auction: Sri Lankan players remaining unsold takes everyone by surprise |date=13 February 2014 |publisher=Cricbuzz |access-date=16 February 2014 }}</ref>
+
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Team summary
+|-
+! rowspan="2" | Team
+! rowspan="2" | Funds<br/> Remaining<br/> (₹ in Lacs)
+! rowspan="2" | Rights<br/> to<br/> Match<br/> Used
+! colspan="3" | In Auction
+! colspan="3" | Overall<br/> (including Retained)
+|-
+! Uncapped <br/>Players
+! Overseas <br/>Players
+! Total <br/> Players
+! Uncapped <br/>Players
+! Overseas <br/>Players
+! Total <br/> Players
+|-
+| [[Chennai Super Kings|Chennai]]||20||1||6||7||15||6||8||20
+|-
+| [[Delhi Daredevils|Delhi]]||0||3||8||7||23||8||7||23
+|-
+| [[Kings XI Punjab|Punjab]]||410||2||10||6||21||11||7||23
+|-
+| [[Kolkata Knight Riders|Kolkata]]||100||2||8||7||19||8||8||21
+|-
+| [[Mumbai Indians|Mumbai]]||5||1||9||6||16||9||8||21
+|-
+| [[Rajasthan Royals|Rajasthan]]||555||1||14||6||20||15||8||25
+|-
+| [[Royal Challengers Bangalore|Bangalore]]||0||1||9||5||18||9||7||21
+|-
+| [[Sunrisers Hyderabad|Hyderabad]]||100||2||10||6||22||10||7||24
+|}
+<div style="text-align: center;"> Maximum overseas players: 9;  Maximum squad size: 27; Budget:₹60 Crore </div>
+
+===Sold players===
+The players were auctioned in sets. Sets 1 and 2 consisted of marquee players such as [[Virender Sehwag]], [[Yuvraj Singh]], [[Jacques Kallis]] and [[Kevin Pietersen]]. Other players, capped (sets 3–24) and uncapped (sets 25–53) were categorized according to their specialisation:<ref>{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/716913.html|title=Sixteen marquee players in final IPL auction list |date=6 February 2014 |publisher=ESPN |work=ESPNcricinfo |access-date=7 February 2014 }}</ref>
+
+{| class="wikitable"
+! scope="col" | Specialisation
+! scope="col" | Capped sets
+! scope="col" | Uncapped sets
+|-
+| Batsmen || 3, 8, 13, 17 and 20 || 25, 30, 35, 40, 44, 47, 49, 51 and 53
+|-
+| Fast bowlers || 6, 11, 15, 19, 22, 23 and 24 || 28, 33, 38, 42, 46, 48, 50 and 52
+|-
+| Spin bowlers || 7, 12 and 16 || 29, 34, 39 and 43
+|-
+| All-rounders || 5, 10, 14, 18 and 21 || 27, 32, 37, 41 and 45
+|-
+| Wicketkeepers || 4 and 9 || 26, 31 and 36
+|}
+
+{| class="wikitable sortable"
+! scope="col" | Set No 
+! scope="col" | Set 
+! scope="col" | Name 
+! scope="col" | Country 
+! scope="col" | IPL Matches
+! scope="col" | IPL Team(s)
+! scope="col" | [[IPL 2013]] Team 
+! scope="col" | Capped / Uncapped 
+! scope="col" | Reserve Price in Lakhs in INR 
+! scope="col" | [[IPL 2014]] Team 
+! scope="col" | Auctioned Price in Lakhs in INR
+|- 
+| 1 || M1 || [[Mitchell Johnson (cricketer)|Mitchell Johnson]] || {{cr|Australia}} || 17 || Mumbai Indians || Mumbai Indians || Capped || 200 || Kings XI Punjab || 650
+|-
+| 1||M1||[[Jacques Kallis]]||{{cr|South Africa}}||90||Royal Challengers Bangalore / Kolkata Knight Riders||Kolkata Knight Riders||Capped||200||Kolkata Knight Riders||550
+|-
+| 1||M1||[[Kevin Pietersen]]||{{cr|England}}||21||Deccan Chargers / [[Delhi Daredevils]] / Royal Challengers Bangalore||Delhi Daredevils||Capped||200||Delhi Daredevils||900
+|-
+| 1||M1||[[Virender Sehwag]]||{{cr|India}}||79||Delhi Daredevils||Delhi Daredevils||Capped||200||Kings XI Punjab||320
+|-
+| 1||M1||[[Yuvraj Singh]]||{{cr|India}}||70||Kings XI Punjab / [[Pune Warriors India]]||Pune Warriors India||Capped||200||Royal Challengers Bangalore||1,400
+|-
+| 1||M1||[[Murali Vijay]]||{{cr|India}}||64||[[Chennai Super Kings]]||Chennai Super Kings||Capped||200||Delhi Daredevils||500
+|-
+| 1||M1||[[David Warner (cricketer)|David Warner]]||{{cr|Australia}}||55||Delhi Daredevils||Delhi Daredevils||Capped||150||Sunrisers Hyderabad||550
+|-
+
+| 2||M2||[[George Bailey (cricketer, born 1982)|George Bailey]]||{{cr|Australia}}||4||Chennai Super Kings||Chennai Super Kings||Capped||200||Kings XI Punjab||325
+|-
+| 2||M2||[[Faf du Plessis]]||{{cr|South Africa}}||13||Chennai Super Kings||Chennai Super Kings||Capped||150||Chennai Super Kings||475
+|-
+| 2||M2||[[Michael Hussey]]||{{cr|Australia}}||46||Chennai Super Kings||Chennai Super Kings||Capped||200||Mumbai Indians||500
+|-
+| 2||M2||[[Dinesh Karthik]]||{{cr|India}}||92||Delhi Daredevils / Kings XI Punjab / Mumbai Indians||Mumbai Indians||Capped||200||Delhi Daredevils||1,250
+|-
+| 2||M2||[[Zaheer Khan]]||{{cr|India}}||64||Mumbai Indians / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||100||Mumbai Indians||260
+|-
+| 2||M2||[[Brendon McCullum]]||{{cr|New Zealand}}||48||[[Kochi Tuskers Kerala]] / Kolkata Knight Riders||Kolkata Knight Riders||Capped||200||Chennai Super Kings||325
+|-
+| 2||M2||[[Amit Mishra]]||{{cr|India}}||76||Deccan Chargers / Delhi Daredevils / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||200||Sunrisers Hyderabad||475
+|-
+| 2||M2||[[Darren Sammy]]||{{cr|LCA}}||10||Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||100||Sunrisers Hyderabad||350
+|-
+
+| 3||BA1||[[Jean-Paul Duminy]]||{{cr|South Africa}}||39||Deccan Chargers / Mumbai Indians / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||100||Delhi Daredevils||220
+|-
+| 3||BA1||[[Aaron Finch]]||{{cr|Australia}}||23||Rajasthan Royals / Delhi Daredevils / Pune Warriors India||Pune Warriors India||Capped||100||Sunrisers Hyderabad||400
+|-
+| 3||BA1||[[Brad Hodge]]||{{cr|Australia}}||62||Kochi Tuskers Kerala / Kolkata Knight Riders / Rajasthan Royals||Rajasthan Royals||Capped||200||Rajasthan Royals||240
+|-
+| 3||BA1||[[Shaun Marsh]]||{{cr|Australia}}||50||Kings XI Punjab||Kings XI Punjab||Capped||200||Kings XI Punjab||220
+|-
+| 3||BA1||[[Cheteshwar Pujara]]||{{cr|India}}||24||Kolkata Knight Riders / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||150||Kings XI Punjab||190
+|-
+| 3||BA1||[[Dwayne Smith]]||{{cr|BRB}}||35||Deccan Chargers / Mumbai Indians||Mumbai Indians||Capped||150||Chennai Super Kings||450
+|-
+| 3||BA1||[[Ross Taylor]]||{{cr|New Zealand}}||51||Royal Challengers Bangalore / Rajasthan Royals / Delhi Daredevils / Pune Warriors India||Pune Warriors India||Capped||200||Delhi Daredevils||200
+|-
+| 3||BA1||[[Manoj Tiwary (cricketer)|Manoj Tiwary]]||{{cr|India}}||65||Delhi Daredevils / Kolkata Knight Riders||Kolkata Knight Riders||Capped||200||Delhi Daredevils||280
+|-
+| 3||BA1||[[Robin Uthappa]]||{{cr|India}}||91||Mumbai Indians / Pune Warriors India / Royal Challengers Bangalore||Pune Warriors India||Capped||200||Kolkata Knight Riders||500
+|-
+
+| 4||WK1||[[Quinton de Kock]]||{{cr|South Africa}}||3||Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||100||Delhi Dardevils||350
+|-
+| 4||WK1||[[Naman Ojha]]||{{cr|India}}||56||Delhi Daredevils / Rajasthan Royals||Delhi Daredevils||Capped||50||Sunrisers Hyderabad||50
+|-
+| 4||WK1||[[Parthiv Patel]]||{{cr|India}}||67||Chennai Super Kings / Deccan Chargers / Kochi Tuskers Kerala / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||100||Royal Challengers Bangalore||275
+|-
+| 4||WK1||[[Wriddhiman Saha]]||{{cr|India}}||47||Kolkata Knight Riders / Chennai Super Kings||Chennai Super Kings||Capped||100||Kings XI Punjab ||220
+|-
+
+| 5||AL1||[[Shakib Al Hasan]]||{{cr|Bangladesh}}||15||Kolkata Knight Riders||Kolkata Knight Riders||Capped||100||Kolkata Knight Riders||280
+|-
+| 5||AL1||[[Albie Morkel]]||{{cr|South Africa}}||78||Chennai Super Kings||Chennai Super Kings||Capped||150||Royal Challengers Bangalore||240
+|-
+| 5||AL1||[[Irfan Pathan]]||{{cr|India}}||88||Delhi Daredevils / Kings XI Punjab||Delhi Daredevils||Capped||150||Sunrisers Hyderabad||240
+|-
+| 5||AL1||[[Yusuf Pathan]]||{{cr|India}}||91||Kolkata Knight Riders / Rajasthan Royals||Kolkata Knight Riders||Capped||200||Kolkata Knight Riders||325
+|-
+| 5||AL1||[[Thisara Perera]]||{{cr|Sri Lanka}}||23||Chennai Super Kings / Kochi Tuskers Kerala / Mumbai Indians / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||50||Kings XI Punjab ||160
+|-
+| 5||AL1||[[Steve Smith (cricketer)|Steve Smith]]||{{cr|Australia}}||22||Kochi Tuskers Kerala / Royal Challengers Bangalore / Pune Warriors India||Pune Warriors India||Capped||200||Rajasthan Royals||400
+|-
+
+| 6||FA1||[[Ashok Dinda]]||{{cr|India}}||55||Delhi Daredevils / Kolkata Knight Riders / Pune Warriors India||Pune Warriors India||Capped||100||Royal Challengers Bangalore ||150
+|-
+| 6||FA1||[[Bhuvneshwar Kumar]]||{{cr|India}}||31||Royal Challengers Bangalore / Pune Warriors India||Pune Warriors India||Capped||150||Sunrisers Hyderabad||425
+|-
+| 6||FA1||[[Morne Morkel]]||{{cr|South Africa}}||41||Rajasthan Royals / Delhi Daredevils||Delhi Daredevils||Capped||150||Kolkata Knight Riders||280
+|-
+| 6||FA1||[[Ravi Rampaul]]||{{cr|TTO}}||10||Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||50||Royal Challengers Bangalore||90
+|-
+| 6||FA1||[[Mohammed Shami]]||{{cr|India}}||3||Kolkata Knight Riders||Kolkata Knight Riders||Capped||100||Delhi Dardevils||425
+|-
+| 6||FA1||[[Ishant Sharma]]||{{cr|India}}||59||Deccan Chargers / Kolkata Knight Riders / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||150||Sunrisers  Hyderabad||425
+|-
+| 6||FA1||[[Mitchell Starc]]||{{cr|Australia}}||0||||||Capped||200||Royal Challengers Bangalore||500
+|-
+| 6||FA1||[[Ranganath Vinay Kumar]]||{{cr|India}}||77||Kochi Tuskers Kerala / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||150||Kolkata Knight Riders||280
+|-
+| 6||FA1||[[Umesh Yadav]]||{{cr|India}}||47||Delhi Daredevils||Delhi Daredevils||Capped||100||Kolkata Knight Riders||260
+|-
+
+| 7||SP1||[[Piyush Chawla]]||{{cr|India}}||87||Kings XI Punjab||Kings XI Punjab||Capped||50||Kolkata Knight Riders||425
+|-
+| 7||SP1||[[Murali Kartik]]||{{cr|India}}||54||Kolkata Knight Riders / Pune Warriors India / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||100||Kings XI Punjab{{ref label|rounding|REC|REC}}||100
+|-
+| 7||SP1||[[Muttiah Muralitharan]]||{{cr|Sri Lanka}}||61||Chennai Super Kings / Kochi Tuskers Kerala / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||100||Royal Challengers Bangalore||100
+|-
+| 7||SP1||[[Pragyan Ojha]]||{{cr|India}}||79||Deccan Chargers / Mumbai Indians||Mumbai Indians||Capped||200||Mumbai Indians {{ref label|rounding|RTM|RTM}}||325
+|-
+| 7||SP1||[[Rahul Sharma (cricketer, born 1986)|Rahul Sharma]]||{{cr|India}}||42||Deccan Chargers / Pune Warriors India||Pune Warriors India||Capped||50||Delhi Daredevils||190
+|-
+
+| 8||BA2||[[Nic Maddinson]]||{{cr|Australia}}||0||||||Capped||50||Royal Challengers Bangalore||50
+|-
+| 8||BA2||[[Saurabh Tiwary]]||{{cr|India}}||63||Mumbai Indians / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||50||Delhi Daredevils||70
+|-
+
+| 9||WK2||[[Brendan Taylor]]||{{cr|Zimbabwe}}||0||||||Capped||30||Sunrisers Hyderabad||30
+|-
+
+| 10||AL2||[[Corey Anderson (cricketer)|Corey Anderson]]||{{cr|New Zealand}}||0||||||Capped||100||Mumbai Indians||450
+|-
+| 10||AL2||[[Moises Henriques]]||{{cr|Australia}}||15||Kolkata Knight Riders / Delhi Daredevils / Mumbai Indians/ Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||100||Sunrisers Hyderabad||100
+|-
+| 10||AL2||[[Glenn Maxwell]]||{{cr|Australia}}||5||Delhi Daredevils / Mumbai Indians||Mumbai Indians||Capped||100||Kings XI Punjab||600
+|-
+| 10||AL2||[[Abhishek Nayar]]||{{cr|India}}||55||Mumbai Indians / Kings XI Punjab / Pune Warriors India||Pune Warriors India||Capped||30||Rajasthan Royals||100
+|-
+| 10||AL2||[[Laxmi Ratan Shukla]]||{{cr|India}}||42||Kolkata Knight Riders||Kolkata Knight Riders||Capped||50||Delhi Daredevils||150
+|-
+| 10||AL2||[[Andre Russell]]||{{cr|JAM}}||7||Delhi Daredevils||Delhi Daredevils||Capped||50||Kolkata Knight Riders{{ref label|rounding|REC|REC}}||60
+|-
+
+| 11||FA2||[[Varun Aaron]]||{{cr|India}}||12||Delhi Daredevils / Kolkata Knight Riders||Delhi Daredevils||Capped||150||Royal Challengers Bangalore||200
+|-
+| 11||FA2||[[Parvinder Awana]]||{{cr|India}}||26||Delhi Daredevils / Kings XI Punjab||Kings XI Punjab||Capped||50||Kings XI Punjab {{ref label|rounding|RTM|RTM}}||65
+|-
+| 11||FA2||[[Lakshmipathy Balaji]]||{{cr|India}}||64||Chennai Super Kings / Kolkata Knight Riders||Kolkata Knight Riders||Capped||50||Kings XI Punjab||180
+|-
+| 11||FA2||[[Nathan Coulter-Nile]]||{{cr|Australia}}||1||Mumbai Indians||Mumbai Indians||Capped||100||Delhi Daredevils||425
+|-
+| 11||FA2||[[Ashish Nehra]]||{{cr|India}}||54||Delhi Daredevils / Mumbai Indians / Pune Warriors India||Delhi Daredevils||Capped||200||Chennai Super Kings||200
+|-
+| 11||FA2||[[Mohit Sharma]]||{{cr|India}}||15||Chennai Super Kings||Chennai Super Kings||Capped||100||Chennai Super Kings||200
+|-
+| 11||FA2||[[Jaydev Unadkat]]||{{cr|India}}||24||Kolkata Knight Riders / Royal Challengers Bangalore||Royal Challengers Bangalore||Capped||100||Delhi Daredevils||280
+|-
+
+| 12||SP2||[[Samuel Badree]]||{{cr|TTO}}||1||Rajasthan Royals||Rajasthan Royals||Capped||30||Chennai Super Kings||30
+|-
+
+| 13||BA3||[[Chris Lynn]]||{{cr|Australia}}||1||Deccan Chargers / Sunrisers Hyderabad||Sunrisers Hyderabad||Capped||50||Kolkata Knight Riders{{ref label|rounding|REC|REC}}||130
+
+|-
+| 13||BA3||[[Yalaka Venugopal Rao]]||{{cr|India}}||58||Deccan Chargers / Delhi Daredevils||Delhi Daredevils||Capped||30||Sunrisers Hyderabad||55
+|-
+
+| 14||AL3||[[John Hastings (cricketer)|John Hastings]]||{{cr|Australia}}||0||Kochi Tuskers Kerala||Kochi Tuskers Kerala||Capped||50||Chennai Super Kings{{ref label|rounding|REC|REC}}||50
+|-
+
+| 14||AL3||[[James Neesham]]||{{cr|New Zealand}}||0||||||Capped||30||Delhi Daredevils||100
+|-
+
+| 15||FA3||[[Ben Cutting]]||{{cr|Australia}}||0||Kings XI Punjab||Kings XI Punjab||Capped||50||Rajasthan Royals||80
+|-
+| 15||FA3||[[Josh Hazlewood]]||{{cr|Australia}}||0|| || ||Capped||50||Mumbai Indians||50
+|-
+| 15||FA3||[[Ben Hilfenhaus]]||{{cr|Australia}}||9||Chennai Super Kings||Chennai Super Kings||Capped||100||Chennai Super Kings||100
+|-
+| 15||FA3||[[Jason Holder]]||{{cr|BRB}}||6||Chennai Super Kings||Chennai Super Kings||Capped||50||Sunrisers Hyderabad||75
+|-
+| 15||FA3||[[Kane Richardson]]||{{cr|Australia}}||3||Pune Warriors India||Pune Warriors India||Capped||100||Rajasthan Royals||100
+|-
+| 15||FA3||[[Tim Southee]]||{{cr|New Zealand}}||5||Chennai Super Kings||Chennai Super Kings||Capped||50||Rajasthan Royals||120
+|-
+
+| 19||FA4||[[Pat Cummins|Patrick Cummins]]||{{cr|Australia}}||0||||||Capped||100||Kolkata Knight Riders{{ref label|rounding|REC|REC}}||100
+|-
+| 19||FA4||[[Wayne Parnell]]||{{cr|South Africa}}||18||Delhi Daredevils / Pune Warriors India||Pune Warriors India||Capped||100||Delhi Daredevils{{ref label|rounding|REC|REC}}||100
+|-
+
+| 22||FA5||[[Marchant de Lange]]||{{cr|South Africa}}||3||Kolkata Knight Riders||Kolkata Knight Riders||Capped||30||Mumbai Indians{{ref label|rounding|REC|REC}}||30
+|-
+
+| 22||FA5||[[Krishmar Santokie]]||{{cr|JAM}}||0||||||Capped||30||Mumbai Indians{{ref label|rounding|REC|REC}}||30
+|-
+
+| 23||FA6||[[Matt Henry (cricketer)|Matt Henry]]{{ref label|rounding|LAT|LAT}}||{{cr|New Zealand}}||0||||||Capped||30||Chennai Super Kings||30
+
+|-
+| 25||UBA1||[[Mayank Agarwal]]||{{cr|India}}||29||Royal Challengers Bangalore||Royal Challengers Bangalore||Uncapped||10||Delhi Daredevils||160
+|-
+| 25||UBA1||[[Srikkanth Anirudha]]||{{cr|India}}||19||Chennai Super Kings||Chennai Super Kings||Uncapped||20||Sunrisers Hyderabad||20
+|-
+| 25||UBA1||[[Baba Aparajith]]||{{cr|India}}||||||||Uncapped||10||Chennai Super Kings||10
+|-
+| 25||UBA1||[[Unmukt Chand]]||{{cr|India}}||13||Delhi Daredevils||Delhi Daredevils||Uncapped||30||Rajasthan Royals||65
+|-
+| 25||UBA1||[[Kedar Jadhav]]||{{cr|India}}||23||Delhi Daredevils / Kochi Tuskers Kerala||Delhi Daredevils||Uncapped||30||Delhi Daredevils{{ref label|rounding|RTM|RTM}}||200
+|-
+| 25||UBA1||[[Manprit Juneja]]||{{cr|India}}||7||Delhi Daredevils||Delhi Daredevils||Uncapped||10||Sunrisers Hyderabad||10
+|-
+| 25||UBA1||[[Gurkeerat Singh]]||{{cr|India}}||16||Kings XI Punjab||Kings XI Punjab||Uncapped||20||Kings XI Punjab||130
+|-
+| 25||UBA1||[[Manish Pandey]]||{{cr|India}}||48||Mumbai Indians / Royal Challengers Bangalore / Pune Warriors India||Pune Warriors India||Uncapped||20||Kolkata Knight Riders||170
+|-
+| 25||UBA1||[[KL Rahul]]||{{cr|India}}||5||Royal Challengers Bangalore||Royal Challengers Bangalore||Uncapped||10||Sunrisers Hyderabad||100
+|-
+| 25||UBA1||[[Suryakumar Yadav]]||{{cr|India}}||1||Mumbai Indians||Mumbai Indians||Uncapped||20||Kolkata Knight Riders||70
+|-
+| 25||UBA1||[[Vijay Zol]]||{{cr|India}}||||||||Uncapped||30||Royal Challengers Bangalore||30
+|-
+
+| 26||UWK1||[[Ankush Bains]]||{{cr|India}}||||||||Uncapped||10||Rajasthan Royals||10
+|-
+| 26||UWK1||[[Manvinder Bisla]]||{{cr|India}}||36||Deccan Chargers / Kings XI Punjab / Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||30||Kolkata Knight Riders||60
+|-
+| 26||UWK1||[[Debabrata Das]]||{{cr|India}}||31||Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||20||Kolkata Knight Riders{{ref label|rounding|REC|REC}}||20
+|-
+| 26||UWK1||[[Ben Dunk]]||{{cr|Australia}}||||||||Uncapped||20||Mumbai Indians{{ref label|rounding|REC|REC}}||20
+|-
+| 26||UWK1||[[CM Gautam]]||{{cr|India}}||3||Delhi Daredevils / Royal Challengers Bangalore||Delhi Daredevils||Uncapped||20||Mumbai Indians||20
+|-
+| 26||UWK1||[[Sushant Marathe]]||{{cr|India}}||||||||Uncapped||10||Mumbai Indians||10
+|-
+| 26||UWK1||[[Yogesh Takawale]]||{{cr|India}}||11||Mumbai Indians||Mumbai Indians||Uncapped||10||Royal Challengers Bangalore{{ref label|rounding|REC|REC}}||10
+|-
+| 26||UWK1||[[Aditya Tare]]||{{cr|India}}||12||Mumbai Indians||Mumbai Indians||Uncapped||20||Mumbai Indians||160
+|-
+
+| 27||UAL1||[[Iqbal Abdullah]]||{{cr|India}}||33||Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||30||Rajasthan Royals||65
+|-
+| 27||UAL1||[[Rajat Bhatia]]||{{cr|India}}||68||Delhi Daredevils / Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||30||Rajasthan Royals||170
+|-
+| 27||UAL1||[[Kevon Cooper]]||{{cr|TTO}}||20||Rajasthan Royals||Rajasthan Royals||Uncapped||30||Rajasthan Royals||30
+|-
+| 27||UAL1||[[Rishi Dhawan]]||{{cr|India}}||6||Kings XI Punjab / Mumbai Indians||Mumbai Indians||Uncapped||20||Kings XI Punjab||300
+|-
+| 27||UAL1||[[Mithun Manhas]]||{{cr|India}}||43||Delhi Daredevils / Pune Warriors India||Pune Warriors India||Uncapped||30||Chennai Super Kings||30
+|-
+| 27||UAL1||[[Parvez Rasool]]||{{cr|India}}||2||Pune Warriors India||Pune Warriors India||Uncapped||20||Sunrisers Hyderabad||95
+|-
+| 27||UAL1||[[Mandeep Singh]]||{{cr|India}}||41||Kolkata Knight Riders / Kings XI Punjab||Kings XI Punjab||Uncapped||30||Kings XI Punjab||80
+|-
+| 27||UAL1||[[Ryan Ten Doeschate]]||{{cr|Holland}}||13||Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||100||Kolkata Knight Riders||100
+|-
+
+| 28||UFA1||[[Abu Nechim Ahmed]]||{{cr|India}}||10||Mumbai Indians||Mumbai Indians||Uncapped||30||Royal Challengers Bangalore||30
+|-
+| 28||UFA1||[[Jasprit Bumrah]]||{{cr|India}}||2||Mumbai Indians||Mumbai Indians||Uncapped||20||Mumbai Indians||120
+|-
+| 28||UFA1||[[Siddarth Kaul]]||{{cr|India}}||6||Delhi Daredevils / Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||20||Delhi Daredevils||45
+|-
+| 28||UFA1||[[Dhawal Kulkarni]]||{{cr|India}}||33||Mumbai Indians||Mumbai Indians||Uncapped||30||Rajasthan Royals||110
+|-
+| 28||UFA1||[[Ishwar Pandey]]||{{cr|India}}||2||Pune Warriors India||Pune Warriors India||Uncapped||10||Chennai Super Kings||150
+|-
+| 28||UFA1||[[Prasanth Parameswaran]]||{{cr|India}}||8||Kochi Tuskers Kerala / Royal Challengers Bangalore||Royal Challengers Bangalore||Uncapped||30||Sunrisers Hyderabad||30
+|-
+| 28||UFA1||[[Sandeep Sharma]]||{{cr|India}}||4||Kings XI Punjab||Kings XI Punjab||Uncapped||30||Kings XI Punjab||85
+|-
+| 28||UFA1||[[Rahul Shukla]]||{{cr|India}}||4||Mumbai Indians / Rajasthan Royals||Rajasthan Royals||Uncapped||20||Delhi Daredevils||40
+|-
+| 28||UFA1||[[Anureet Singh]]||{{cr|India}}||3||Kolkata Knight Riders||Kolkata Knight Riders||Uncapped||20||Kings XI Punjab||20
+|-
+
+| 29||USP1||[[Shreyas Gopal]]||{{cr|India}}||||||||Uncapped||10||Mumbai Indians||10
+|-
+| 29||USP1||[[Shadab Jakati]]||{{cr|India}}||50||Chennai Super Kings||Chennai Super Kings||Uncapped||20||Royal Challengers Bangalore||20
+|-
+| 29||USP1||[[Shahbaz Nadeem]]||{{cr|India}}||29||Delhi Daredevils||Delhi Daredevils||Uncapped||30||Delhi Daredevils{{ref label|rounding|RTM|RTM}}||85
+|-
+| 29||USP1||[[Pawan Negi]]||{{cr|India}}||9||Delhi Daredevils||Delhi Daredevils||Uncapped||10||Chennai Super Kings||10
+|-
+| 29||USP1||[[Karn Sharma]]||{{cr|India}}||14||Royal Challengers Bangalore / Sunrisers Hyderabad||Sunrisers Hyderabad||Uncapped||30||Sunrisers Hyderabad||375
+|-
+| 29||USP1||[[Yuzvendra Chahal]]||{{cr|India}}||1||Mumbai Indians||Mumbai Indians||Uncapped||10||Royal Challengers Bangalore||10
+|-
+| 29||USP1||[[Kuldeep Yadav]]||{{cr|India}}||||Mumbai Indians|| ||Uncapped||10||Kolkata Knight Riders||40
+|-
+| 29||USP1||[[Pravin Tambe]]||{{cr|India}}||3||Rajasthan Royals||Rajasthan Royals||Uncapped||10||Rajasthan Royals{{ref label|rounding|RTM|RTM}}||10
+|-
+
+| 30||UBA2||[[Karun Nair]]||{{cr|India}}||2||Royal Challengers Bangalore||Royal Challengers Bangalore||Uncapped||10||Rajasthan Royals||75
+|-
+| 30||UBA2||[[Apoorv Vijay Wankhade]]||{{cr|India}}||||||||Uncapped||10||Mumbai Indians{{ref label|rounding|REC|REC}}||10
+|-
+
+| 31||UWK2||[[Amit Paunikar]]||{{cr|India}}||5||Rajasthan Royals||Rajasthan Royals||Uncapped||20||Sunrisers Hyderabad||20
+|-
+| 31||UWK2||[[Dishant Yagnik]]||{{cr|India}}||24||Rajasthan Royals||Rajasthan Royals||Uncapped||30||Rajasthan Royals||30
+|-
+
+| 32||UAL2||[[Akshar Patel]]||{{cr|India}}||||Mumbai Indians||Mumbai Indians||Uncapped||20||Kings XI Punjab||75
+
+|-
+| 32||UAL2||[[Jalaj Saxena]]||{{cr|India}}||||||||Uncapped||20||Mumbai Indians||90
+|-
+| 32||UAL2||[[Vijay Shankar (cricketer)|Vijay Shankar]]||{{cr|India}}||||||||Uncapped||10||Chennai Super Kings||10
+|-
+
+| 33||UFA2||[[Beuran Hendricks]]||{{cr|South Africa}}||||||||Uncapped||30||Kings XI Punjab||180
+|-
+| 33||UFA2||[[Vikramjeet Malik]]||{{cr|India}}||12||Kings XI Punjab / Rajasthan Royals||Rajasthan Royals||Uncapped||20||Rajasthan Royals||20
+|-
+| 33||UFA2||[[Ronit More]]||{{cr|India}}||||||||Uncapped||10||Chennai Super Kings||10
+|-
+| 33||UFA2||[[Harshal Patel]]||{{cr|India}}||12||Mumbai Indians / Royal Challengers Bangalore||Royal Challengers Bangalore||Uncapped||30||Royal Challengers Bangalore{{ref label|rounding|RTM|RTM}}||40
+|-
+| 33||UFA2||[[Veer Pratap Singh]]||{{cr|India}}||9||Deccan Chargers / Sunrisers Hyderabad||Sunrisers Hyderabad||Uncapped||20||Kolkata Knight Riders||40
+|-
+| 33||UFA2||[[Ashish Reddy]]||{{cr|India}}||21||Deccan Chargers / Sunrisers Hyderabad||Sunrisers Hyderabad||Uncapped||20||Sunrisers Hyderabad{{ref label|rounding|REC|REC}}||20
+|-
+| 33||UFA2||[[Pawan Suyal]]||{{cr|India}}||1||Mumbai Indians||Mumbai Indians||Uncapped||10||Mumbai Indians||10
+|-
+| 33||UFA2||[[Sandeep Warrier]]||{{cr|India}}||||||||Uncapped||10||Royal Challengers Bangalore||10
+|-
+
+| 34||USP2||[[Ankit Sharma (cricketer)|Ankit Nagendra Sharma]]||{{cr|India}}||10||Deccan Chargers / Sunrisers Hyderabad||Sunrisers Hyderabad||Uncapped||10||Rajasthan Royals{{ref label|rounding|REC|REC}}||10
+|-
+
+| 35||UBA3||[[Ricky Bhui]]||{{cr|India}}||||||||Uncapped||10||Sunrisers Hyderabad{{ref label|rounding|REC|REC}}||10
+|-
+| 37||UAL3||[[Rahul Tewatia]]||{{cr|India}}||||||||Uncapped||10||Rajasthan Royals{{ref label|rounding|REC|REC}}||10
+|-
+| 37||UAL3||[[Jayant Yadav]]||{{cr|India}}||||||||Uncapped||10||Delhi Daredevils{{ref label|rounding|REC|REC}}||10
+|-
+| 38||UFA3||[[Amit Mishra (UP Cricketer)|Amit Mishra]]||{{cr|India}}||||||||Uncapped||10||Rajasthan Royals{{ref label|rounding|REC|REC}}||10
+|-
+| 38||UFA3||[[Sachin Rana]]||{{cr|India}}||2||Kolkata Knight Riders / Pune Warriors India / Sunrisers Hyderabad||Sunrisers Hyderabad||Uncapped||20||Royal Challengers Bangalore{{ref label|rounding|REC|REC}}||20
+|-
+| 38||UFA3||[[HS Sharath]]{{ref label|rounding|LAT|LAT}}||{{cr|India}}||||||||Uncapped||10||Delhi Daredevils{{ref label|rounding|REC|REC}}||10
+|-
+| 39||USP3||[[Shivam Sharma]]{{ref label|rounding|LAT|LAT}}||{{cr|India}}||||||||Uncapped||10||Kings XI Punjab{{ref label|rounding|REC|REC}}||10
+|-
+| 42||UFA4||[[Deepak Hooda]]{{ref label|rounding|LAT|LAT}}||{{cr|India}}||||||||Uncapped||10||Rajasthan Royals{{ref label|rounding|REC|REC}}||40
+|-
+| 42||UFA4||[[Chama Milind]]||{{cr|India}}||||||||Uncapped||10||Sunrisers Hyderabad{{ref label|rounding|REC|REC}}||10
+|-
+| 42||UFA4||[[Shardul Thakur]]||{{cr|India}}||||||||Uncapped||10||Kings XI Punjab{{ref label|rounding|REC|REC}}||20
+|-
+| 44||UBA5||[[Tanmay Mishra]]||{{cr|India}}||1||Deccan Chargers|| ||Uncapped||10||Royal Challengers Bangalore{{ref label|rounding|REC|REC}}||10
+|-
+| 45||UAL5||[[Sayan Sekhar Mondal]]||{{cr|India}}||||||||Uncapped||10||Kolkata Knight Riders{{ref label|rounding|REC|REC}}||10
+|-
+| 45||UAL5||[[Karanveer Singh]]||{{cr|India}}||||||||Uncapped||10||Kings XI Punjab{{ref label|rounding|REC|REC}}||10
+|-
+|-
+| 53||UBA9||[[Milind Kumar]]||{{cr|India}}||||||||Uncapped||10||Delhi Daredevils{{ref label|rounding|REC|REC}}||10
+|}
+Source:Pepsi IPL 2014 Player Auction <ref name="auctioned">{{cite news |url= http://www.iplt20.com/playerauction|title =Pepsi IPL 2014 Player Auction|date=13 February 2014 |publisher=IPLT20.com |access-date=14 February 2014 }}</ref>
+;Key to sets:
+* '''BA''': Batsman
+* '''FA''': Fast bowler
+* '''SP''': Spin bowler
+* '''AL''': All-rounder
+* '''M''': Marquee player
+* '''U''': Uncapped player
+
+:{{note label|rounding|LAT|LAT}} '''LAT''': Players who were not in the initial player lists but were added directly in the final auction list.
+:{{note label|rounding|RTM|RTM}} '''RTM''': Players bought using Rights to Match Card.
+:{{note label|rounding|REC|REC}} '''REC''': Players unsold originally in their sets but brought back and bought from Recalled List.
+
+==Withdrawn players==
+The following players withdrew from the tournament either due to injuries or because of other reasons.
+
+{| class="wikitable sortable" style="font-size:95%"
+|-
+! Player
+! Team
+! Reason
+|-
+|  [[Dwayne Bravo]]
+| [[Chennai Super Kings]]
+| Shoulder Injury <ref name="inj1">{{cite news |url=http://www.iplt20.com/news/2014/announcements/4749/bravo-coulter-nile-maddinson-out-of-ipl |title=Bravo, Coulter-Nile, Maddinson out of IPL |publisher=IPLT20.com |date=27 April 2014 |access-date=9 May 2014 |archive-url=https://web.archive.org/web/20140508225521/http://www.iplt20.com/news/2014/announcements/4749/bravo-coulter-nile-maddinson-out-of-ipl |archive-date=8 May 2014 |url-status=dead }}</ref>
+|-
+|  [[Nic Maddinson]]
+| [[Royal Challengers Bangalore]]
+| Injury <ref name="inj1"/>
+|-
+|  [[Nathan Coulter-Nile]]
+| [[Delhi Daredevils]]
+| Hamstring Injury <ref name="inj1"/>
+|-
+|  [[Jalaj Saxena]]
+| [[Mumbai Indians]]
+| Finger Injury <ref name="inj2">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/740429.html |title=Mumbai Indians sign Lendl Simmons |publisher=ESPN |work=ESPNcricinfo |date=29 April 2014 |access-date=9 May 2014 }}</ref>
+|-
+|  [[Saurabh Tiwary]]
+| [[Delhi Daredevils]]
+| Shoulder Injury <ref name="inj3">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/742301.html |title=Delhi bring in Tahir, lose Saurabh Tiwary |publisher=ESPN |work=ESPNcricinfo |date=6 May 2014 |access-date=9 May 2014 }}</ref>
+|-
+|  [[Rahul Sharma (cricketer born 1986)|Rahul Sharma]]
+| [[Delhi Daredevils]]
+| Shoulder Injury 
+|-
+|  [[Zaheer Khan]]
+| [[Mumbai Indians]]
+| Side Strain <ref name="inj4">{{cite news |url=http://www.espncricinfo.com/indian-premier-league-2014/content/story/742891.html |title=Mumbai Indians sign Praveen Kumar |publisher=ESPN |work=ESPNcricinfo |date=8 May 2014 |access-date=9 May 2014 }}</ref>
+|}
+
+===Replacement signings===
+Players were signed as replacement of contracted players who were not available to play due to injuries and national commitments. Under IPL rules, the replacements have to be chosen from the pool of players who went unsold in the auction, and cannot be paid more than the players they are replacing, though they can be paid less.
+
+{| class="wikitable sortable"
+|-
+! Player
+! Replaced
+! Team
+! class="unsortable" | Reason for replacement
+|-
+|  [[Rilee Rossouw]] ||  [[Nic Maddinson]] || [[Royal Challengers Bangalore]] || Injury<ref name=abbott>{{cite news |url=http://www.iplt20.com/news/2014/announcements/4788/rossouw-to-replace-maddinson-at-rcb |title=Rossouw to replace Maddinson at RCB |date=2014-04-28 |publisher=IPLT20.com |access-date=2014-05-09 |archive-url=https://web.archive.org/web/20140508225519/http://www.iplt20.com/news/2014/announcements/4788/rossouw-to-replace-maddinson-at-rcb |archive-date=8 May 2014 |url-status=dead }}</ref>
+|-
+|  [[Lendl Simmons]] ||  [[Jalaj Saxena]] || [[Mumbai Indians]] || Finger injury <ref name="inj2"/>
+|-
+|  [[Imran Tahir]] ||  [[Nathan Coulter-Nile]] || [[Delhi Daredevils]] || Hamstring injury <ref name="inj3"/>
+|-
+|  [[Praveen Kumar (cricketer)|Praveen Kumar]] ||  [[Zaheer Khan]] || [[Mumbai Indians]] || Side strain <ref name="inj4"/>
+|-
+|  [[David Hussey]] ||  [[Dwayne Bravo]] || [[Chennai Super Kings]] || Shoulder injury
+|}
+
+==References==
+{{reflist|2}}
+
+==External links==
+* [http://www.wisdenindia.com/cricket-news/live-updates-ipl-2014-player-auctions/98264 IPL 2014 Auction Day 1 coverage on Wisden India]
+* [http://www.wisdenindia.com/cricket-news/live-updates-ipl-2014-player-auctions-2/98610 IPL 2014 Auction Day 2 coverage on Wisden India]
+* [http://www.cricmetric.com/ipl/salary/2014 IPL 2014 player salary]
+{{Indian Premier League}}
+
+[[Category:Indian Premier League personnel changes]]
+[[Category:2014 Indian Premier League]]
+[[Category:Cricket player auction lists]]

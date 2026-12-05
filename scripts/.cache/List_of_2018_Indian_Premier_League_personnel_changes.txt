@@ -1,0 +1,1087 @@
+{{short description|None}}
+{{Use dmy dates|date=August 2022}}
+{{Use Indian English|date=August 2022}}
+
+This is a list of all personnel changes for the [[2018 Indian Premier League]] (IPL). This was the third season to have all players, apart from a selection of retained players, return to the auction pool (first in 2011, second in 2014)
+
+== Player retention ==
+
+===Retention policy===
+The eight IPL franchise teams could retain a maximum of five players from their squad, out of which only three could be retained during the retention period. The teams could also use a maximum of three right-to-match cards at the auction (a maximum of two, if the franchise retained three players during the retention period). The other restrictions on player retention were: a maximum of three capped Indian players could be retained, and only two overseas players and two uncapped Indian players could be retained. The salary deduction for every retained player from the franchise's salary purse was stipulated to be {{INR}}15 crore, {{INR}}11 crore and {{INR}}7 crore if three players were retained; {{INR}}12.5 crore and {{INR}}8.5 crore if two players were retained; and {{INR}}12.5 crore if only one player was retained. For retaining an uncapped player, salary deduction was set at {{INR}}3 crore.<ref>{{cite web|title=IPL franchises allowed to retain up to five players |url=http://www.espncricinfo.com/story/_/id/21686284/ipl-franchises-allowed-retain-five-players|publisher=ESPNcricinfo|date=6 December 2017|access-date=6 December 2017}}</ref>
+
+Chennai and Rajasthan, two franchises which were returning after serving a two-year suspension, were allowed to retain players from their respective 2015 squads who were not part of the squads of any of the other six teams in 2017. This meant that Chennai could retain from a pool of 13 players whereas Rajasthan had 6 players to choose from.<ref>{{cite news|title=IPL Auction and retention FAQs|url=http://www.cricbuzz.com/cricket-news/98827/ipl-2018-auction-rules-explainer-ms-dhoni-steven-smith-csk-rr|access-date=26 December 2017|work=Cricbuzz}}</ref>
+
+===Retained players===
+The franchises were required to submit their retention lists by 4 January 2018. Player retention was broadcast live on Star Sports, making it the first time that player retention was telecasted.<ref>{{cite web|title=IPL Player Retention 2018: Date, Time, Live TV broadcast and online streaming |url=http://indianexpress.com/article/sports/cricket/ipl-player-retention-2018-date-time-live-tv-broadcast-online-streaming-5008888/|publisher=indianexpress.com|date=2 January 2018|access-date=2 January 2018}}</ref>
+
+{| class="wikitable collapsible"  style="text-align:center"
+|-
+!style="text-align:center;"|S.No
+!style="text-align:center;"|{{Tooltip|Nat|Nationality}}
+!style="text-align:center;"|Player
+!style="text-align:center;"|Salary
+!style="text-align:center;"|Purse deduction
+|-
+!colspan="5"|'''[[Chennai Super Kings]]'''
+|-
+| 1
+|{{flagicon|IND}}
+|style="text-align:left;"|[[MS Dhoni]]
+|style="text-align:right;"|{{INRConvert|15|c|1}}
+|style="text-align:right;"|{{INRConvert|15|c|1}}
+|-
+| 2
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Suresh Raina]]
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|-
+| 3
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Ravindra Jadeja]]
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|-
+!colspan="5"|'''[[Delhi Capitals]]'''
+|-
+| 1
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Rishabh Pant]]
+|style="text-align:right;"|{{INRConvert|8|c|1}}
+|style="text-align:right;"|{{INRConvert|15|c|1}}
+|-
+| 2
+|{{flagicon|SA}}
+|style="text-align:left;"|[[Chris Morris (cricketer)|Chris Morris]]
+|style="text-align:right;"|{{INRConvert|7.1|c|1}}
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|-
+| 3
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Shreyas Iyer]]
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|-
+!colspan="5"|'''[[Kings XI Punjab]]'''
+|-
+| 1
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Axar Patel]]
+|style="text-align:right;"|{{INRConvert|6.75|c|1}}
+|style="text-align:right;"|{{INRConvert|12.5|c|1}}
+|-
+!colspan="5"|'''[[Kolkata Knight Riders]]'''
+|-
+| 1
+|{{flagicon|TRI}}
+|style="text-align:left;"|[[Sunil Narine]]
+|style="text-align:right;"|{{INRConvert|8.5|c|1}}
+|style="text-align:right;"|{{INRConvert|12.5|c|1}}
+|-
+| 2
+|{{flagicon|JAM}}
+|style="text-align:left;"|[[Andre Russell]]
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|style="text-align:right;"|{{INRConvert|8.5|c|1}}
+|-
+!colspan="5"|'''[[Mumbai Indians]]'''
+|-
+| 1
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Rohit Sharma]]
+|style="text-align:right;"|{{INRConvert|15|c|1}}
+|style="text-align:right;"|{{INRConvert|15|c|1}}
+|-
+| 2
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Hardik Pandya]]
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|-
+| 3
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Jasprit Bumrah]]
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|style="text-align:right;"|{{INRConvert|7|c|1}}
+|-
+!colspan="5"|'''[[Rajasthan Royals]]'''
+|-
+| 1
+|{{flagicon|AUS}}
+|style="text-align:left;"|[[Steve Smith (cricketer)|Steve Smith]]
+|style="text-align:right;"|{{INRConvert|12|c|1}}
+|style="text-align:right;"|{{INRConvert|12.5|c|1}}
+|-
+!colspan="5"|'''[[Royal Challengers Bangalore]]'''
+|-
+| 1
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Virat Kohli]]
+|style="text-align:right;"|{{INRConvert|17|c|1}}
+|style="text-align:right;"|{{INRConvert|17|c|1}}
+|-
+| 2
+|{{flagicon|SA}}
+|style="text-align:left;"|[[AB de Villiers]]
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|style="text-align:right;"|{{INRConvert|11|c|1}}
+|-
+| 3
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Sarfaraz Khan (cricketer)|Sarfaraz Khan]]
+|style="text-align:right;"|{{INRConvert|1.75|c|0}}
+|style="text-align:right;"|{{INRConvert|3|c|0}}
+|-
+!colspan="5"|'''[[Sunrisers Hyderabad]]'''
+|-
+| 1
+|{{flagicon|AUS}}
+|style="text-align:left;"|[[David Warner (cricketer)|David Warner]]
+|style="text-align:right;"|{{INRConvert|12|c|1}}
+|style="text-align:right;"|{{INRConvert|12.5|c|1}}
+|-
+| 2
+|{{flagicon|IND}}
+|style="text-align:left;"|[[Bhuvneshwar Kumar]]
+|style="text-align:right;"|{{INRConvert|8.5|c|1}}
+|style="text-align:right;"|{{INRConvert|8.5|c|1}}
+|-
+|}
+
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Team summary
+|-
+! Team !! Retained !! Rights<br/>to match !! Salary cap<br/>deduction !! Purse left
+|-
+| style="text-align:left" | Chennai || 3 || 2 || {{INRConvert|33|c|1}} || {{INRConvert|47|c|1}}
+|-
+| style="text-align:left" | Delhi || 3 || 2 || {{INRConvert|33|c|1}} || {{INRConvert|47|c|1}}
+|-
+| style="text-align:left" | Punjab || 1 || 3 || {{INRConvert|12.5|c|1}} || {{INRConvert|67.5|c|1}}
+|-
+| style="text-align:left" | Kolkata || 2 || 3 || {{INRConvert|21|c|1}} || {{INRConvert|59|c|1}}
+|-
+| style="text-align:left" | Mumbai || 3 || 2 || {{INRConvert|33|c|1}} || {{INRConvert|47|c|1}}
+|-
+| style="text-align:left" | Rajasthan || 1 || 3 || {{INRConvert|12.5|c|1}} || {{INRConvert|67.5|c|1}}
+|-
+| style="text-align:left" | Bangalore || 3 || 2 || {{INRConvert|31|c|1}} || {{INRConvert|49|c|1}}
+|-
+| style="text-align:left" | Hyderabad || 2 || 3 || {{INRConvert|21|c|1}} || {{INRConvert|59|c|1}}
+|}
+
+==Auction==
+The player auction for the [[2018 Indian Premier League]] was held in [[Bangalore]] on 27 and 28 January 2018. The salary cap for the season was increased from {{INR}}66 crore to {{INR}}80 crore, with all franchises needing to spend at least 75 percent of the amount.<ref>{{cite news|title=IPL auction to be held on January 27, 28|url=http://www.espncricinfo.com/story/_/id/21815531/ipl-auction-held-january-27-28|access-date=26 December 2017|work=ESPNcricinfo}}</ref> In total 1122 players signed up to be a part of the auction.<ref>{{cite news|title=Over 1000 players sign up for VIVO IPL Player Auction 2018|url=http://www.iplt20.com/news/113887/over-1000-players-sign-up-for-vivo-ipl-player-auction-2018|access-date=28 January 2018|work=IPL}}</ref> The team requested an addition of 9 players in the IPL longlist including Nepalese spinner [[Sandeep Lamichhane]] who became the first Nepalese to be listed in IPL auction.<ref name=auction1>{{cite news|title=Stokes, Gayle, Ashwin, Dhawan part of marquee set|url=http://www.espncricinfo.com/story/_/id/22159255/stokes-gayle-ashwin-dhawan-part-marquee-set-ipl-auction|access-date=29 January 2018|work=ESPNcricinfo}}</ref><ref>{{cite news|title=Lamichhane makes cut for IPL auction|url=http://kathmandupost.ekantipur.com/news/2018-01-21/lamichhane-makes-cut-for-ipl-auction.html  |access-date=29 January 2018|work=KathmanduPost}}</ref> The list was shortlisted to the total of 578 players including 360 Indians.<ref name=auction2>{{cite news|title=578 players to go under the hammer at VIVO IPL 2018 Player Auction|url=http://www.iplt20.com/news/113979/578-players-to-go-under-the-hammer-at-vivo-ipl-2018-player-auction|access-date=28 January 2018|work=IPL}}</ref> This was the first time that both capped and uncapped players were going to be auctioned on the same day.<ref name=auction1/> The shortlist included 62 capped Indians and 298 uncapped Indian cricketers along with 182 capped overseas cricketers, 34 uncapped overseas players and 2 cricketers from Associate Nations.<ref name=auction2/>
+The players were divided in sets. Sets 1 and 2 consisted of marquee players such as [[Ravichandran Ashwin]], [[Yuvraj Singh]], [[Shikhar Dhawan]], [[Chris Gayle]] and [[Ajinkya Rahane]]. Other players, were categorized according to the combination of capped or uncapped and their specialisation:<ref name=auction2/>
+
+{| class="wikitable"
+! scope="col" | Specialisation
+! scope="col" | Capped sets
+! scope="col" | Uncapped sets
+|-
+| Marquee || 1 and 2 ||
+|-
+| Batsmen || 3, 13, 23 and 33 || 8, 17, 28, 36, 43 and 48 
+|-
+| All-rounders || 4, 14, 24, 34, 41, 46 and 51 || 9, 18, 29, 37, 44, 49, 53, 55, 57, 58, 59, 60, 61 and 62 
+|-
+| Wicketkeepers || 5, 20 and 25 || 10, 21, 30 and 38
+|-
+| Fast bowlers || 6, 15, 26, 35, 42, 47 and 52 || 11, 19, 31, 39, 45, 50, 54 and 56 
+|-
+| Spin bowlers || 7, 16 and 27 || 12, 22, 32 and 40
+|}
+
+===Summary===
+169 players (113 Indians and 56 Overseas) were sold at auction. [[Ben Stokes]] fetched the highest bid of ₹12.5 crore (US$1.95 million). [[Jaydev Unadkat]] was the most costly Indian player at ₹11.5 crore (US$1.80 million). Among uncapped players [[Krunal Pandya]] was most expensive at ₹8.8 crore(US$1.38 million). Many prominent players such as [[Lasith Malinga]], [[Dale Steyn]], [[Ishant Sharma]], [[Hashim Amla]] and [[Joe Root]] remain unsold.<ref>{{cite news|title=List of sold and unsold players|url=http://www.espncricinfo.com/story/_/id/22218394/ipl-2018-player-auction-list-sold-unsold-players|access-date=31 January 2018|work=ESPNcricinfo}}</ref>
+<div class="thumb floatright">
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Team summary
+|-
+! rowspan="2" | Team
+! rowspan="2" | Funds<br/> Remaining<br/> (₹ in Lacs)
+! rowspan="2" | Rights<br/> to<br/> Match<br/> Used
+! colspan="3" | In Auction
+! colspan="3" | Overall<br/> (including Retained)
+|-
+! Uncapped <br/>Players
+! Overseas <br/>Players
+! Total <br/> Players
+! Uncapped <br/>Players
+! Overseas <br/>Players
+! Total <br/> Players
+|-
+| [[Chennai Super Kings|Chennai]]||650||2||8||8||22||8||8||25
+|-
+| [[Delhi Daredevils|Delhi]]||160||2||9||7||22||9||8||25
+|-
+| [[Kings XI Punjab|Punjab]]||10||3||7||7||20||7||7||21
+|-
+| [[Kolkata Knight Riders|Kolkata]]||0||3||9||5||17||9||7||19
+|-
+| [[Mumbai Indians|Mumbai]]||65||2||13||8||22||13||8||25
+|-
+| [[Rajasthan Royals|Rajasthan]]||165||2||13||7||22||13||8||23
+|-
+| [[Royal Challengers Bangalore|Bangalore]]||15||2||7||7||21||8||8||24
+|-
+| [[Sunrisers Hyderabad|Hyderabad]]||65||3||11||7||23||11||8||25
+|}
+<div style="text-align: center;"> Maximum overseas players: 8; Squad size- Min:18 and Max:25; Budget:₹80 Crore </div>
+</div>
+<div>
+{| class="wikitable" style="text-align:center"
+! rowspan="2" | Country
+! colspan="2" | Capped
+! colspan="2" | Uncapped
+! colspan="2" | Total
+|-
+! Entered
+! Sold
+! Entered
+! Sold
+! Entered
+! Sold
+|-
+| style="text-align:left" | India|| 62 || 42 || 300 || 71 || 362 || 113
+|-
+| style="text-align:left" | Australia|| 39 || 15 || 15 || 2 || 54 || 17 
+|-
+| style="text-align:left" | South Africa|| 33 || 6 || 8 || 1 || 41 || 8
+|-
+| style="text-align:left" | West Indies|| 26 || 5 || 8 || 2 || 34 || 7
+|-
+| style="text-align:left" | England|| 23 || 8 || 1 || 0 || 24 || 8
+|-
+| style="text-align:left" | New Zealand|| 23 || 7 || 1 || 0 || 24 || 7
+|-
+| style="text-align:left" | Afghanistan|2013|| 10 || 3 || 1 || 1 || 11 || 4 
+|-
+| style="text-align:left" | Sri Lanka|| 18 || 2 || 0 || 0 || 18 || 2 
+|-
+| style="text-align:left" | Bangladesh|| 6 || 2 || 0 || 0 || 6 || 2 
+|-
+| style="text-align:left" | Zimbabwe|| 4 || 0 || 0 || 0 || 4 || 0 
+|-
+| style="text-align:left" | Ireland|| 1 || 0 || 0 || 0  ||1|| 0 
+|-
+| style="text-align:left" | Nepal|| colspan="4" | Associate Nation || 1 || 1 
+|-
+| style="text-align:left" | Canada|| colspan="4" | Associate Nation ||1|| 0 
+|-
+! style="text-align:left" | Total !! 245 !! 90 !! 334 !! 77 !! 581 !! 169
+|}
+<div> '''Note''': [[List of International Cricket Council members#Associate members|Associate]] players are not classified as either Capped or uncapped. </div> 
+</div>
+
+===Sold players===
+The players from Set-1 to 11 were auctioned on Day 1. The players from Set-12 to 19 were auctioned on Day 2. Later in Day 2, players from Set-20 to 62 were auctioned through accelerated process. In later half, the remaining unsold and left players chosen by teams were recalled into auctioned.<ref>{{cite news|title=IPL Auction 2018: Complete list of all players sold and unsold|url=http://indianexpress.com/article/sports/ipl-2018/ipl-auction-2018-complete-sold-unsold-player-list-live-price-squad-5040823/  |access-date=12 February 2018|work=IndianExpress}}</ref> 64 players were called into Recall Round-1 and 15 into Recall Round-2.<ref name=auction3>{{cite news|title=IPL Auction 2018- Live Updates|url=http://www.espncricinfo.com/auction/content/site/ipl2018/|access-date=12 February 2018|work=ESPNcricinfo}}</ref>
+{| class="wikitable collapsible sortable"
+! scope="col" | Set No 
+! scope="col" | Set 
+! scope="col" | Name 
+! scope="col" | Country 
+! scope="col" | Playing Role 
+! scope="col" | IPL Matches
+! scope="col" | Capped / Uncapped /Associate
+! scope="col" | Reserve Price <br>(in {{INR}} Lacs)
+! scope="col" | [[IPL 2018]] Team 
+! scope="col" | Auctioned Price <br>(in {{INR}} Lacs)
+! scope="col" | [[IPL 2015]] Team 
+! scope="col" | IPL Team(s)
+|-
+| 1||M1||[[Shikhar Dhawan]]||{{cr|India}}||Batsman||127||Capped||200||Sunrisers Hyderabad{{ref label|rounding|RTM|RTM}}||520||Sunrisers Hyderabad||Sunrisers Hyderabad, [[Deccan Chargers]], Delhi Daredevils, Mumbai Indians 
+|-
+| 1||M1||[[Ravichandran Ashwin]]||{{cr|India}}||All-Rounder||111||Capped||200||Kings XI Punjab||760||Rising Pune Supergiant*||[[Rising Pune Supergiant]], Chennai Super Kings 
+|-
+| 1||M1||[[Kieron Pollard]]||{{cr|Trinidad and Tobago}}||All-Rounder||123||Capped||200||Mumbai Indians{{ref label|rounding|RTM|RTM}}||540||Mumbai Indians||Mumbai Indians
+|-
+| 1||M1||[[Ben Stokes]]||{{cr|England}}||All-Rounder||12||Capped||200||Rajasthan Royals||1250||Rising Pune Supergiant||Rising Pune Supergiant
+|-
+| 1||M1||[[Faf du Plessis]]||{{cr|South Africa}}||Batsman||53||Capped||150||Chennai Super Kings{{ref label|rounding|RTM|RTM}} ||160||Rising Pune Supergiant||Rising Pune Supergiant, Chennai Super Kings 
+|-
+| 1||M1||[[Ajinkya Rahane]]||{{cr|India}}||Batsman||111||Capped||200||Rajasthan Royals{{ref label|rounding|RTM|RTM}}||400||Rising Pune Supergiant||Rising Pune Supergiant, Mumbai Indians, Rajasthan Royals 
+|-
+| 1||M1||[[Mitchell Starc]]||{{cr|Australia}}||Bowler||27||Capped||200||Kolkata Knight Riders ||940||||Royal Challengers Bangalore 
+|-
+| 2||M2||[[Harbhajan Singh]]||{{cr|India}}||Bowler||136||Capped||200||Chennai Super Kings ||200||Mumbai Indians||Mumbai Indians
+|-
+| 2||M2||[[Shakib Al Hasan]]||{{cr|Bangladesh}}||All-Rounder||43||Capped||100||Sunrisers Hyderabad||200||Kolkata Knight Riders||Kolkata Knight Riders
+|-
+| 2||M2||[[Glenn Maxwell]]||{{cr|Australia}}||All-Rounder||57||Capped||200||Delhi Daredevils||900||Kings XI Punjab||Kings XI Punjab, Delhi Daredevils, Mumbai Indians 
+|-
+| 2||M2||[[Gautam Gambhir]]||{{cr|India}}||Batsman||148||Capped||200||Delhi Daredevils||280||Kolkata Knight Riders||Kolkata Knight Riders, Delhi Daredevils 
+|-
+| 2||M2||[[Dwayne Bravo]]||{{cr|Trinidad and Tobago}}||All-Rounder||106||Capped||200||Chennai Super Kings{{ref label|rounding|RTM|RTM}} ||640||Gujarat Lions*||[[Gujarat Lions]], Chennai Super Kings, Mumbai Indians 
+|-
+| 2||M2||[[Kane Williamson]]||{{cr|New Zealand}}||Batsman||15||Capped||150||Sunrisers Hyderabad||300||Sunrisers Hyderabad ||Sunrisers Hyderabad 
+|-
+| 2||M2||[[Yuvraj Singh]]||{{cr|India}}||All-Rounder||120||Capped||200||Kings XI Punjab||200||Sunrisers Hyderabad ||Sunrisers Hyderabad, Delhi Daredevils, Kings XI Punjab, Royal Challengers Bangalore, [[Pune Warriors]] 
+|-
+| 3||BA1||[[Karun Nair]]||{{cr|India}}||Batsman||55||Capped||50||Kings XI Punjab||560||Delhi Daredevils||Delhi Daredevils, Rajasthan Royals, Royal Challengers Bangalore 
+|-
+| 3||BA1||[[KL Rahul]]||{{cr|India}}||Batsman||39||Capped||200||Kings XI Punjab||1100||Royal Challengers Bangalore*||Royal Challengers Bangalore, Sunrisers Hyderabad 
+|-
+| 3||BA1||[[David Miller (South African cricketer)|David Miller]]||{{cr|South Africa}}||Batsman||66||Capped||150||Kings XI Punjab{{ref label|rounding|RTM|RTM}}||300||Kings XI Punjab||Kings XI Punjab
+|-
+| 3||BA1||[[Aaron Finch]]||{{cr|Australia}}||Batsman||65||Capped||150||Kings XI Punjab||620||Gujarat Lions||Gujarat Lions, Delhi Daredevils, Mumbai Indians, Rajasthan Royals, Pune Warriors, Sunrisers Hyderabad 
+|-
+| 3||BA1||[[Brendon McCullum]]||{{cr|New Zealand}}||Batsman||103||Capped||200||Royal Challengers Bangalore ||360||Gujarat Lions||Gujarat Lions, Chennai Super Kings, Kolkata Knight Riders, [[Kochi Tuskers Kerala]]
+|-
+| 3||BA1||[[Jason Roy]]||{{cr|England}}||Batsman||3||Capped||150||Delhi Daredevils||150||Gujarat Lions||Gujarat Lions
+|-
+| 3||BA1||[[Chris Lynn]]||{{cr|Australia}}||Batsman||12||Capped||200||Kolkata Knight Riders ||960||Kolkata Knight Riders||Kolkata Knight Riders, Deccan Chargers, Sunrisers Hyderabad 
+|-
+| 3||BA1||[[Manish Pandey]]||{{cr|India}}||Batsman||103||Capped||100||Sunrisers Hyderabad||1100||Kolkata Knight Riders||Kolkata Knight Riders, Mumbai Indians, Royal Challengers Bangalore, Pune Warriors 
+|-
+| 4||AL1||[[Chris Woakes]]||{{cr|England}}||All-Rounder||13||Capped||200||Royal Challengers Bangalore ||740||Kolkata Knight Riders||Kolkata Knight Riders
+|-
+| 4||AL1||[[Carlos Brathwaite]]||{{cr|Barbados}}||All-Rounder||10||Capped||100||Sunrisers Hyderabad||200||Delhi Daredevils||Delhi Daredevils
+|-
+| 4||AL1||[[Shane Watson]]||{{cr|Australia}}||All-Rounder||102||Capped||100||Chennai Super Kings ||400||Royal Challengers Bangalore ||Royal Challengers Bangalore, Rajasthan Royals 
+|-
+| 4||AL1||[[Kedar Jadhav]]||{{cr|India}}||All-Rounder||64||Capped||200||Chennai Super Kings ||780||Royal Challengers Bangalore ||Royal Challengers Bangalore, Delhi Daredevils, Kochi Tuskers Kerala 
+|-
+| 4||AL1||[[Colin de Grandhomme]]||{{cr|New Zealand}}||All-Rounder||12||Capped||75||Royal Challengers Bangalore ||220||Kolkata Knight Riders||Kolkata Knight Riders
+|-
+| 4||AL1||[[Yusuf Pathan]]||{{cr|India}}||All-Rounder||149||Capped||75||Sunrisers Hyderabad||190||Kolkata Knight Riders||Kolkata Knight Riders, Rajasthan Royals 
+|-
+| 4||AL1||[[Colin Munro]]||{{cr|New Zealand}}||All-Rounder||4||Capped||50||Delhi Daredevils||190||||Kolkata Knight Riders, Mumbai Indians
+|-
+| 4||AL1||[[Stuart Binny]]||{{cr|India}}||All-Rounder||80||Capped||50||Rajasthan Royals||50||Royal Challengers Bangalore ||Royal Challengers Bangalore, Mumbai Indians, Rajasthan Royals 
+|-
+| 4||AL1||[[Marcus Stoinis]]||{{cr|Australia}}||All-Rounder||12||Capped||200||Kings XI Punjab{{ref label|rounding|RTM|RTM}}||620||Kings XI Punjab||Kings XI Punjab, Delhi Daredevils 
+|-
+| 4||AL1||[[Moeen Ali]]||{{cr|England}}||All-Rounder||||Capped||150||Royal Challengers Bangalore ||170||||
+|-
+| 5||WK1||[[Quinton de Kock]]||{{cr|South Africa}}||Wicketkeeper||26||Capped||200||Royal Challengers Bangalore ||280||Delhi Daredevils*||Delhi Daredevils, Sunrisers Hyderabad 
+|-
+| 5||WK1||[[Wriddhiman Saha]]||{{cr|India}}||Wicketkeeper||104||Capped||100||Sunrisers Hyderabad||500||Kings XI Punjab||Kings XI Punjab, Chennai Super Kings, Kolkata Knight Riders 
+|-
+| 5||WK1||[[Dinesh Karthik]]||{{cr|India}}||Wicketkeeper||152||Capped||200||Kolkata Knight Riders ||740||Gujarat Lions||Gujarat Lions, Delhi Daredevils, Kings XI Punjab, Mumbai Indians, Royal Challengers Bangalore 
+|-
+| 5||WK1||[[Robin Uthappa]]||{{cr|India}}||Wicketkeeper||149||Capped||200||Kolkata Knight Riders {{ref label|rounding|RTM|RTM}}||640||Kolkata Knight Riders||Kolkata Knight Riders, Mumbai Indians, Royal Challengers Bangalore, Pune Warriors
+|-
+| 5||WK1||[[Sanju Samson]]||{{cr|India}}||Wicketkeeper||66||Capped||100||Rajasthan Royals||800||Delhi Daredevils||Kolkata Knight Riders, Delhi Daredevils, Rajasthan Royals 
+|-
+| 5||WK1||[[Ambati Rayudu]]||{{cr|India}}||Wicketkeeper||114||Capped||50||Chennai Super Kings ||220||Mumbai Indians||Mumbai Indians
+|-
+| 5||WK1||[[Jos Buttler]]||{{cr|England}}||Wicketkeeper||24||Capped||150||Rajasthan Royals||440||Mumbai Indians||Mumbai Indians
+|-
+| 6||FA1||[[Mustafizur Rahman]]||{{cr|Bangladesh}}||Bowler||17||Capped||100||Mumbai Indians||220||Sunrisers Hyderabad ||Sunrisers Hyderabad 
+|-
+| 6||FA1||[[Pat Cummins]]||{{cr|Australia}}||Bowler||16||Capped||200||Mumbai Indians||540||Delhi Daredevils ||Kolkata Knight Riders, Delhi Daredevils 
+|-
+| 6||FA1||[[Umesh Yadav]]||{{cr|India}}||Bowler||94||Capped||100||Royal Challengers Bangalore ||420||Kolkata Knight Riders ||Kolkata Knight Riders, Delhi Daredevils 
+|-
+| 6||FA1||[[Mohammed Shami]]||{{cr|India}}||Bowler||39||Capped||100||Delhi Daredevils{{ref label|rounding|RTM|RTM}}||300||Delhi Daredevils||Delhi Daredevils, Kolkata Knight Riders 
+|-
+| 6||FA1||[[Kagiso Rabada]]||{{cr|South Africa}}||Bowler||6||Capped||150||Delhi Daredevils{{ref label|rounding|RTM|RTM}}||420||Delhi Daredevils||Delhi Daredevils
+|-
+| 7||SP1||[[Piyush Chawla]]||{{cr|India}}||Bowler||129||Capped||100||Kolkata Knight Riders {{ref label|rounding|RTM|RTM}}||420||Kolkata Knight Riders ||Kolkata Knight Riders, Kings XI Punjab 
+|-
+| 7||SP1||[[Imran Tahir]]||{{cr|South Africa}}||Bowler||32||Capped||100||Chennai Super Kings ||100||Rising Pune Supergiant||Delhi Daredevils, Rising Pune Supergiant 
+|-
+| 7||SP1||[[Karn Sharma]]||{{cr|India}}||Bowler||56||Capped||200||Chennai Super Kings ||500||Mumbai Indians||Sunrisers Hyderabad, Mumbai Indians, Royal Challengers Bangalore 
+|-
+| 7||SP1||[[Rashid Khan (Afghan cricketer)|Rashid Khan]]||{{cr|Afghanistan|2013}}||Bowler||14||Capped||200||Sunrisers Hyderabad{{ref label|rounding|RTM|RTM}}||900||Sunrisers Hyderabad||Sunrisers Hyderabad
+|-
+| 7||SP1||[[Amit Mishra]]||{{cr|India}}||Bowler||126||Capped||150||Delhi Daredevils||400||Delhi Daredevils||Delhi Daredevils, Deccan Chargers, Sunrisers Hyderabad
+|-
+| 7||SP1||[[Yuzvendra Chahal]]||{{cr|India}}||Bowler||56||Capped||200||Royal Challengers Bangalore {{ref label|rounding|RTM|RTM}}||600||Royal Challengers Bangalore ||Royal Challengers Bangalore, Mumbai Indians 
+|-
+| 7||SP1||[[Kuldeep Yadav]]||{{cr|India}}||Bowler||15||Capped||150||Kolkata Knight Riders {{ref label|rounding|RTM|RTM}}||580||Kolkata Knight Riders ||Kolkata Knight Riders, Mumbai Indians 
+|-
+| 8||UBA1||[[Suryakumar Yadav]]||{{cr|India}}||Batsman||55||Uncapped||30||Mumbai Indians||320||Kolkata Knight Riders ||Kolkata Knight Riders, Mumbai Indians
+|-
+| 8||UBA1||[[Shubman Gill]]||{{cr|India}}||Batsman||||Uncapped||20||Kolkata Knight Riders ||180||||
+|-
+| 8||UBA1||[[Ishank Jaggi]]||{{cr|India}}||Batsman||7||Uncapped||20||Kolkata Knight Riders ||20||Kolkata Knight Riders ||Deccan Chargers, Royal Challengers Bangalore, Kolkata Knight Riders
+|-
+| 8||UBA1||[[Ricky Bhui]]||{{cr|India}}||Batsman||0||Uncapped||20||Sunrisers Hyderabad||20||Sunrisers Hyderabad*||Sunrisers Hyderabad
+|-
+| 8||UBA1||[[Mayank Agarwal]]||{{cr|India}}||Batsman||53||Uncapped||20||Kings XI Punjab||100||Rising Pune Supergiant||Delhi Daredevils, Royal Challengers Bangalore, Rising Pune Supergiant 
+|-
+| 8||UBA1||[[Rahul Tripathi]]||{{cr|India}}||Batsman||14||Uncapped||20||Rajasthan Royals||340||Rising Pune Supergiant||Rising Pune Supergiant
+|-
+| 8||UBA1||[[Manan Vohra]]||{{cr|India}}||Batsman||45||Uncapped||20||Royal Challengers Bangalore ||110||Kings XI Punjab||Kings XI Punjab
+|-
+| 8||UBA1||[[Prithvi Shaw]]||{{cr|India}}||Batsman||||Uncapped||20||Delhi Daredevils||120||||
+|-
+| 9||UAL1||[[Rahul Tewatia]]||{{cr|India}}||All-Rounder||7||Uncapped||20||Delhi Daredevils||300||Kings XI Punjab||Kings XI Punjab, Rajasthan Royals
+|-
+| 9||UAL1||[[Deepak Hooda]]||{{cr|India}}||All-Rounder||41||Uncapped||40||Sunrisers Hyderabad{{ref label|rounding|RTM|RTM}}||360||Sunrisers Hyderabad||Sunrisers Hyderabad, Rajasthan Royals
+|-
+| 9||UAL1||[[Vijay Shankar]]||{{cr|India}}||All-Rounder||5||Uncapped||40||Delhi Daredevils||320||Sunrisers Hyderabad||Sunrisers Hyderabad, Chennai Super Kings 
+|-
+| 9||UAL1||[[Harshal Patel]]||{{cr|India}}||All-Rounder||36||Uncapped||20||Delhi Daredevils||20||Royal Challengers Bangalore ||Mumbai Indians, Royal Challengers Bangalore 
+|-
+| 9||UAL1||[[Kamlesh Nagarkoti]]||{{cr|India}}||All-Rounder||||Uncapped||20||Kolkata Knight Riders ||320||||
+|-
+| 9||UAL1||[[Krunal Pandya]]||{{cr|India}}||All-Rounder||37||Uncapped||40||Mumbai Indians{{ref label|rounding|RTM|RTM}}||880||Mumbai Indians||Mumbai Indians
+|-
+| 9||UAL1||[[Nitish Rana]]||{{cr|India}}||All-Rounder||17||Uncapped||20||Kolkata Knight Riders ||340||Mumbai Indians||Mumbai Indians
+|-
+| 9||UAL1||[[D'Arcy Short]]||{{cr|Australia}}||All-Rounder||||Uncapped||20||Rajasthan Royals||400||||
+|-
+| 9||UAL1||[[Jofra Archer]]||{{cr|Barbados}}||All-Rounder||||Uncapped||40||Rajasthan Royals||720||||
+|-
+| 10||UWK1||[[Ishan Kishan]]||{{cr|India}}||Wicketkeeper||16||Uncapped||40||Mumbai Indians||620||Gujarat Lions||Gujarat Lions
+|-
+| 11||UFA1||[[Kulwant Khejroliya]]||{{cr|India}}||Bowler||0||Uncapped||20||Royal Challengers Bangalore ||85||Mumbai Indians*||Mumbai Indians
+|-
+| 11||UFA1||[[Siddharth Kaul]]||{{cr|India}}||Bowler||21||Uncapped||30||Sunrisers Hyderabad||380||Sunrisers Hyderabad||Sunrisers Hyderabad, Delhi Daredevils, Kolkata Knight Riders 
+|-
+| 11||UFA1||[[T Natarajan]]||{{cr|India}}||Bowler||6||Uncapped||40||Sunrisers Hyderabad||40||Kings XI Punjab||Kings XI Punjab
+|-
+| 11||UFA1||[[Basil Thampi]]||{{cr|India}}||Bowler||12||Uncapped||30||Sunrisers Hyderabad||95||Gujarat Lions||Gujarat Lions
+|-
+| 11||UFA1||[[Aniket Choudhary]]||{{cr|India}}||Bowler||5||Uncapped||30||Royal Challengers Bangalore ||30||Royal Challengers Bangalore ||Royal Challengers Bangalore 
+|-
+| 11||UFA1||[[Khaleel Ahmed]]||{{cr|India}}||Bowler||0||Uncapped||20||Sunrisers Hyderabad||300||Delhi Daredevils*||Delhi Daredevils
+|-
+| 11||UFA1||[[Navdeep Saini]]||{{cr|India}}||Bowler||0||Uncapped||20||Royal Challengers Bangalore ||300||Delhi Daredevils*||Delhi Daredevils
+|-
+| 11||UFA1||[[Avesh Khan]]||{{cr|India}}||Bowler||1||Uncapped||20||Delhi Daredevils||70||Royal Challengers Bangalore ||Royal Challengers Bangalore 
+|-
+| 11||UFA1||[[Ankit Rajpoot]]||{{cr|India}}||Bowler||11||Uncapped||30||Kings XI Punjab||300||Kolkata Knight Riders ||Kolkata Knight Riders, Chennai Super Kings 
+|-
+| 12||USP1||[[Rahul Chahar]]||{{cr|India}}||Bowler||3||Uncapped||20||Mumbai Indians||190||Rising Pune Supergiant||Rising Pune Supergiant
+|-
+| 12||USP1||[[Shahbaz Nadeem]]||{{cr|India}}||Bowler||55||Uncapped||40||Delhi Daredevils||320||Delhi Daredevils||Delhi Daredevils
+|-
+| 12||USP1||[[Krishnappa Gowtham]]||{{cr|India}}||Bowler||0||Uncapped||20||Rajasthan Royals||620||Mumbai Indians*||Mumbai Indians
+|-
+| 12||USP1||[[Murugan Ashwin]]||{{cr|India}}||Bowler||10||Uncapped||20||Royal Challengers Bangalore ||220||Delhi Daredevils*||Delhi Daredevils, Rising Pune Supergiant
+|-
+| 13||BA2||[[Evin Lewis]]||{{cr|Trinidad and Tobago}}||Batsman||||Capped||150||Mumbai Indians||380||||
+|-
+| 13||BA2||[[Saurabh Tiwary]]||{{cr|India}}||Batsman||81||Capped||50||Mumbai Indians||80||Mumbai Indians||Rising Pune Supergiant, Delhi Daredevils, Mumbai Indians, Royal Challengers Bangalore 
+|-
+| 13||BA2||[[Mandeep Singh]]||{{cr|India}}||Batsman||70||Capped||50||Royal Challengers Bangalore ||140||Royal Challengers Bangalore ||Royal Challengers Bangalore, Kings XI Punjab, Kolkata Knight Riders 
+|-
+| 13||BA2||[[Manoj Tiwary (cricketer)|Manoj Tiwary]]||{{cr|India}}||Batsman||93||Capped||50||Kings XI Punjab||100||Rising Pune Supergiant ||Rising Pune Supergiant, Kolkata Knight Riders, Delhi Daredevils
+|-
+| 14||AL2||[[Washington Sundar]]||{{cr|India}}||All-Rounder||11||Capped||150||Royal Challengers Bangalore ||320||Rising Pune Supergiant||Rising Pune Supergiant
+|-
+| 14||AL2||[[Pawan Negi]]||{{cr|India}}||All-Rounder||41||Capped||50||Royal Challengers Bangalore {{ref label|rounding|RTM|RTM}}||100||Royal Challengers Bangalore ||Delhi Daredevils, Chennai Super Kings, Royal Challengers Bangalore 
+|-
+| 14||AL2||[[Daniel Christian]]||{{cr|Australia}}||All-Rounder||36||Capped||100||Delhi Daredevils ||150||Rising Pune Supergiant||Royal Challengers Bangalore, Deccan Chargers, Rising Pune Supergiant 
+|-
+| 14||AL2||[[Jayant Yadav]]||{{cr|India}}||All-Rounder||10||Capped||50||Delhi Daredevils||50||Delhi Daredevils||Delhi Daredevils
+|-
+| 14||AL2||[[Gurkeerat Singh]]||{{cr|India}}||All-Rounder||30||Capped||50||Delhi Daredevils||75||Kings XI Punjab||Kings XI Punjab
+|-
+| 14||AL2||[[Ben Cutting]]||{{cr|Australia}}||All-Rounder||9||Capped||100||Mumbai Indians||220||Sunrisers Hyderabad||Sunrisers Hyderabad, Rajasthan Royals, Kings XI Punjab 
+|-
+| 14||AL2||[[Mohammad Nabi]]||{{cr|Afghanistan|2013}}||All-Rounder||3||Capped||50||Sunrisers Hyderabad||100||Sunrisers Hyderabad||Sunrisers Hyderabad
+|-
+| 15||FA2||[[Dhawal Kulkarni]]||{{cr|India}}||Bowler||72||Capped||50||Rajasthan Royals{{ref label|rounding|RTM|RTM}}||75||Gujarat Lions||Gujarat Lions, Mumbai Indians, Rajasthan Royals 
+|-
+| 15||FA2||[[Mohit Sharma]]||{{cr|India}}||Bowler||75||Capped||150||Kings XI Punjab{{ref label|rounding|RTM|RTM}}||240||Kings XI Punjab||Kings XI Punjab, Chennai Super Kings 
+|-
+| 15||FA2||[[Sandeep Sharma]]||{{cr|India}}||Bowler||56||Capped||50||Sunrisers Hyderabad||300||Kings XI Punjab||Kings XI Punjab
+|-
+| 15||FA2||[[Vinay Kumar]]||{{cr|India}}||Bowler||103||Capped||100||Kolkata Knight Riders ||100||Mumbai Indians||Mumbai Indians, Kolkata Knight Riders, Royal Challengers Bangalore, Kochi Tuskers Kerala 
+|-
+| 15||FA2||[[Mohammed Siraj]]||{{cr|India}}||Bowler||6||Capped||100||Royal Challengers Bangalore ||260||Sunrisers Hyderabad||Sunrisers Hyderabad
+|-
+| 15||FA2||[[Nathan Coulter-Nile]]||{{cr|Australia}}||Bowler||26||Capped||150||Royal Challengers Bangalore ||220||Kolkata Knight Riders ||Delhi Daredevils, Kolkata Knight Riders, Mumbai Indians 
+|-
+| 15||FA2||[[Jaydev Unadkat]]||{{cr|India}}||Bowler||47||Capped||150||Rajasthan Royals||1150||Rising Pune Supergiant||Kolkata Knight Riders, Delhi Daredevils, Royal Challengers Bangalore, Rising Pune Supergiant 
+|-
+| 15||FA2||[[Trent Boult]]||{{cr|New Zealand}}||Bowler||14||Capped||150||Delhi Daredevils||220||Kolkata Knight Riders ||Sunrisers Hyderabad, Kolkata Knight Riders 
+|-
+| 15||FA2||[[Shardul Thakur]]||{{cr|India}}||Bowler||13||Capped||75||Chennai Super Kings ||260||Rising Pune Supergiant||Kings XI Punjab, Rising Pune Supergiant 
+|-
+| 16||SP2||[[Mujeeb Zadran]]||{{cr|Afghanistan|2013}}||Bowler||||Capped||50||Kings XI Punjab||400||||
+|-
+| 17||UBA2||[[Apoorv Wankhade]]||{{cr|India}}||Batsman||0||Uncapped||20||Kolkata Knight Riders ||20||||Mumbai Indians
+|-
+| 17||UBA2||[[Rinku Singh (cricketer)|Rinku Singh]]||{{cr|India}}||Batsman||0||Uncapped||20||Kolkata Knight Riders ||80||Kings XI Punjab*||Kings XI Punjab
+|-
+| 17||UBA2||[[Sachin Baby]]||{{cr|India}}||Batsman||18||Uncapped||20||Sunrisers Hyderabad||20||Royal Challengers Bangalore ||Royal Challengers Bangalore, Rajasthan Royals 
+|-
+| 17||UBA2||[[Manjot Kalra]]||{{cr|India}}||Batsman||||Uncapped||20||Delhi Daredevils||20||||
+|-
+| 18||UAL2||[[Ankit Sharma (cricketer)|Ankit Sharma]]||{{cr|India}}||All-Rounder||21||Uncapped||20||Rajasthan Royals||20||Rising Pune Supergiant||Rising Pune Supergiant, Deccan Chargers, Rajasthan Royals, Sunrisers Hyderabad 
+|-
+| 18||UAL2||[[Shivam Mavi]]||{{cr|India}}||All-Rounder||||Uncapped||20||Kolkata Knight Riders ||300||||
+|-
+| 18||UAL2||[[Abhishek Sharma]]{{ref label|rounding|1|1}}||{{cr|India}}||All-Rounder||||Uncapped||20||Delhi Daredevils||55||||
+|-
+| 19||UFA2||[[Pradeep Sangwan]]||{{cr|India}}||Bowler||35||Uncapped||30||Mumbai Indians||150||Gujarat Lions||Gujarat Lions, Delhi Daredevils, Kolkata Knight Riders 
+|-
+| 19||UFA2||[[Anureet Singh]]||{{cr|India}}||Bowler||20||Uncapped||30||Rajasthan Royals||30||Kings XI Punjab||Kings XI Punjab, Kolkata Knight Riders 
+|-
+| 21||UWK2||[[Narayan Jagadeesan]]||{{cr|India}}||Wicketkeeper||||Uncapped||20||Chennai Super Kings ||20||||
+|-
+| 22||USP2||[[Zahir Khan (Afghan cricketer)|Zahir Khan Pakteen]]||{{cr|Afghanistan|2013}}||Bowler||||Uncapped||20||Rajasthan Royals||60||||
+|-
+| 24||AL3||[[Jean-Paul Duminy]]||{{cr|South Africa}}||All-Rounder||77||Capped||100||Mumbai Indians||100||Delhi Daredevils*||Delhi Daredevils, Deccan Chargers, Mumbai Indians 
+|-
+| 24||AL3||[[Chris Jordan (cricketer)|Chris Jordan]]||{{cr|England}}||All-Rounder||10||Capped||100||Sunrisers Hyderabad||100||Sunrisers Hyderabad||Royal Challengers Bangalore, Sunrisers Hyderabad 
+|-
+| 24||AL3||[[Mitchell Santner]]||{{cr|New Zealand}}||All-Rounder||||Capped||50||Chennai Super Kings ||50||||
+|-
+| 26||FA3||[[Jason Behrendorff]]||{{cr|Australia}}||Bowler||||Capped||100||Mumbai Indians||150||||
+|-
+| 26||FA3||[[Barinder Sran]]||{{cr|India}}||Bowler||16||Capped||50||Kings XI Punjab||220||Sunrisers Hyderabad||Rajasthan Royals, Sunrisers Hyderabad
+|-
+| 26||FA3||[[Billy Stanlake]]||{{cr|Australia}}||Bowler||2||Capped||50||Sunrisers Hyderabad||50||Royal Challengers Bangalore ||Royal Challengers Bangalore 
+|-
+| 26||FA3||[[Andrew Tye]]||{{cr|Australia}}||Bowler||6||Capped||100||Kings XI Punjab||720||Gujarat Lions||Gujarat Lions, Chennai Super Kings 
+|-
+| 28||UBA3||[[Tanmay Agarwal]]||{{cr|India}}||Batsman||0||Uncapped||20||Sunrisers Hyderabad||20||Sunrisers Hyderabad*||Sunrisers Hyderabad
+|-
+| 29||UAL3||[[Deepak Chahar]]||{{cr|India}}||All-Rounder||5||Uncapped||20||Chennai Super Kings ||80||Rising Pune Supergiant||Rising Pune Supergiant
+|-
+| 29||UAL3||[[Cameron Delport]]||{{cr|South Africa}}||All-Rounder||||Uncapped||30||Kolkata Knight Riders ||30||||
+|-
+| 29||UAL3||[[Tajinder Singh]]||{{cr|India}}||All-Rounder||||Uncapped||20||Mumbai Indians||55||||
+|-
+| 29||UAL3||[[Shreyas Gopal]]||{{cr|India}}||All-Rounder||6||Uncapped||20||Rajasthan Royals||20||Mumbai Indians||Mumbai Indians 
+|-
+| 29||UAL3||[[Akshdeep Nath]]||{{cr|India}}||All-Rounder||5||Uncapped||20||Kings XI Punjab||100||Gujarat Lions||Gujarat Lions
+|-
+| 30||UWK3||[[Shreevats Goswami]]||{{cr|India}}||Wicketkeeper||23||Uncapped||20||Sunrisers Hyderabad||100||||Rajasthan Royals, Kolkata Knight Riders, Royal Challengers Bangalore
+|-
+| 31||UFA3||[[Ben Dwarshuis]]||{{cr|Australia}}||Bowler||||Uncapped||20||Kings XI Punjab||140||||
+|-
+| 31||UFA3||[[KM Asif]]||{{cr|India}}||Bowler||||Uncapped||20||Chennai Super Kings ||40||||
+|-
+| 32||USP3||[[Sandeep Lamichhane]]||{{cr|Nepal}}||Bowler||||Associate||20||Delhi Daredevils||20||||
+|-
+| 35||FA4||[[Lungisani Ngidi]]||{{cr|South Africa}}||Bowler||||Capped||50||Chennai Super Kings ||50||||
+|-
+| 36||UBA4||[[Sharad Lumba]]||{{cr|India}}||Batsman||||Uncapped||20||Mumbai Indians||20||||
+|-
+| 37||UAL4||[[Kanishk Seth (cricketer)|Kanishk Seth]]||{{cr|India}}||All-Rounder||||Uncapped||20||Chennai Super Kings ||20||||
+|-
+| 37||UAL4||[[Dhruv Shorey]]||{{cr|India}}||All-Rounder||||Uncapped||20||Chennai Super Kings ||20||||
+|-
+| 57||UAL9||[[Aniruddha Joshi]]||{{cr|India}}||All-Rounder||||Uncapped||20||Royal Challengers Bangalore ||20||||
+|-
+| 58||UAL10||[[Sudhesan Midhun]]||{{cr|India}}||All-Rounder||||Uncapped||20||Rajasthan Royals||20||||
+|-
+| 3||BA1||[[Murali Vijay]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Batsman||100||Capped||200||Chennai Super Kings ||200||Kings XI Punjab*||Kings XI Punjab, Chennai Super Kings, Delhi Daredevils 
+|-
+| 5||WK1||[[Sam Billings]]{{ref label|rounding|REC-1|REC}}||{{cr|England}}||Wicketkeeper||11||Capped||100||Chennai Super Kings ||100||Delhi Daredevils ||Delhi Daredevils 
+|-
+| 5||WK1||[[Naman Ojha]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Wicketkeeper||112||Capped||75||Delhi Daredevils ||140||Sunrisers Hyderabad||Sunrisers Hyderabad, Delhi Daredevils, Rajasthan Royals 
+|-
+| 5||WK1||[[Parthiv Patel]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Wicketkeeper||119||Capped||100||Royal Challengers Bangalore ||170||Mumbai Indians||Mumbai Indians, Chennai Super Kings, Deccan Chargers, Royal Challengers Bangalore, Kochi Tuskers Kerala, Sunrisers Hyderabad 
+|-
+| 6||FA1||[[Mitchell Johnson (cricketer)|Mitchell Johnson]]{{ref label|rounding|REC-1|REC}}||{{cr|Australia}}||Bowler||48||Capped||200||Kolkata Knight Riders ||200||Mumbai Indians||Kings XI Punjab, Mumbai Indians 
+|-
+| 6||FA1||[[Tim Southee]]{{ref label|rounding|REC-1|REC}}||{{cr|New Zealand}}||Bowler||29||Capped||100||Royal Challengers Bangalore ||100||Mumbai Indians||Mumbai Indians, Chennai Super Kings, Rajasthan Royals 
+|-
+| 8||UBA1||[[Siddhesh Lad]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Batsman||0||Uncapped||20||Mumbai Indians||20||Mumbai Indians*||Mumbai Indians
+|-
+| 10||UWK1||[[Prashant Chopra]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Wicketkeeper||||Uncapped||20||Rajasthan Royals||20||||
+|-
+| 10||UWK1||[[Aditya Tare]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Wicketkeeper||35||Uncapped||20||Mumbai Indians||20||Delhi Daredevils ||Sunrisers Hyderabad, Delhi Daredevils, Mumbai Indians 
+|-
+| 18||UAL2||[[Bipul Sharma]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||33||Uncapped||20||Sunrisers Hyderabad||20||Sunrisers Hyderabad||Sunrisers Hyderabad, Kings XI Punjab 
+|-
+| 19||UFA2||[[Sayan Ghosh]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Bowler||0||Uncapped||20||Delhi Daredevils ||20||Kolkata Knight Riders*||Kolkata Knight Riders 
+|-
+| 22||USP2||[[Mayank Markande]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Bowler||||Uncapped||20||Mumbai Indians||20||||
+|-
+| 26||FA3||[[Ben Laughlin (cricketer)|Ben Laughlin]]{{ref label|rounding|REC-1|REC}}||{{cr|Australia}}||Bowler||2||Capped||50||Rajasthan Royals||50||Sunrisers Hyderabad*||Chennai Super Kings, Sunrisers Hyderabad 
+|-
+| 27||SP3||[[Akila Dananjaya]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|Sri Lanka}}||Bowler||||Capped||50||Mumbai Indians||50||||Chennai Super Kings
+|-
+| 32||USP3||[[Pardeep Sahu]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|India}}||Bowler||5||Uncapped||20||Kings XI Punjab||20||Kings XI Punjab*||Kings XI Punjab, Rajasthan Royals
+|-
+| 37||UAL4||[[Mayank Dagar]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Kings XI Punjab||20||||
+|-
+| 37||UAL4||[[Anukul Roy]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Mumbai Indians||20||||
+|-
+| 42||FA5||[[Mark Wood (cricketer)|Mark Wood]]{{ref label|rounding|REC-1|REC}}||{{cr|England}}||Bowler||||Capped||150||Chennai Super Kings ||150||||
+|-
+| 44||UAL5||[[Mahipal Lomror]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Rajasthan Royals||20||||Delhi Daredevils
+|-
+| 45||UFA5||[[Mohsin Khan (Indian cricketer)|Mohsin Khan]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|India}}||Bowler||||Uncapped||20||Mumbai Indians||20||||
+|-
+| 49||UAL6||[[Mehdi Hasan (Indian cricketer)|Mehdi Hasan]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Sunrisers Hyderabad||20||||
+|-
+| 49||UAL6||[[Kshitiz Sharma]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Chennai Super Kings ||20||||
+|-
+| 54||UFA7||[[Monu Kumar]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||Bowler||||Uncapped||20||Chennai Super Kings||20||||
+|-
+| 55||UAL8||[[Chaitanya Bishnoi]]{{ref label|rounding|DI-REC-1|DI-REC}} ||{{cr|India}}||All-Rounder||||Uncapped||20||Chennai Super Kings||20||||
+|-
+| 59||UAL11||[[Jatin Saxena]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Rajasthan Royals||20||||
+|-
+| 61||UAL13||[[Aryaman Birla]]{{ref label|rounding|REC-1|REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Rajasthan Royals||30||||
+|-
+| 61||UAL13||[[Pavan Deshpande]]{{ref label|rounding|DI-REC-1|DI-REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Royal Challengers Bangalore ||20||||
+|-
+| 1||M1||[[Chris Gayle]]{{ref label|rounding|REC-1&2|REC}}||{{cr|Jamaica}}||Batsman||101||Capped||200||Kings XI Punjab||200||Royal Challengers Bangalore ||Royal Challengers Bangalore, Kolkata Knight Riders
+|-
+| 47||FA6||[[Dushmantha Chameera]]{{ref label|rounding|REC-1&2|REC}}||{{cr|Sri Lanka}}||Bowler||||Capped||50||Rajasthan Royals||50||||
+|-
+| 50||UFA6||[[M. D. Nidheesh]]{{ref label|rounding|DI-REC-1&2|DI-REC}}||{{cr|India}}||Bowler||||Uncapped||20||Mumbai Indians||20||||
+|-
+| 57||UAL9||[[Manzoor Dar]]{{ref label|rounding|DI-REC-2|DI-REC}}||{{cr|India}}||All-Rounder||||Uncapped||20||Kings XI Punjab||20||||
+|-
+| 59||UAL11||[[Javon Searles]]{{ref label|rounding|DI-REC-2|DI-REC}}||{{cr|Barbados}}||All-Rounder||||Uncapped||30||Kolkata Knight Riders||30||||
+
+|}
+Source:Vivo IPL 2018 Player Auction<ref name="auctioned">{{cite news |url= http://www.iplt20.com/auction/2018|title =Vivo IPL 2018 Player Auction|date=28 January 2018 |publisher=IPLT20.com |access-date=12 February 2018 }}</ref><ref name=auction3/>
+
+;Key to sets:
+* '''BA''': Batsman
+* '''FA''': Fast bowler
+* '''SP''': Spin bowler
+* '''AL''': All-rounder
+* '''M''': Marquee player
+* '''U''': Uncapped player
+
+:{{note label|rounding|RTM|RTM}} '''RTM''': Players bought using Rights to Match Card.
+:{{note label|rounding|REC|REC}} '''REC-1/2/1&2''': Players unsold originally in their sets but brought back for Recall Round-1 or 2 or both.
+:{{note label|rounding|DI-REC|DI-REC}} '''DI-REC-1/2/1&2''': Players not called in accelerated process but were brought back for Recall Round-1 or 2 or both..
+:{{note label|rounding|1|1}} '''Note 1''': Abhishek Sharma was wrongly categorized in the Set-10-UWK1 in the shortlist was corrected in the auction.
+: '''*''' : Players were in the squad for the season but did not play any match.
+: '''0''' : Players mentioned as 0 in IPL matches column were part of the squad but did not play any matches.
+
+==Withdrawn players==
+The following players withdrew from the tournament either due to injuries or because of other reasons. Players were signed as replacement of contracted players who were not available to play due to injuries and national commitments. Under IPL rules, the replacements have to be chosen from the pool of players who went unsold in the auction, and cannot be paid more than the players they are replacing, though they can be paid less.
+
+{| class="wikitable sortable" style="font-size:95%"
+|-
+! Player
+! Team
+! Auctioned/Retention Price <br>(in {{INR}} Lacs)
+! Reason
+! Announcement date
+! Replacement Player
+! Replacement Player's Price <br>(in {{INR}} Lacs)
+! Replacement Player's Base Price <br>(in {{INR}} Lacs)
+! Signing date
+! Ref
+|-
+|  [[Mitchell Santner]]
+| Chennai Super Kings
+| 50
+| Bone Defect in Knee
+| 14 March 2018
+|{{flagicon|}} 
+|
+| 109
+| 22 March 2018
+| <ref>{{cite news|url=http://www.firstpost.com/firstcricket/sports-news/ipl-2018-chennai-super-kings-mitchell-santner-to-miss-action-due-to-bone-defect-in-knee-4390583.html|title=IPL 2018: Chennai Super Kings' Mitchell Santner to miss action due to 'bone defect' in knee|work=Firstpost|access-date=19 March 2018}}</ref>
+|-
+|  [[Jason Behrendorff]]
+| Mumbai Indians
+| 150
+| Back problem 
+| 19 March 2018
+| [[Mitchell McClenaghan]]
+| 100
+| 100
+| 19 March 2018
+| <ref>{{cite news|url=http://www.iplt20.com/news/114872/mitchell-mcclenaghan-to-replace-jason-behrendorff-in-mumbai-indians-squad|title=Mitchell McClenaghan to replace Jason Behrendorff in Mumbai Indians squad|work=IPLT20.com|access-date=19 March 2018}}</ref>
+|-
+|  [[Nathan Coulter-Nile]]
+| Royal Challengers Bangalore
+| 220
+| Injury
+| 24 March 2018
+| [[Corey Anderson (cricketer)|Corey Anderson]]
+| 200
+| 200
+| 24 March 2018
+| <ref>{{cite news|url=http://www.iplt20.com/news/114923/corey-anderson-to-replace-nathan-coulter-nile-in-rcb-s-squad|title=Corey Anderson to replace Nathan Coulter-Nile in RCB's squad|work=IPLT20.com|access-date=24 March 2018}}</ref>
+|-
+|  [[David Warner (cricketer)|David Warner]]
+| Sunrisers Hyderabad
+| 1200
+| rowspan="2"|Ban due to [[2018 Australian ball-tampering scandal|Ball tampering]] by IPL
+| 28 March 2018
+| [[Alex Hales]]
+| 100
+| 100
+| 31 March 2018
+| <ref name=warner-smith-ban>{{Cite web|url=http://www.espncricinfo.com/story/_/id/22939978/david-warner-steven-smith-axed-ipl-2018|title=Warner and Smith axed from IPL 2018|date=28 March 2018|work=ESPNcricinfo|access-date=28 March 2018}}</ref><ref>{{Cite web|url=http://www.cricbuzz.com/cricket-news/101364/ipl-2018-sunrisers-hyderabad-replace-david-warner-with-alex-hales|title=SRH replace David Warner with Alex Hales|date=31 March 2018|website=CricBuzz|access-date=31 March 2018}}</ref>
+|-
+|  [[Steve Smith (cricketer)|Steve Smith]]
+| Rajasthan Royals
+| 1200
+| 28 March 2018
+|  [[Heinrich Klaasen]]
+| 50
+| 50
+| 2 April 2018
+| <ref name=warner-smith-ban /><ref>{{Cite web|url=http://www.iplt20.com/news/115036/south-africa-s-heinrich-klaasen-to-replace-steve-smith-in-rajasthan-royals-squad|title=South Africa's Heinrich Klaasen to replace Steve Smith in Rajasthan Royals' squad|website=IPLT20.com|access-date=2 April 2018}}</ref>
+|-
+|  [[Mitchell Starc]]
+| Kolkata Knight Riders
+| 940
+| Tibial Bone Stress in his Right Leg
+| 30 March 2018
+|  [[Tom Curran (cricketer)|Tom Curran]]
+| 100
+| 100
+| 2 April 2018
+|  <ref>{{Cite web|url=http://www.cricbuzz.com/cricket-news/101339/ipl-2018-australia-mitchell-starc-injury-cricket-news|title=Starc out of IPL 2018 with 'tibial bone stress'|date=30 March 2018|website=CricBuzz|access-date=30 March 2018}}</ref><ref>{{Cite web|url=http://www.espncricinfo.com/story/_/id/23000039/tom-curran-replaces-starc-kolkata-knight-riders-squad|title=Tom Curran replaces Starc in Kolkata Knight Riders squad|date=30 March 2018|work=ESPNcricinfo|access-date=2 April 2018}}</ref>
+|-
+|  [[Kagiso Rabada]]
+| Delhi Daredevils
+| 420
+| Lower-back Stress Reaction
+| 5 April 2018
+| [[Liam Plunkett]]
+| 200
+| 200
+| 7 April 2018
+| <ref>{{cite news|url=http://www.espncricinfo.com/story/_/id/23037303/kagiso-rabada-sidelined-three-months-injury|title=Kagiso Rabada sidelined for three months with injury|work=ESPNcricinfo|access-date=5 April 2018}}</ref><ref>{{cite news|url=http://www.espncricinfo.com/story/_/id/23058658/liam-plunkett-replaces-injured-kagiso-rabada-delhi-daredevils|title=Liam Plunkett replaces injured Rabada at Delhi Daredevils|work=ESPNcricinfo|access-date=7 April 2018}}</ref>
+|-
+|  [[Kedar Jadhav]]
+| Chennai Super Kings
+| 780
+| Hamstring Injury
+| 9 April 2018
+| {{flagicon|}} 
+| 200
+| 200
+| 11 April 2018
+| <ref>{{cite news|url=http://www.cricbuzz.com/cricket-news/101523/hamstring-injury-rules-kedar-jadhav-out-of-ipl-2018-chennai-super-kings-cricket-team|title=Hamstring injury rules Jadhav out of IPL 2018|work=CricBuzz|access-date=9 April 2018}}</ref><ref>{{cite news|url=https://www.iplt20.com/news/117555/david-willey-to-replace-kedar-jadhav-for-chennai-super-kings|title=David Willey to replace Kedar Jadhav for Chennai Super Kings| work=IPLT20.com|access-date=11 April 2018}}</ref><ref>{{cite news|url=https://www.wisdenindia.com/cricket-news/willey-chennai-bound-replacement-player/296467|title=Willey Chennai-bound as replacement player| work=Wisden India|access-date=11 April 2018}}</ref>
+|-
+|  [[Pat Cummins]]
+| Mumbai Indians
+| 540
+| Back Injury
+| 10 April 2018
+|  [[Adam Milne]]
+| 75
+| 75
+| 14 April 2018
+| <ref>{{cite news|url=http://www.cricbuzz.com/cricket-news/101536/pat-cummins-ruled-out-of-ipl-2018-with-back-injury-mumbai-indians-cricket-news|title=Pat Cummins ruled out of IPL 2018 with back injury|work=CricBuzz|access-date=10 April 2018}}</ref><ref>{{Cite web|url=http://www.espncricinfo.com/story/_/id/23165183/adam-milne-replaces-injured-pat-cummins-mumbai-indians|title=Milne replaces injured Cummins at Mumbai Indians|date=14 April 2018|work=ESPNcricinfo|access-date=14 April 2018}}</ref><ref>{{cite news|title=Milne replaces Cummins in Mumbai Indians squad|url=https://www.wisdenindia.com/cricket-news/milne-replaces-cummins-mumbai-indians-squad/296860| work=Wisden India|access-date=15 April 2018}}</ref>
+|-
+|[[Zahir Khan (Afghan cricketer)|Zahir Khan Pakteen]]
+| Rajasthan Royals
+| 60
+| Injury
+| 10 April 2018
+| [[Ish Sodhi]]
+| 50
+| 50
+| 10 April 2018
+| <ref>{{cite news|url=http://www.espncricinfo.com/story/_/id/23103166/ish-sodhi-set-maiden-ipl-stint-rajasthan-royals-call-up|title=Sodhi set for maiden IPL stint after Royals call up|work=ESPNcricinfo|access-date=10 April 2018}}</ref>
+|-
+|  [[Kamlesh Nagarkoti]]
+| Kolkata Knight Riders
+| 320
+| Foot Injury
+| 14 April 2018
+|  [[Prasidh Krishna]]
+| 20
+| 20
+| 14 April 2018
+| <ref>{{Cite web|url=http://www.cricbuzz.com/cricket-news/101588/kkr-kamlesh-nagarkoti-foot-injury-rules-u19-wc-sensation-nagarkoti-out-of-ipl-2018|title=Foot injury rules KKR's Nagarkoti out of IPL 2018|date=14 April 2018|website=CricBuzz|access-date=14 April 2018}}</ref><ref>{{Cite web|url=https://www.insidesport.co/moneyball/single-player.php?id=722|title=MoneyBall-Prasidh Krishna|website=InsideSports |access-date=27 April 2018}}</ref>
+|-
+|  [[Billy Stanlake]]
+| Sunrisers Hyderabad
+| 50
+| Fractured Finger
+| 24 April 2018
+|
+| 
+|
+|
+|  <ref>{{Cite web|url=http://www.cricbuzz.com/cricket-news/101735/sunrisers-hyderabad-srh-fractured-finger-rules-billy-stanlake-out-of-the-remaining-ipl-2018-indian-premier-league-cricket-news|title=Fractured finger rules Stanlake out of IPL 2018|date=24 April 2018|website=CricBuzz|access-date=24 April 2018}}</ref>
+|-
+|  [[Chris Morris (cricketer)|Chris Morris]]
+| Delhi Daredevils
+| 710
+| Back Injury
+| 27 April 2018
+|  [[Junior Dala]]
+| 20
+| 20
+| 27 April 2018
+|  <ref>{{Cite web|url=http://www.espncricinfo.com/story/_/id/23334015/junior-dala-replaces-injured-chris-morris-delhi-daredevils|title=Dala replaces injured Morris at Delhi Daredevils|date=27 April 2018|work=ESPNcricinfo|access-date=27 April 2018}}</ref>
+|-
+|  [[Mark Wood (cricketer)|Mark Wood]]
+| Chennai Super Kings
+| 150
+| Returned to England
+| 8 May 2018
+|  [[David Willey (cricketer)|David Willey]]
+|
+|
+|
+| <ref>{{cite news|url=https://www.firstpost.com/firstcricket/sports-news/ipl-2018-mark-wood-ends-stint-at-chennai-super-kings-and-returns-to-england-to-boost-test-prospects-4463351.html|title=IPL 2018: Mark Wood ends stint at Chennai Super Kings and returns to England to boost Test prospects|work=Firstpost|access-date=9 May 2018}}</ref> 
+|}
+
+==Support staff changes==
+{| class="wikitable collapsible sortable" style="font-size:95%"
+!Staff
+!Team
+!Change
+!Role
+!Announcement date
+!Note
+!Ref
+|-
+| [[Rahul Dravid]]
+|Delhi Daredevils
+|Stepped down
+|Mentor
+|30 June 2017
+|Got a two-year extension on his role as the head coach of [[India A]] and [[India national under-19 cricket team|India Under-19s]].
+|<ref>{{cite news|url=http://indianexpress.com/article/sports/cricket/rahul-dravid-steps-down-as-delhi-daredevils-mentor-4729466/|title=Rahul Dravid steps down as Delhi Daredevils' mentor|work=The Indian Express|access-date=26 December 2017}}</ref>
+|-
+| [[Paddy Upton]]
+|Delhi Daredevils
+|Parted ways
+|Head coach
+|16 November 2017
+|Moved to Rajasthan Royals as head coach.
+|<ref name="partways">{{cite news|url=http://www.espncricinfo.com/story/_/id/21433378/delhi-daredevils-part-ways-paddy-upton-ta-sekar|title=Daredevils part ways with Upton, Sekar|work=ESPNcricinfo|access-date=4 January 2018}}</ref>
+|-
+| [[Zubin Bharucha]]
+|Delhi Daredevils
+|Parted ways
+|Technical director
+|16 November 2017
+|Moved to Rajasthan Royals as Head of Cricket
+|<ref name="partways" />
+|-
+| [[T. A. Sekhar]]
+|Delhi Daredevils
+|Resigned
+|Director
+|16 November 2017
+|Cited "Personal reasons".
+|<ref name="partways" />
+|-
+| [[Jonty Rhodes]]
+|Mumbai Indians
+|Stepped down
+|Fielding Coach
+|7 December 2017
+|Focus on personal business
+|<ref name=":0">{{cite news|url=https://www.thehindu.com/sport/cricket/jonty-rhodes-parts-ways-with-mumbai-indians/article21291712.ece|title=Jonty Rhodes parts ways with Mumbai Indians|work=The Hindu|access-date=26 December 2017}}</ref>
+|-
+| [[James Pamment]]
+|Mumbai Indians
+|Appointed
+|Fielding Coach
+|7 December 2017
+|Replacement for Jonty Rhodes
+|<ref name=":0" />
+|-
+| [[Brad Hodge]]
+|Kings XI Punjab
+|Appointed
+|Head coach
+|13 December 2017
+|
+|<ref>{{cite news|url=http://www.espncricinfo.com/story/_/id/21756214/brad-hodge-named-kings-xi-punjab-head-coach|title=Hodge named Kings XI Punjab's head coach|work=ESPNcricinfo|access-date=26 December 2017}}</ref>
+|-
+| [[Gary Kirsten]]
+|Royal Challengers Bangalore
+|Appointed
+|Batting Coach
+|2 January 2018
+|
+|<ref name=":1">{{cite news|url=http://www.espncricinfo.com/story/_/id/21938581/nehra-kirsten-join-royal-challengers-bangalore-coaching-staff|title=Nehra and Kirsten join RCB coaching staff|work=ESPNcricinfo|access-date=3 January 2018}}</ref>
+|-
+| [[Ashish Nehra]]
+|Royal Challengers Bangalore
+|Appointed
+|Bowling Coach
+|2 January 2018
+|
+|<ref name=":1" />
+|-
+| [[Ricky Ponting]] 
+|Delhi Daredevils
+|Appointed
+|Head coach
+|4 January 2018
+|
+|<ref>{{cite news|url=https://timesofindia.indiatimes.com/sports/cricket/news/ipl-2018-ricky-ponting-appointed-delhi-daredevils-head-coach/articleshow/62368241.cms|title=IPL 2018: Ricky Ponting appointed Delhi Daredevils head coach|work=The Times of India|access-date=4 January 2018}}</ref>
+|-
+| [[Michael Hussey]]
+|Chennai Super Kings
+|Appointed
+|Batting Coach
+|6 January 2018
+|
+|<ref>{{cite news|url=https://www.indiatoday.in/ipl-2018/story/ipl-2018-mike-hussey-chennai-super-kings-batting-coach-1123967-2018-01-06|title=IPL 2018: Mike Hussey appointed Chennai Super Kings batting coach|work=India Today|access-date=6 January 2018}}</ref>
+|-
+| [[Stephen Fleming]]
+|Chennai Super Kings
+|Appointed
+|Head coach
+|19 January 2018
+|
+|<ref>{{cite web|url=https://www.deccanchronicle.com/sports/cricket/190118/indian-premier-league-ipl-2018-chennai-super-kings-stephen-fleming-head-coach.html|title=Stephen Fleming appointed as head coach of CSK in 2018 IPL|date=19 January 2018|publisher=Deccan Chronicle}}</ref>
+|-
+| [[Lakshmipathy Balaji]]
+|Chennai Super Kings
+|Appointed
+|Bowling Coach
+|19 January 2018
+|Left Kolkata Knight Riders as Bowling Coach.
+|<ref>{{cite news|url=http://indianexpress.com/article/sports/ipl-2018/chennai-super-kings-announce-laxmipathy-balaji-as-bowling-coach-for-ipl-2018-5031524/|title=Chennai Super Kings announce Laxmipathy Balaji as bowling coach for IPL 2018|work=The Indian Express|access-date=20 January 2018}}</ref>
+|-
+| [[Zubin Bharucha]]
+|Rajasthan Royals
+|Appointed
+|Head of Cricket
+|19 January 2018
+|Left Post of Technical Director from Delhi Daredevils.
+|<ref>{{cite news|url=https://www.indiatvnews.com/sports/cricket-ipl-2018-rajasthan-royals-appoint-zubin-bharucha-as-head-of-cricket-423079|title=Rajasthan Royals appoint Zubin Bharucha as head of cricket|work=Indiatvnews|access-date=30 January 2018}}</ref>
+|-
+| [[James Hopes]]
+|Delhi Daredevils
+|Appointed
+|Bowling Coach
+|29 January 2018
+|
+|<ref name=":2">{{cite news|url=https://sports.ndtv.com/indian-premier-league-2018/ipl-2018-delhi-daredevils-name-former-australia-all-rounder-james-hopes-as-new-bowling-coach-1806055|title=IPL 2018: Delhi Daredevils Name Former Australia All-Rounder James Hopes As New Bowling Coach|work=NDTV|access-date=29 January 2018}}</ref>
+|-
+| [[Sunil Valson]]
+|Delhi Daredevils
+|Appointed
+|Manager
+|29 January 2018
+|
+|<ref name=":2" />
+|-
+| [[Subhadeep Ghosh]]
+|Delhi Daredevils
+|Appointed
+|Fielding Coach
+|29 January 2018
+|
+|<ref name=":2" />
+|-
+| [[Pravin Amre]]
+|Delhi Daredevils
+|Appointed
+|Head of Talent
+|2 February 2018
+|
+|<ref>{{cite news|url=http://www.news18.com/cricketnext/news/pravin-amre-resigns-from-mcas-managing-committee-1649141.html|title=Pravin Amre Resigns From MCA's Managing Committee|work=News18|access-date=4 February 2018}}</ref>
+|-
+| [[Lasith Malinga]]
+|Mumbai Indians
+|Appointed
+|Bowling Mentor
+|7 February 2018
+|
+|<ref>{{cite news|url=http://www.cricbuzz.com/cricket-news/100243/lasith-malinga-mumbai-indians-bowling-mentor-indian-premier-league-2018-cricket-news|title=Malinga appointed as Mumbai Indians bowling mentor|work=CricBuzz|access-date=8 February 2018}}</ref>
+|-
+| [[Shane Warne]]
+|Rajasthan Royals
+|Appointed
+|Mentor
+|13 February 2018
+|
+|<ref>{{cite news|url=http://www.espncricinfo.com/story/_/id/22415522/shane-warne-returns-rajasthan-royals-mentor|title=Warne returns to Royals as mentor|work=ESPNcricinfo|access-date=13 February 2018}}</ref>
+|-
+| [[Eric Simons]]
+|Chennai Super Kings
+|Appointed
+|Bowling Consultant
+|14 February 2018
+|
+|<ref>{{cite news|url=https://www.sportskeeda.com/cricket/chennai-super-kings-appoint-eric-simons-bowling-consultant|title=Chennai Super Kings appoint Eric Simons as bowling consultant|work=sportskeeda|access-date=14 February 2018}}</ref>
+|-
+| [[Sairaj Bahutule]]
+|Rajasthan Royals
+|Appointed
+|Spin Bowling Coach
+|27 February 2018
+|
+|<ref>{{cite news|url=https://www.cricbuzz.com/cricket-news/100628/sairaj-bahutule-appointed-spin-bowling-coach-rajasthan-royals-cricket-ipl-2018|title=Sairaj Bahutule appointed spin bowling coach of Rajasthan Royals|work=Cricbuzz|access-date=27 February 2018}}</ref>
+|-
+| [[Venkatesh Prasad]]
+|Kings XI Punjab
+|Appointed
+|Bowling Coach
+|4 March 2018
+|
+|<ref name=":3">{{cite news|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/venkatesh-prasad-appointed-bowling-coach-at-kxip/articleshow/63156880.cms|title=Venkatesh Prasad appointed bowling coach at KXIP|work=Times of India|access-date=4 March 2018}}</ref>
+|-
+| [[Nishanta Bordoloi]]
+|Kings XI Punjab
+|Appointed
+|Fielding Coach
+|4 March 2018
+|
+|<ref name=":3"/>
+|-
+| Shayamal Vallabhjee
+|Kings XI Punjab
+|Appointed
+|Technical coach
+|4 March 2018
+|
+||<ref name=":3"/>
+|-
+|[[Heath Streak]]
+|Kolkata Knight Riders
+|Appointed
+|Bowling Coach
+|10 March 2018
+|Replaced Balaji, who joined Chennai Super Kings as bowling coach.
+|<ref>{{cite news|url=https://mumbaimirror.indiatimes.com/sport/cricket/ipl-teams-to-get-rs-250-cr-a-year-from-bcci/articleshow/63252156.cms|title=IPL teams to get Rs 250 cr a year from BCCI|work=MumbaiMirror|access-date=15 March 2018}}</ref>
+|-
+| [[Amol Muzumdar]]
+|Rajasthan Royals
+|Appointed
+|Batting Coach
+|13 March 2018
+|
+|<ref>{{cite news|url=http://www.cricbuzz.com/cricket-news/100946/ipl-2018-cricket-news-amol-muzumdar-appointed-rajasthan-royals-batting-coach|title=Amol Muzumdar appointed Rajasthan Royals batting coach|work=CricBuzz|access-date=13 March 2018}}</ref>
+|-
+| [[Rajiv Kumar (cricketer)|Rajiv Kumar]]
+|Chennai Super Kings
+|Appointed
+|Fielding Coach
+|27 March 2018
+|
+|<ref>{{cite web|title=IPL 2018: Dhoni's Ranji skipper Rajiv now CSK fielding coach|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/dhonis-ranji-skipper-rajiv-now-csk-fielding-coach/articleshow/63537717.cms|work=Times of India|date=30 March 2018}}</ref>
+|-
+| [[Dishant Yagnik]]
+|Rajasthan Royals
+|Appointed
+|Fielding Coach
+|29 March 2018
+|
+|<ref>{{cite web|title=Heinrich Klaasen likely to replace Smith at Rajasthan Royals|url= http://www.sportstarlive.com/cricket/ipl/heinrich-klaasen-likely-to-replace-smith-at-rajasthan-royals/article23384486.ece|work=SportsStar|date=29 March 2018}}</ref>
+|-
+| [[Paddy Upton]]
+|Rajasthan Royals
+|Appointed
+|Head coach
+|2 Apr 2018
+|Left Delhi Daredevils as head coach.
+|<ref>{{cite web|title=IPL 2018: Can Smith-less Rajasthan Royals deliver on IPL return?|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2018-can-smith-less-rajasthan-royals-deliver-on-ipl-return/articleshow/63598129.cms|work=Times of India|access-date=5 April 2018}}</ref>
+|-
+| [[Abhishek Nayar]]
+|Kolkata Knight Riders
+|Appointed
+|Mentor
+|14 Apr 2018
+|
+|<ref>{{cite web|title=IPL 2018: KKR rope in Abhishek Nayar as mentor|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2018-kkr-rope-in-abhishek-nayar-as-mentor/articleshow/63765601.cms|work=TimesofIndia|date=14 April 2018|access-date=27 April 2018}}</ref>
+|}
+
+==References==
+
+{{reflist}}
+
+==External links==
+
+{{Indian Premier League}}
+
+[[Category:Indian Premier League personnel changes]]
+[[Category:Cricket player auction lists]]

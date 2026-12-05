@@ -1,0 +1,1941 @@
+{{Short description|None}}
+{{Use dmy dates|date=October 2020}}
+{{Infobox sports draft
+| name        = 2020 Indian Premier League Auction
+| logo        = 
+| logosize    = 200
+| logoalt     = 
+| image       = 
+| imagesize   = 
+| alt         = 
+| caption     = 
+| sport       = Cricket
+| date        = 19 December 2019
+| time        = 3:30 PM IST
+| location    = [[Kolkata]]
+| network     = [[Star Sports (Indian TV network)|Star Sports]] & [[Hotstar]]
+| sponsor     =
+| league      = [[Indian Premier League]]
+| teams       = 8
+| territorial = 
+| first       = 
+| first_round =
+| fewest      = 
+| most        = 
+| overall     = 62 Players (140.30 crores)
+| prev        = [[List of 2019 Indian Premier League personnel changes|2019]]
+| next        = [[List of 2021 Indian Premier League personnel changes|2021]] 
+<!------------------ If expansion draft -->
+| expansion_teams  = 
+| expansion_season = 
+}}
+This is a list of all personnel changes for the [[2020 Indian Premier League]].
+
+==Pre-auction==
+The BCCI set the deadline of 14 November for both the trading window and the list of each IPL team's retained and released players.<ref name="CIAuc">{{cite news|url=https://www.espncricinfo.com/story/_/id/27740201/ipl-2020-auction-december-19-kolkata|title=IPL 2020 auction on December 19 in Kolkata|date=1 October 2019|access-date=1 October 2019}}</ref><ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/28070678/teams-likely-release|title=IPL 2020 trade window: who are the teams likely to release?|date=13 November 2019|access-date=13 November 2019}}</ref>
+
+===Transfers===
+[[Kings XI Punjab]]'s skipper Ravichandran Ashwin for months was rumoured to be transferred to [[Delhi Capitals]] before eventually being transferred in November.<ref name="KXIPDC trade">{{cite news|url=https://www.espncricinfo.com/story/_/id/28028554/kings-xi-punjab-trade-r-ashwin-delhi-capitals|title=Kings XI Punjab trade R Ashwin to Delhi Capitals|work=ESPNcricinfo|date=7 November 2019|access-date=8 November 2019}}</ref> [[Ajinkya Rahane]], [[Trent Boult]] and [[Mayank Markande]] got salary raise during pre-auction trades.<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/28087615/ajinkya-rahane-trent-boult-mayank-markande-get-ipl-raises-pre-auction-trades|title=Ajinkya Rahane, Trent Boult, Mayank Markande get IPL raises with pre-auction trades|work=ESPNcricinfo |date=15 November 2019|access-date=16 November 2019}}</ref>    
+{| class="wikitable"  style="font-size:97%;"
+|-
+!Player
+!Nationality
+!Salary Before
+!From
+!To
+!Salary After
+!Date
+!Ref
+|-
+|[[Mayank Markande]]||{{cr|IND}}||{{INRConvert|20|l}}||[[Mumbai Indians]]{{ref label|rounding|↓|↓}}||[[Delhi Capitals]]||{{INRConvert|2|c}}||rowspan="2"|31 July 2019||rowspan="2"|<ref name="MIDC trade">{{cite news|url=https://www.news18.com/cricketnext/news/mumbai-indians-release-mayank-markande-rope-in-delhi-capitals-sherfane-rutherford-2252983.html|website=News18(CricketNext)|title= Mumbai Indians Trade Markande for Rutherford with Delhi Capitals |date=31 July 2019|access-date=6 August 2019}}</ref> 
+|-
+|[[Sherfane Rutherford]]||{{cr|West Indies}}||{{INRConvert|2|c}}||[[Delhi Capitals]]{{ref label|rounding|↑|↑}}||[[Mumbai Indians]]||{{INRConvert|2|c}}
+|-
+|[[Ravichandran Ashwin]]||{{cr|IND}}||{{INRConvert|7.6|c}}||[[Kings XI Punjab]]{{ref label|rounding|↓|↓}}||[[Delhi Capitals]]||{{INRConvert|7.6|c}}||rowspan="2|7 November 2019||rowspan="2"|<ref name="KXIPDC trade"/>
+|-
+|[[Jagadeesha Suchith]]{{ref label|rounding|REP|REP}}||{{cr|IND}}||{{INRConvert|20|l}}||[[Delhi Capitals]]{{ref label|rounding|↑|↑}}||[[Kings XI Punjab]]||{{INRConvert|20|l}}
+|-
+|[[Trent Boult]]||{{cr|NZ}}||{{INRConvert|2.2|c}}||[[Delhi Capitals]]||[[Mumbai Indians]]||{{INRConvert|3.2|c}}||rowspan="4"|13 November 2019 ||rowspan="4"|<ref name="DCMI trade">{{cite news|url=https://www.espncricinfo.com/story/_/id/28071056/k-gowtham-heads-kings-xi-punjab-trent-boult-mumbai-indians|title= IPL 2020: K Gowtham heads to Kings XI Punjab, Trent Boult to Mumbai Indians|work=ESPNcricinfo |date=13 November 2019|access-date=14 November 2019}}</ref> 
+|-
+|[[Krishnappa Gowtham]]||{{cr|India}}||{{INRConvert|6.2|c}}||[[Rajasthan Royals]]{{ref label|rounding|↓|↓}}||[[Kings XI Punjab]]||{{INRConvert|6.2|c}}
+|-
+|[[Ankit Rajpoot]]||{{cr|IND}}||{{INRConvert|3|c}}||[[Kings XI Punjab]]{{ref label|rounding|↑|↑}}||[[Rajasthan Royals]]||{{INRConvert|3|c}}
+|-
+|[[Dhawal Kulkarni]]||{{cr|IND}}||{{INRConvert|75|l}}||[[Rajasthan Royals]]||[[Mumbai Indians]]||{{INRConvert|75|l}}
+|-
+|[[Ajinkya Rahane]]||{{cr|IND}}||{{INRConvert|4|c}}||[[Rajasthan Royals]]{{ref label|rounding|↓|↓}}||[[Delhi Capitals]]||{{INRConvert|5.25|c}}||rowspan="3"|14 November 2019 ||rowspan="3"|<ref name="RRDC trade">{{cite news|url=https://www.cricbuzz.com/cricket-news/110793/ajinkya-rahane-moves-to-delhi-capitals-rajasthan-royals-ipl-2019|title=Ajinkya Rahane moves to Delhi Capitals |date=14 November 2019|website=Cricbuzz|access-date=14 November 2019}}</ref>
+|-
+|[[Mayank Markande]]{{efn|name=Tra|Mayank Markande was traded twice before season, to and from Delhi, without playing for the team.}}||{{cr|IND}}||{{INRConvert|2|c}}||rowspan="2"|[[Delhi Capitals]]{{ref label|rounding|↑|↑}}||rowspan="2"|[[Rajasthan Royals]]||{{INRConvert|2|c}}
+|-
+|[[Rahul Tewatia]]||{{cr|IND}}||{{INRConvert|3|c}}||{{INRConvert|3|c}}
+|-
+|[[Siddhesh Lad]]||{{cr|IND}}||{{INRConvert|20|l}}||[[Mumbai Indians]]||[[Kolkata Knight Riders]]||{{INRConvert|20|l}}||15 November 2019||<ref name="MIKKR trade">{{cite news|url=https://www.cricbuzz.com/cricket-news/110813/siddhesh-lad-traded-to-kolkata-knight-riders|title=  Siddhesh Lad traded to Kolkata Knight Riders|website=Cricbuzz|date=15 November 2019|access-date=15 November 2019}}</ref>
+|}
+:{{note label|rounding|↓|↓}} '''↓''': Player(s) was/were swapped with the player(s) mentioned in the next row(s).
+:{{note label|rounding|↑|↑}} '''↑''': Player(s) was/were swapped with the player(s) mentioned in the previous row(s).
+:{{note label|rounding|REP|REP}} '''REP''': Players who were unsold originally in the 2019 auction but were later signed up as a replacement player.
+{{notelist}}
+
+===Released players===
+The released players were announced on 15 November 2019. [[Robin Uthappa]], [[Yuvraj Singh]] and [[Chris Lynn]] were the prominent names among the released players. [[Jaydev Unadkat]], the costliest Indian player in 2019 auction, was also released.<ref name="RetRel">{{cite web|url=https://www.espncricinfo.com/story/_/id/28085381/kkr-release-chris-lynn-robin-uthappa-rcb-let-go-several-overseas-names|title=KKR release Chris Lynn, Robin Uthappa; RCB let go of several overseas names|publisher=ESPNcricinfo|date=15 November 2019|access-date=15 November 2019}}</ref><ref name="Rel">{{cite news|url=http://relaunch-live.s3.amazonaws.com/cms/documents/5dce8e69e8cf6-VIVO%20IPL%202020%20Players%20Released.pdf|title=VIVO IPL 2020– PLAYERS RELEASED|website=IPLT20.com|date=15 November 2019|access-date=15 November 2019|archive-date=16 November 2019|archive-url=https://web.archive.org/web/20191116082813/http://relaunch-live.s3.amazonaws.com/cms/documents/5dce8e69e8cf6-VIVO%20IPL%202020%20Players%20Released.pdf|url-status=dead}}</ref>
+{{col-begin}}
+{{col-2}}
+{| class="wikitable collapsible"  style="text-align:center"
+|-
+!style="text-align:center;"|Player
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Salary
+!style="text-align:center;"|Ref
+|-
+!colspan="4"|[[Chennai Super Kings]]
+|- 
+|[[Mohit Sharma]]||{{cr|IND}}||{{INRConvert|5|c|1}}||<ref name=article29991128/>
+|- 
+|[[David Willey (cricketer)|David Willey]]||{{cr|ENG}}||{{INRConvert|2|c|1}}||<ref name=article29991128/>
+|- 
+|[[Sam Billings]]||{{cr|ENG}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|- 
+|[[Chaitanya Bishnoi]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|- 
+|[[Dhruv Shorey]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|- 
+|[[Scott Kuggeleijn]]{{ref label|rounding|REP|REP}}||{{cr|NZ}}|| ||<ref name=article29991128/>
+|-
+!colspan="4"|[[Delhi Capitals]]
+|-
+|[[Chris Morris (cricketer)|Chris Morris]]||{{cr|RSA}}||{{INRConvert|7.1|c|1}}{{efn|name=Ret1|Morris was retained at a salary of ₹7.1 crore (US$1.0 million) but as per the IPL rules, the actual purse deduction for the Delhi team was ₹11 crore (US$1.6 million).}}||<ref name=article29991128/>
+|-
+|[[Colin Ingram]]||{{cr|RSA}}||{{INRConvert|6.4|c|1}}||<ref name=article29991128/>
+|-
+|[[Hanuma Vihari]]||{{cr|IND}}||{{INRConvert|2|c|1}}||<ref name=article29991128/>
+|-
+|[[Colin Munro]]||{{cr|NZ}}||{{INRConvert|1.9|c|1}}||<ref name=article29991128/>
+|-
+|[[Ankush Bains]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Bandaru Ayyappa]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Jalaj Saxena]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Manjot Kalra]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Nathu Singh (cricketer)|Nathu Singh]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+!colspan="4"|[[Kings XI Punjab]]
+|-
+|[[Varun Chakravarthy]]||{{cr|IND}}||{{INRConvert|8.4|c|1}}||<ref name=article29991128/>
+|-
+|[[Andrew Tye]]||{{cr|AUS}}||{{INRConvert|7.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Sam Curran]]||{{cr|ENG}}||{{INRConvert|7.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Prabhsimran Singh]]||{{cr|IND}}||{{INRConvert|4.8|c|1}}||<ref name=article29991128/>
+|-
+|[[David Miller (South African cricketer)|David Miller]]||{{cr|RSA}}||{{INRConvert|3|c|1}}||<ref name=article29991128/>
+|-
+|[[Moises Henriques]]||{{cr|AUS}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|-
+|[[Agnivesh Ayachi]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+!colspan="4"|[[Kolkata Knight Riders]]
+|-
+|[[Chris Lynn]]||{{cr|AUS}}||{{INRConvert|9.6|c|1}}||<ref name=article29991128/>
+|-
+|[[Carlos Brathwaite]]||{{cr|West Indies}}||{{INRConvert|5|c|1}}||<ref name=article29991128/>
+|-
+|[[Joe Denly]]||{{cr|ENG}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|-
+|[[Anrich Nortje]]||{{cr|RSA}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[K. C. Cariappa (cricketer)|K C Cariappa]]{{ref label|rounding|REP|REP}}||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Nikhil Naik]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Prithvi Raj (cricketer)|Prithvi Raj Yarra]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Shrikant Mundhe]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Matthew Kelly (cricketer)|Matthew Kelly]]{{ref label|rounding|REP|REP}}||{{cr|AUS}}|| ||<ref name=article29991128/>
+|}
+{{col-2}}
+{| class="wikitable collapsible"  style="text-align:center"
+|-
+!style="text-align:center;"|Player
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Salary
+!style="text-align:center;"|Ref
+|-
+!colspan="4"|[[Mumbai Indians]]
+|-
+|[[Evin Lewis]]||{{cr|West Indies}}||{{INRConvert|3.8|c|1}}||<ref name=article29991128/>
+|-
+|[[Barinder Sran]]||{{cr|IND}}||{{INRConvert|3.4|c|1}}||<ref name=article29991128/>
+|-
+|[[Ben Cutting]]||{{cr|AUS}}||{{INRConvert|2.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Jason Behrendorff]]||{{cr|AUS}}||{{INRConvert|1.5|c|1}}||<ref name=article29991128/>
+|-
+|[[Yuvraj Singh]]||{{cr|IND}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|-
+|[[Adam Milne]]||{{cr|NZ}}||{{INRConvert|75|l|1}}||<ref name=article29991128/>
+|-
+|[[Pankaj Jaiswal]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Rasikh Salam]]{{efn|name=Ban1|In June 2019, BCCI banned Salam for two years following a discrepancy with his birth certificate.<ref>{{cite web|url=https://www.espncricinfo.com/ci/content/story/1189770.html |title=BCCI hands Rasikh Salam two-year ban for age fraud |work=ESPNcricinfo |date=20 June 2019|access-date=15 November 2019}}</ref>}}||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Alzarri Joseph]]{{ref label|rounding|REP|REP}}||{{cr|West Indies}}|| ||<ref name=article29991128/>
+|-
+|[[Beuran Hendricks]]{{ref label|rounding|REP|REP}}||{{cr|RSA}}|| ||<ref name=article29991128/>
+|-
+!colspan="4"|[[Rajasthan Royals]]
+|-
+|[[Jaydev Unadkat]]||{{cr|IND}}||{{INRConvert|8.4|c|1}}||<ref name=article29991128/>
+|-
+|[[Rahul Tripathi]]||{{cr|IND}}||{{INRConvert|3.4|c|1}}||<ref name=article29991128/>
+|-
+|[[Oshane Thomas]]||{{cr|West Indies}}||{{INRConvert|1.1|c|1}}||<ref name=article29991128/>
+|-
+|[[Ashton Turner]]||{{cr|AUS}}||{{INRConvert|50|l|1}}}||<ref name=article29991128/>
+|-
+|[[Ish Sodhi]]||{{cr|NZ}}||{{INRConvert|50|l|1}}||<ref name=article29991128/>
+|-
+|[[Liam Livingstone]]||{{cr|ENG}}||{{INRConvert|50|l|1}}||<ref name=article29991128/>
+|-
+|[[Stuart Binny]]||{{cr|IND}}||{{INRConvert|50|l|1}}||<ref name=article29991128/>
+|-
+|[[Aryaman Birla]]||{{cr|IND}}||{{INRConvert|30|l|1}}||<ref name=article29991128/>
+|-
+|[[Prashant Chopra]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Shubham Ranjane]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Sudhesan Midhun]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+!colspan="4"|[[Royal Challengers Bangalore]]
+|-
+|[[Marcus Stoinis]]||{{cr|AUS}}||{{INRConvert|6.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Shimron Hetmyer]]||{{cr|West Indies}}||{{INRConvert|4.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Akshdeep Nath]]||{{cr|IND}}||{{INRConvert|3.6|c|1}}||<ref name=article29991128/>
+|-
+|[[Colin de Grandhomme]]||{{cr|NZ}}||{{INRConvert|2.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Nathan Coulter-Nile]]||{{cr|AUS}}||{{INRConvert|2.2|c|1}}||<ref name=article29991128/>
+|-
+|[[Prayas Ray Barman]]||{{cr|IND}}||{{INRConvert|1.5|c|1}}||<ref name=article29991128/>
+|-
+|[[Tim Southee]]||{{cr|NZ}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|-
+|[[Kulwant Khejroliya]]||{{cr|IND}}||{{INRConvert|85|l|1}}||<ref name=article29991128/>
+|-
+|[[Himmat Singh (cricketer)|Himmat Singh]]||{{cr|IND}}||{{INRConvert|65|l|1}}||<ref name=article29991128/>
+|-
+|[[Heinrich Klaasen]]||{{cr|RSA}}||{{INRConvert|50|l|1}}||<ref name=article29991128/>
+|-
+|[[Milind Kumar]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|-
+|[[Dale Steyn]]{{ref label|rounding|REP|REP}}||{{cr|RSA}}|| ||<ref name=article29991128/>
+|-
+!colspan="4"|[[Sunrisers Hyderabad]]
+|-
+|[[Deepak Hooda]]||{{cr|IND}}||{{INRConvert|3.6|c|1}}||<ref name=article29991128/>
+|-
+|[[Shakib Al Hasan]]{{efn|name=Ban2|In October 2019, ICC banned Shakib for one year after breaching the ICC's Anti-Corruption Code.<ref>{{cite web|url=https://www.icc-cricket.com/media-releases/1473892 |title=Shakib Al Hasan banned after accepting three charges under ICC Anti-Corruption Code |work=International Cricket Council |access-date=15 November 2019}}</ref>}}||{{cr|BAN}}||{{INRConvert|2|c|1}}||<ref name=article29991128/>
+|-
+|[[Yusuf Pathan]]||{{cr|IND}}||{{INRConvert|1.9|c|1}} ||<ref name=article29991128/>
+|-
+|[[Martin Guptill]]||{{cr|NZ}}||{{INRConvert|1|c|1}}||<ref name=article29991128/>
+|-
+|[[Ricky Bhui]]||{{cr|IND}}||{{INRConvert|20|l|1}}||<ref name=article29991128/>
+|}
+{{col-end}}
+:{{note label|rounding|REP|REP}} '''REP''': Players who were unsold originally in the 2019 auction but were later signed up as a replacement player.
+{{notelist}}
+
+===Retained players===
+The team retentions were announced on 15 November 2019.<ref name="Ret">{{cite web|url=http://relaunch-live.s3.amazonaws.com/cms/documents/5dce880e5654c-IPL%202020%20-%20Playing%20Squad.pdf|title=IPL 2020 – Squad Composition – Pre Season|publisher=IPT20.com|date=15 November 2019|access-date=16 November 2019|archive-date=16 November 2019|archive-url=https://web.archive.org/web/20191116082813/http://relaunch-live.s3.amazonaws.com/cms/documents/5dce880e5654c-IPL%202020%20-%20Playing%20Squad.pdf|url-status=dead}}</ref>
+{{col-begin}}
+{{col-2}}
+{| class="wikitable collapsible"  style="text-align:center"
+|-
+!style="text-align:center;"|Player
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Salary
+|-
+!colspan="5"|'''[[Chennai Super Kings]]'''
+|-
+| [[MS Dhoni]]||{{cr|IND}}||{{INRConvert|15|c|1}}
+|-
+| [[Suresh Raina]]||{{cr|IND}}||{{INRConvert|11|c|1}}
+|-
+| [[Kedar Jadhav]]||{{cr|IND}}||{{INRConvert|7.8|c|1}}
+|-
+| [[Ravindra Jadeja]]||{{cr|IND}}||{{INRConvert|7|c|1}}
+|-
+| [[Dwayne Bravo]]||{{cr|TTO}}||{{INRConvert|6.4|c|1}}
+|-
+| [[Karn Sharma]]||{{cr|IND}}||{{INRConvert|5|c|1}}
+|-
+| [[Shane Watson]]||{{cr|AUS}}||{{INRConvert|4|c|1}}
+|-
+| [[Shardul Thakur]]||{{cr|IND}}||{{INRConvert|2.6|c|1}}
+|- 
+| [[Ambati Rayudu]]||{{cr|IND}}||{{INRConvert|2.2|c|1}}
+|-
+| [[Harbhajan Singh]]||{{cr|IND}}||{{INRConvert|2|c|1}}
+|-
+| [[Murali Vijay]]||{{cr|IND}}||{{INRConvert|2|c|1}}
+|-
+| [[Faf du Plessis]]||{{cr|RSA}}||{{INRConvert|1.6|c|1}}
+|-
+| [[Imran Tahir]]||{{cr|RSA}}||{{INRConvert|1|c|1}}
+|-
+| [[Deepak Chahar]]||{{cr|IND}}||{{INRConvert|80|l|1}}
+|-
+| [[Lungi Ngidi|Lungisani Ngidi]]||{{cr|RSA}}||{{INRConvert|50|l|1}}
+|-
+| [[Mitchell Santner]]||{{cr|NZ}}||{{INRConvert|50|l|1}}
+|-
+| [[KM Asif]]||{{cr|IND}}||{{INRConvert|40|l|1}}
+|-
+| [[Jagadeesan Narayan]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Monu Singh]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Ruturaj Gaikwad]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Delhi Capitals]]'''
+|-
+| [[Rishabh Pant]]||{{cr|IND}}||{{INRConvert|8|c|1}}{{efn|name=Ret1|Pant was retained at a salary of {{INRConvert|8|c|1}} but as per the IPL rules, the actual purse deduction for the Delhi team was {{INRConvert|15|c|1}}.}}
+|-
+| [[Shreyas Iyer]]||{{cr|IND}}||{{INRConvert|7|c|1}}
+|-
+| [[Shikhar Dhawan]]||{{cr|IND}}||{{INRConvert|5.2|c|1}}
+|-
+| [[Axar Patel]]||{{cr|IND}}||{{INRConvert|5|c|1}}
+|-
+| [[Kagiso Rabada]]||{{cr|RSA}}||{{INRConvert|4.2|c|1}}
+|-
+| [[Amit Mishra]]||{{cr|IND}}||{{INRConvert|4|c|1}}
+|-
+| [[Prithvi Shaw]]||{{cr|IND}}||{{INRConvert|1.2|c|1}}
+|-
+| [[Ishant Sharma]]||{{cr|IND}}||{{INRConvert|1.1|c|1}}
+|-
+| [[Avesh Khan]]||{{cr|IND}}||{{INRConvert|70|l|1}}
+|-
+| [[Keemo Paul]]||{{cr|GUY}}||{{INRConvert|50|l|1}}
+|-
+| [[Harshal Patel]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Sandeep Lamichhane]]||{{cr|NEP}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Kings XI Punjab]]'''
+|-
+| [[KL Rahul]]||{{cr|IND}}||{{INRConvert|11|c|1}}
+|-
+| [[Karun Nair]]||{{cr|IND}}||{{INRConvert|5.6|c|1}}
+|-
+| [[Mohammad Shami]]||{{cr|IND}}||{{INRConvert|4.8|c|1}}
+|-
+| [[Nicholas Pooran]]||{{cr|TTO}}||{{INRConvert|4.2|c|1}}
+|-
+| [[Mujeeb Ur Rahman]]||{{cr|AFG|2013}}||{{INRConvert|4|c|1}}
+|-
+| [[Chris Gayle]]||{{cr|JAM}}||{{INRConvert|2|c|1}}
+|-
+| [[Mandeep Singh]]||{{cr|IND}}||{{INRConvert|1.4|c|1}}
+|-
+| [[Mayank Agarwal]]||{{cr|IND}}||{{INRConvert|1|c|1}}
+|-
+| [[Hardus Viljoen]]||{{cr|RSA}}||{{INRConvert|75|l|1}}
+|-
+| [[Darshan Nalkande]]||{{cr|IND}}||{{INRConvert|30|l|1}}
+|-
+| [[Sarfaraz Khan (cricketer)|Sarfaraz Khan]]||{{cr|IND}}||{{INRConvert|25|l|1}}
+|-
+| [[Arshdeep Singh (cricketer)|Arshdeep Singh]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Harpreet Brar]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Murugan Ashwin]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Kolkata Knight Riders]]'''
+|-
+| [[Sunil Narine]]||{{cr|TTO}}||{{INRConvert|8.5|c|1}}{{efn|name=Ret2|Narine was retained at a salary of {{INRConvert|8.5|c|1}} but as per the IPL rules, the actual purse deduction for the Kolkata team was {{INRConvert|12.5|c|1}}.}}
+|-
+| [[Andre Russell]]||{{cr|JAM}}||{{INRConvert|7|c|1}}{{efn|name=Ret3|Russell was retained at a salary of {{INRConvert|7|c|1}} but as per the IPL rules, the actual purse deduction for the Kolkata team was {{INRConvert|8.5|c|1}}.}}
+|-
+| [[Dinesh Karthik]]||{{cr|IND}}||{{INRConvert|7.4|c|1}}
+|-
+| [[Kuldeep Yadav]]||{{cr|IND}}||{{INRConvert|5.8|c|1}}
+|-
+| [[Nitish Rana]]||{{cr|IND}}||{{INRConvert|3.4|c|1}}
+|-
+| [[Kamlesh Nagarkoti]]||{{cr|IND}}||{{INRConvert|3.2|c|1}}
+|-
+| [[Shivam Mavi]]||{{cr|IND}}||{{INRConvert|3|c|1}}
+|-
+| [[Shubman Gill]]||{{cr|IND}}||{{INRConvert|1.8|c|1}}
+|-
+| [[Lockie Ferguson]]||{{cr|NZ}}||{{INRConvert|1.6|c|1}}
+|-
+| [[Rinku Singh (cricketer)|Rinku Singh]]||{{cr|IND}}||{{INRConvert|80|l|1}}
+|-
+| [[Harry Gurney]]||{{cr|ENG}}||{{INRConvert|75|l|1}}
+|-
+| [[Prasidh Krishna]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Sandeep Warrier]]{{ref label|rounding|REP|REP}}||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+|}
+{{col-2}}
+{| class="wikitable collapsible"  style="text-align:center"
+|-
+!style="text-align:center;"|Player
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Salary
+|-
+!colspan="5"|'''[[Mumbai Indians]]'''
+|-
+| [[Rohit Sharma]]||{{cr|IND}}||{{INRConvert|15|c|1}}
+|-
+| [[Hardik Pandya]]||{{cr|IND}}||{{INRConvert|11|c|1}}
+|-
+| [[Krunal Pandya]]||{{cr|IND}}||{{INRConvert|8.8|c|1}}
+|-
+| [[Jasprit Bumrah]]||{{cr|IND}}||{{INRConvert|7|c|1}}
+|-
+| [[Ishan Kishan]]||{{cr|IND}}||{{INRConvert|6.2|c|1}}
+|-
+| [[Kieron Pollard]]||{{cr|TTO}}||{{INRConvert|5.4|c|1}}
+|-
+| [[Suryakumar Yadav]]||{{cr|IND}}||{{INRConvert|3.2|c|1}}
+|-
+| [[Quinton de Kock]]||{{cr|RSA}}||{{INRConvert|2.8|c|1}}
+|-
+| [[Lasith Malinga]]||{{cr|SL}}||{{INRConvert|2|c|1}}
+|-
+| [[Rahul Chahar]]||{{cr|IND}}||{{INRConvert|1.9|c|1}}
+|-
+| [[Mitchell McClenaghan]]||{{cr|NZ}}||{{INRConvert|1|c|1}}
+|-
+| [[Anmolpreet Singh]]||{{cr|IND}}||{{INRConvert|80|l|1}}
+|-
+| [[Jayant Yadav]]||{{cr|IND}}||{{INRConvert|50|l|1}}
+|- 
+| [[Aditya Tare]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Anukul Roy]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Rajasthan Royals]]'''
+|- 
+| [[Ben Stokes]]||{{cr|ENG}}||{{INRConvert|12.5|c|1}}
+|-
+| [[Steve Smith (cricketer)|Steve Smith]]||{{cr|AUS}}||{{INRConvert|12|c|1}}{{efn|name=Ret4|Smith was retained at a salary of {{INRConvert|12|c|1}} but as per the IPL rules, the actual purse deduction for the Rajasthan team was {{INRConvert|12.5|c|1}}.}}
+|-
+| [[Sanju Samson]]||{{cr|IND}}||{{INRConvert|8|c|1}}
+|-
+| [[Jofra Archer]]||{{cr|ENG}}||{{INRConvert|7.2|c|1}}
+|-
+| [[Jos Buttler]]||{{cr|ENG}}||{{INRConvert|4.4|c|1}}
+|-
+| [[Varun Aaron]]||{{cr|IND}}||{{INRConvert|2.4|c|1}}
+|-
+| [[Shashank Singh]]||{{cr|IND}}||{{INRConvert|30|l|1}}
+|-
+| [[Mahipal Lomror]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Manan Vohra]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Riyan Parag]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+| [[Shreyas Gopal]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Royal Challengers Bangalore]]'''
+|-
+| [[Virat Kohli]]||{{cr|IND}}||{{INRConvert|17|c|1}}
+|-
+| [[AB de Villiers]]||{{cr|RSA}}||{{INRConvert|11|c|1}}
+|-
+| [[Yuzvendra Chahal]]||{{cr|IND}}||{{INRConvert|6|c|1}}
+|-
+| [[Shivam Dube]]||{{cr|IND}}||{{INRConvert|5|c|1}}
+|-
+| [[Umesh Yadav]]||{{cr|IND}}||{{INRConvert|4.2|c|1}}
+|-
+| [[Washington Sundar]]||{{cr|IND}}||{{INRConvert|3.2|c|1}}
+|-
+| [[Navdeep Saini]]||{{cr|IND}}||{{INRConvert|3|c|1}}
+|-
+| [[Mohammed Siraj]]||{{cr|IND}}||{{INRConvert|2.6|c|1}}
+|-
+| [[Moeen Ali]]||{{cr|ENG}}||{{INRConvert|1.7|c|1}}
+|-
+| [[Parthiv Patel]]||{{cr|IND}}||{{INRConvert|1.7|c|1}}
+|-
+| [[Pawan Negi]]||{{cr|IND}}||{{INRConvert|1|c|1}}
+|-
+| [[Gurkeerat Singh]]||{{cr|IND}}||{{INRConvert|50|l|1}}
+|-
+| [[Devdutt Padikkal]]||{{cr|IND}}||{{INRConvert|20|l|1}}
+|-
+!colspan="5"|'''[[Sunrisers Hyderabad]]'''
+|-
+| [[David Warner (cricketer)|David Warner]]||{{cr|AUS}}||{{INRConvert|12|c|1}}{{efn|name=Ret5|Warner was retained at a salary of {{INRConvert|12|c|1}} but as per IPL rules, the actual purse deduction for the Hyderabad team was {{INRConvert|12.5|c|1}}.}}
+|-
+| [[Manish Pandey]]||{{cr|IND}}||{{INRConvert|11|c|1}}
+|-
+| [[Rashid Khan (cricketer)|Rashid Khan]]||{{cr|AFG|2013}}||{{INRConvert|9|c|1}}
+|-
+| [[Bhuvneshwar Kumar]]||{{cr|IND}}||{{INRConvert|8.5|c|1}}
+|-
+| [[Siddarth Kaul]]||{{cr|IND}}||{{INRConvert|3.8|c|1}}
+|-
+| [[Shahbaz Nadeem]]||{{cr|IND}}||{{INRConvert|3.2|c|1}}
+|-
+| [[Vijay Shankar]]||{{cr|IND}}||{{INRConvert|3.2|c|1}}
+|-
+| [[Kane Williamson]]||{{cr|NZ}}||{{INRConvert|3|c|1}}
+|-
+| [[Khaleel Ahmed]]||{{cr|IND}}||{{INRConvert|3|c|1}}
+|-
+| [[Sandeep Sharma]]||{{cr|IND}}||{{INRConvert|3|c|1}}
+|-
+| [[Jonny Bairstow]]||{{cr|ENG}}||{{INRConvert|2.2|c|1}}
+|-
+| [[Wriddhiman Saha]]||{{cr|IND}}||{{INRConvert|1.2|c|1}} 
+|-
+| [[Mohammad Nabi]]||{{cr|AFG|2013}}||{{INRConvert|1|c|1}}
+|-
+| [[Shreevats Goswami]]||{{cr|IND}}||{{INRConvert|1|c|1}}
+|-
+| [[Basil Thampi]]||{{cr|IND}}||{{INRConvert|95|l|1}}
+|-
+| [[Abhishek Sharma (cricketer, born 2000)|Abhishek Sharma]]||{{cr|IND}}||{{INRConvert|55|l|1}}
+|-
+| [[Billy Stanlake]]||{{cr|AUS}}||{{INRConvert|50|l|1}}
+|-
+| [[Thangarasu Natarajan]]||{{cr|IND}}||{{INRConvert|50|l|1}}
+|}
+{{col-end}}
+{{notelist}}
+:{{note label|rounding|REP|REP}} '''REP''': Players who were unsold originally in the 2019 auction but were later signed up as a replacement player.
+
+===Summary===
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Pre-Auction summary<ref name="IPLRet">{{cite web|url=https://www.iplt20.com/news/197813/vivo-ipl-2020-player-contract-extensions-announced|title=VIVO IPL 2020 Player Contract extensions announced|publisher=IPT20.com|date=15 November 2019|access-date=16 November 2019}}</ref><ref name="Ret"/>
+|-
+! rowspan="2" | Team
+! colspan="2" | Retained
+! colspan="2" | Transfers In 
+! colspan="2" | Released
+! colspan="2" | Transfers Out
+! rowspan="2" | Funds<br> Remaining
+! colspan="2" | Player Slots<br> Remaining (Max)
+|-
+! Players
+! Amount
+! Players
+! Amount
+! Players
+! Amount
+! Players
+! Amount
+! Overall
+! Overseas
+|-
+| style="text-align:left" | [[Chennai Super Kings|Chennai]]||20||{{INRConvert|70.4|c|1}}||0||—||6||{{INRConvert|8.4|c|1}}||0||— || {{INRConvert|14.6|c|1}}||5||2
+|-
+| style="text-align:left" | [[Delhi Daredevils|Delhi]]||12||{{INRConvert|44.3|c|1}}||3||{{INRConvert|14.85|c|1}}|| 9||{{INRConvert|20.3|c|1}}||4||{{INRConvert|9.2|c|1}}|| {{INRConvert|27.85|c|1}}||11||5 
+|-
+| style="text-align:left" | [[Kings XI Punjab|Punjab]]||14||{{INRConvert|35.9|c|1}} ||2||{{INRConvert|6.4|c|1}}||7||{{INRConvert|31.8|c|1}}||2||{{INRConvert|10.6|c|1}}||  {{INRConvert|42.7|c|1}}||9||4
+|-
+| style="text-align:left" | [[Kolkata Knight Riders|Kolkata]]||13||{{INRConvert|49.15|c|1}}||1||{{INRConvert|0.2|c|1}}||11||{{INRConvert|27|c|1}}||0||—||  {{INRConvert|35.65|c|1}}||11||4
+|-
+| style="text-align:left" | [[Mumbai Indians|Mumbai]]||15||{{INRConvert|66|c|1}}||3||{{INRConvert|5.95|c|1}}||10||{{INRConvert|13.05|c|1}}||2||{{INRConvert|0.4|c|1}}|| {{INRConvert|11.15|c|1}}||7||2
+|-
+| style="text-align:left" | [[Rajasthan Royals|Rajasthan]]||11||{{INRConvert|48.1|c|1}}||3||{{INRConvert|8|c|1}}|| 11||{{INRConvert|15.8|c|1}}||3||{{INRConvert|10.95|c|1}}|| {{INRConvert|28.9|c|1}}||11||4
+|-
+| style="text-align:left" | [[Royal Challengers Bangalore|Bangalore]]||13||{{INRConvert|57.1|c|1}}||0||—||9||{{INRConvert|18.75|c|1}} ||0||—|| {{INRConvert|27.9|c|1}}||12||6
+|-
+| style="text-align:left" | [[Sunrisers Hyderabad|Hyderabad]]||18||{{INRConvert|68|c|1}}||0||—||5||{{INRConvert|8.7|c|1}}||0||—|| {{INRConvert|17|c|1}}||7||2
+|-
+| colspan="12" | Maximum overseas players: 8; Squad size- Min:18 and Max:25; Budget:₹85 Crore
+|}
+
+==Auction==
+The auction was conducted on 19 December 2019 in [[Kolkata]]. The teams will have an additional purse balance of Rs.3 crores in addition to balance remaining of their original Rs. 85 crores. A total of 971 players including 258 overseas players have registered for the 2019 IPL Auctions, wheres a maximum of 73 positions are to be filled.<ref>{{cite news|url=https://www.iplt20.com/news/199140/971-players-register-for-vivo-ipl-2020-player-auction|website=IPLT20| date=2 December 2019| title= 971 players including 258 overseas players have registered for the 2020 IPL Auctions | access-date= 3 December 2019}}</ref> 
+Later, the Governing Council sent the eight franchises the final list of players, which has been trimmed from the original 971 to 332, including 19 Indian capped players. The final list also includes 24 new players that were added after those names were requested by the franchises.<ref>{{cite news|url=http://relaunch-live.s3.amazonaws.com/cms/documents/5df0f069f0f2b-VIVO%20IPL%202020%20Player%20Auction%20List%20%26%20Sets%20-%2011-12-2019.pdf|date=2 December 2019|title=VIVO IPL 2020 Player Auction List & Sets|access-date=14 December 2019|archive-date=28 December 2019|archive-url=https://web.archive.org/web/20191228090148/http://relaunch-live.s3.amazonaws.com/cms/documents/5df0f069f0f2b-VIVO%20IPL%202020%20Player%20Auction%20List%20%26%20Sets%20-%2011-12-2019.pdf|url-status=dead}}</ref>
+
+<div class="thumb floatright">
+{| class=wikitable style="margin:0; font-size:90%; text-align:center"
+|+ Team summary
+|-
+! rowspan="2" | Team
+! rowspan="2" | Funds<br/> Remaining<br/> (₹ in Crores)
+! colspan="3" | In Auction
+! colspan="3" | Overall<br/> (including Retained)
+|-
+! Uncapped <br/>Players
+! Capped<br/>Players
+! Total <br/> Players
+! Uncapped <br/>Players
+! Overseas <br/>Players
+! Total <br/> Players
+|-
+| [[Chennai Super Kings|Chennai]]
+| 0.15
+| 1
+| 3
+| 4
+| 5
+| 8
+| 24
+|-
+| [[Delhi Capitals|Delhi]]
+| 9.00
+| 2
+| 6
+| 8
+| 4
+| 8
+| 22
+|-
+| [[Kings XI Punjab|Punjab]]
+| 16.50
+| 5
+| 4
+| 9
+| 12
+| 8
+| 25
+|-
+| [[Kolkata Knight Riders|Kolkata]]
+| 8.50
+| 6
+| 3
+| 9
+| 13
+| 8
+| 23
+|-
+| [[Mumbai Indians|Mumbai]]
+| 1.95
+| 3
+| 3
+| 6
+| 8
+| 8
+| 24
+|-
+| [[Rajasthan Royals|Rajasthan]]
+| 14.75
+| 5
+| 6
+| 11
+| 12
+| 8
+| 25
+|-
+| [[Royal Challengers Bangalore|Bangalore]]
+| 6.40
+| 3
+| 5
+| 8
+| 4
+| 8
+| 21
+|-
+| [[Sunrisers Hyderabad|Hyderabad]]
+| 10.10
+| 5
+| 2
+| 7
+| 9
+| 8
+| 25
+|-
+| colspan="8" | Maximum overseas players: 8; Squad size- Min:18 and Max:25; Budget:₹85 Crore 
+|}
+</div>
+
+===Sold players===
+
+{| class="wikitable collapsible sortable" font=90%
+! S.No 
+! Set No
+! Set 
+! Name 
+! Country 
+! Playing Role 
+! IPL Matches
+! Capped / Uncapped /<br>Associate
+! Reserve Price<br>(in {{INR}} Lacs)
+! [[IPL 2020]] Team 
+! Auctioned Price<br>(in {{INR}} Lacs)
+! [[IPL 2019]] Team 
+! IPL Team(s)
+|-
+| 1
+| 1
+| BA1
+| [[Chris Lynn]]
+| {{cr|AUS}}
+| Batsman
+| 41
+| Capped
+| 200
+| [[Mumbai Indians]]
+| 200
+| KKR
+| DCH, SRH, KKR
+|-
+| 2
+| 1
+| BA1
+| [[Eoin Morgan]]
+| {{cr|ENG}}
+| Batsman
+| 52
+| Capped
+| 200
+| [[Kolkata Knight Riders]]
+| 525
+| 
+| RCB, KKR, SRH, KXIP
+|-
+| 3
+| 1
+| BA1
+| [[Robin Uthappa]]
+| {{cr|IND}}
+| Batsman
+| 177
+| Capped
+| 150
+| [[Rajasthan Royals]]
+| 300
+| KKR
+| MI, RCB, PWI, KKR
+|-
+| 4
+| 1
+| BA1
+| [[Jason Roy]]
+| {{cr|ENG}}
+| Batsman
+| 8
+| Capped
+| 150
+| [[Delhi Capitals]]
+| 150
+|
+| GL, DD
+|-
+| 5
+| 1
+| BA1
+| [[Aaron Finch]]
+| {{cr|AUS}}
+| Batsman
+| 75
+| Capped
+| 100
+| [[Royal Challengers Bangalore]]
+| 440
+|
+| RR, DD, PWI, SRH, MI, GL, KXIP
+|-
+| 6
+| 2
+| AL1
+| [[Glenn Maxwell]]
+| {{cr|AUS}}
+| All Rounder
+| 69
+| Capped
+| 200
+| [[Kings XI Punjab]]
+| 1075
+|
+| MI, KXIP, DD
+|-
+| 7
+| 2
+| AL1
+| [[Chris Woakes]]
+| {{cr|ENG}}
+| All Rounder
+| 18
+| Capped
+| 150
+| [[Delhi Capitals]]
+| 150
+|
+| KKR, RCB
+|-
+| 8
+| 2
+| AL1
+| [[Pat Cummins]]
+| {{cr|AUS}}
+| All Rounder
+| 16
+| Capped
+| 200
+| [[Kolkata Knight Riders]]
+| 1550
+|
+| MI, KKR, DD
+|-
+| 9
+| 2
+| AL1
+| [[Sam Curran]]
+| {{cr|ENG}}
+| All Rounder
+| 16
+| Capped
+| 100
+| [[Chennai Super Kings]]
+| 550
+| KXIP
+| KXIP
+|-
+| 10
+| 2
+| AL1
+| [[Chris Morris (cricketer)|Chris Morris]]
+| {{cr|SA}}
+| All Rounder
+| 61
+| Capped
+| 150
+| [[Royal Challengers Bangalore]]
+| 1000
+| DC
+| CSK, RR, DC
+|-
+| 11
+| 3
+| WK1
+| [[Alex Carey]]
+| {{cr|AUS}}
+| Wicket Keeper
+| 
+| Capped
+| 50
+| [[Delhi Capitals]]
+| 240
+|
+| 
+|-
+| 12
+| 4
+| FA1
+| [[Jaydev Unadkat]]
+| {{cr|IND}}
+| Fast Bowler
+| 73
+| Capped
+| 100
+| [[Rajasthan Royals]]
+| 300
+| RR
+| KKR, RCB, DD, RPS, RR
+|-
+| 13
+| 4
+| FA1
+| [[Nathan Coulter-Nile]]
+| {{cr|AUS}}
+| All-rounder
+| 26
+| Capped
+| 100
+| [[Mumbai Indians]]
+| 800
+| RCB
+| MI, DD, KKR, RCB
+|-
+| 14
+| 4
+| FA1
+| [[Sheldon Cottrell]]
+| {{cr|JAM}}
+| Fast Bowler
+| 
+| Capped
+| 50
+| [[Kings XI Punjab]]
+| 850
+|
+|
+|-
+| 15
+| 5
+| SP1
+| [[Piyush Chawla]]
+| {{cr|India}}
+| Spinner
+| 157
+| Capped
+| 100
+| [[Chennai Super Kings]]
+| 675
+| KKR
+| KXIP, KKR
+|-
+| 16
+| 6
+| UBA1
+| [[Rahul Tripathi]]
+| {{cr|IND}}
+| Batsman
+| 34
+| Uncapped
+| 20
+| [[Kolkata Knight Riders]]
+| 60
+| RR
+| RPS, RR
+|-
+| 17
+| 6
+| UBA1
+| [[Virat Singh]]
+| {{cr|IND}}
+| Batsman
+| 
+| Uncapped
+| 20
+| [[Sunrisers Hyderabad]]
+| 190
+| 
+|
+|-
+| 18
+| 5
+| UBA1
+| [[Priyam Garg]]
+| {{cr|IND}}
+| Batsman
+| 
+| Uncapped
+| 20
+| [[Sunrisers Hyderabad]]
+| 190
+| 
+|
+|-
+| 19
+| 7
+| UAL1
+| [[Deepak Hooda]]
+| {{cr|IND}}
+| All Rounder
+| 61
+| Uncapped
+| 40
+| [[Kings XI Punjab]]
+| 50
+| SRH
+| RR, SRH
+|-
+| 20
+| 7
+| UAL1
+| [[Varun Chakravarthy]]
+| {{cr|IND}}
+| All Rounder
+| 1
+| Uncapped
+| 30
+| [[Kolkata Knight Riders]]
+| 400
+| KXIP
+| KXIP
+|-
+| 21
+| 7
+| UAL1
+| [[Yashasvi Jaiswal]]
+| {{cr|IND}}
+| All Rounder
+| 
+| Uncapped
+| 20
+| [[Rajasthan Royals]]
+| 240
+| 
+|
+|-
+| 22
+| 8
+| UWK1
+| [[Anuj Rawat]]
+| {{cr|IND}}
+| Wicket Keeper
+| 
+| Uncapped
+| 20
+| [[Rajasthan Royals]]
+| 80
+| 
+| 
+|-
+| 23
+| 8
+| UFA1
+| [[Akash Singh (cricketer, born 2002)|Akash Singh]]
+| {{cr|IND}}
+| Fast Bowler
+| 
+| Uncapped
+| 20
+| [[Rajasthan Royals]]
+| 20
+| 
+| 
+|-
+| 24
+| 9
+| UFA1
+| [[Kartik Tyagi]]
+| {{cr|IND}}
+| Fast Bowler
+| 
+| Uncapped
+| 20
+| [[Rajasthan Royals]]
+| 130
+| 
+| 
+|-
+| 25
+| 9
+| UFA1
+| [[Ishan Porel]]
+| {{cr|IND}}
+| Fast Bowler
+| 
+| Uncapped
+| 20
+| [[Kings XI Punjab]]
+| 20
+| 
+| 
+|-
+| 26
+| 10
+| USP1
+| [[M Siddharth]]
+| {{cr|IND}}
+| Spinner
+| 
+| Uncapped
+| 20
+| [[Kolkata Knight Riders]]
+| 20
+| 
+| 
+|-
+| 27
+| 10
+| USP1
+| [[Ravi Bishnoi]]
+| {{cr|IND}}
+| Spinner
+| 
+| Uncapped
+| 20
+| [[Kings XI Punjab]]
+| 200
+| 
+| 
+|-
+| 28
+| 11
+| BA2
+| [[Shimron Hetmyer]]
+| {{cr|GUY}}
+| Batsman
+| 5
+| Capped
+| 50
+| [[Delhi Capitals]]
+| 775
+| RCB
+| RCB
+|-
+| 29
+| 11
+| BA2
+| [[David Miller (South African cricketer)|David Miller]]
+| {{cr|RSA}}
+| Batsman
+| 79
+| Capped
+| 75
+| [[Rajasthan Royals]]
+| 75
+| KXIP
+| KXIP
+|-
+| 30
+| 11
+| BA2
+| [[Saurabh Tiwary]]
+| {{cr|IND}}
+| Batsman
+| 81
+| Capped
+| 50
+| [[Mumbai Indians]]
+| 50
+| 
+| RCB, DD, RPS, MI
+|-
+| 31
+| 12
+| AL2
+| [[Mitchell Marsh]]
+| {{cr|AUS}}
+| All-Rounder
+| 20
+| Capped
+| 200
+| [[Sunrisers Hyderabad]]
+| 200
+| 
+| DCH, PWI, RPS 
+|-
+| 32
+| 12
+| AL2
+| [[James Neesham]]
+| {{cr|NZL}}
+| All-Rounder
+| 4
+| Capped
+| 50
+| [[Kings XI Punjab]]
+| 50
+| 
+| DD, KKR
+|-
+| 33
+| 13
+| FA2
+| [[Josh Hazlewood]]
+| {{cr|AUS}}
+| Fast Bowler
+| 0
+| Capped
+| 200
+| [[Chennai Super Kings]]
+| 200
+| 
+| MI
+|-
+| 34
+| 15
+| UAL2
+| [[Bavanaka Sandeep]]
+| {{cr|IND}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Sunrisers Hyderabad]]
+| 20
+| 
+| 
+|-
+| 35
+| 15
+| UAL2
+| [[Chris Green (cricketer)|Chris Green]]
+| {{cr|AUS}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Kolkata Knight Riders]]
+| 20
+| 
+| 
+|-
+| 36
+| 16
+| UWK2
+|[[Josh Philippe]]
+| {{cr|AUS}}
+| Wicket Keeper
+| 0
+| Uncapped
+| 20
+| [[Royal Challengers Bangalore]]
+| 20
+| 
+| 
+|-
+| 37
+| 17
+| UFA2
+| [[Mohsin Khan (Indian cricketer)|Mohsin Khan]]
+| {{cr|IND}}
+| Fast Bowler
+| 0
+| Uncapped
+| 20
+| [[Mumbai Indians]]
+| 20
+| 
+| MI
+|-
+| 38
+| 19
+| BA3
+| [[Tom Banton]]
+| {{cr|ENG}}
+| Batsman
+| 
+| Uncapped
+| 100
+| [[Kolkata Knight Riders]]
+| 100
+| 
+| 
+|-
+| 39
+| 20
+| AL3
+| [[Fabian Allen]]
+| {{cr|JAM}}
+| All-Rounder
+| 
+| Capped
+| 50
+| [[Sunrisers Hyderabad]]
+| 50
+| 
+| 
+|-
+| 40
+| 20
+| AL3
+| [[Chris Jordan (cricketer)|Chris Jordan]]
+| {{cr|ENG}}
+| All-Rounder
+| 11
+| Capped
+| 75
+| [[Kings XI Punjab]]
+| 300
+| 
+| RCB, SRH
+|-
+| 41
+| 22
+| FA3
+| [[Kane Richardson]]
+| {{cr|AUS}}
+| Fast Bowler
+| 14
+| Capped
+| 150
+| [[Royal Challengers Bangalore]]
+| 400
+| 
+| PWI, RR, RCB
+|-
+| 42
+| 22
+| FA3
+| [[Oshane Thomas]]
+| {{cr|JAM}}
+| Fast Bowler
+| 4
+| Capped
+| 50
+| [[Rajasthan Royals]]
+| 50
+| RR
+| RR
+|-
+| 43
+| 28
+| USP3
+| [[Pravin Tambe]]
+| {{cr|IND}}
+| Spinner
+| 33
+| Capped
+| 20
+| [[Kolkata Knight Riders]]
+| 20
+| 
+| RR, GL, SRH
+|-
+| 44
+| 33
+| UAL4
+| [[Tajinder Singh Dhillon]]
+| {{cr|IND}}
+| All-Rounder
+| 0
+| Uncapped
+| 20
+| [[Kings XI Punjab]]
+| 20
+| 
+| MI
+|-
+| 45
+| 33
+| UAL4
+| [[Abdul Samad (Indian cricketer)|Abdul Samad]]
+| {{cr|IND}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Sunrisers Hyderabad]]
+| 20
+| 
+| 
+|-
+| 46
+| 42
+| UAL6
+| [[Aniruddha Joshi]]
+| {{cr|IND}}
+| All-Rounder
+| 0
+| Uncapped
+| 20
+| [[Rajasthan Royals]]
+| 20
+| 
+| RCB
+|-
+| 47
+| 43
+| AL7
+| [[Digvijay Deshmukh]]
+| {{cr|IND}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Mumbai Indians]]
+| 20
+| 
+| 
+|-
+| 48
+| 43
+| AL7
+| Prince Balwant Rai
+| {{cr|IND}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Mumbai Indians]]
+| 20
+| 
+|
+|-
+| 49
+| colspan="2"|{{ref label|rounding|ADD|ADD}} 
+| [[Sanjay Yadav (cricketer)|Sanjay Yadav]]
+| {{cr|IND}}
+| All-Rounder
+| 0
+| Uncapped
+| 20
+| [[Sunrisers Hyderabad]]
+| 20
+| 
+| KKR
+|-
+| 50
+| colspan="2"|{{ref label|rounding|REC|REC}}  
+| [[Mohit Sharma]]
+| {{cr|IND}}
+| Bowler
+| 85
+| Capped
+| 50
+| [[Delhi Capitals]]
+| 50
+| CSK
+|CSK, KXIP
+|-
+| 51
+| colspan="2"|{{ref label|rounding|REC|REC}}
+| [[Pavan Deshpande]]
+| {{cr|IND}}
+| All-Rounder
+| 0
+| Uncapped
+| 20
+| [[Royal Challengers Bangalore]]
+| 20
+| 
+|RCB
+|-
+| 52
+| colspan="2"|{{ref label|rounding|REC|REC}}
+| [[Prabhsimran Singh]]
+| {{cr|IND}}
+| Wicket-Keeper
+| 1
+| Uncapped
+| 20
+| [[Kings XI Punjab]]
+| 55
+| KXIP
+|KXIP
+|-
+| 53
+| colspan="2"|{{ref label|rounding|REC|REC}}
+| [[Tushar Deshpande]]
+| {{cr|IND}}
+| Bowler
+| 
+| Uncapped
+| 20
+| [[Delhi Capitals]]
+| 20
+| 
+|
+|-
+| 54
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Ravisrinivasan Sai Kishore|R Sai Kishore]]
+| {{cr|IND}}
+| Bowler
+| 
+| Uncapped
+| 20
+| [[Chennai Super Kings]]
+| 20
+| 
+|
+|-
+| 55
+| colspan="2"|{{ref label|rounding|REC|REC}}
+| [[Marcus Stoinis]]
+| {{cr|AUS}}
+| All-Rounder
+| 29
+| Capped
+| 100
+| [[Delhi Capitals]]
+| 480
+| RCB
+|RCB, KXIP, DD
+|-
+| 56
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Dale Steyn]]
+| {{cr|RSA}}
+| Bowler
+| 92
+| Capped
+| 200
+| [[Royal Challengers Bangalore]]
+| 200
+| RCB
+| RCB, DCH, GL, SRH
+|-
+| 57
+| colspan="2"|{{ref label|rounding|REC|REC}}
+| [[Andrew Tye]]
+| {{cr|AUS}}
+| Bowler
+| 
+| Capped
+| 100
+| [[Rajasthan Royals]]
+| 100
+| KXIP
+|CSK, GL, KXIP
+|-
+| 58
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Lalit Yadav (Delhi cricketer)|Lalit Yadav]]
+| {{cr|IND}}
+| All-Rounder
+| 
+| Uncapped
+| 20
+| [[Delhi Capitals]]
+| 20
+| 
+|
+|-
+| 59
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Shahbaz Ahmed (cricketer)|Shahbaz Ahmed]]
+| {{cr|IND}}
+| Wicket-Keeper
+| 
+| Uncapped
+| 20
+| [[Royal Challengers Bangalore]]
+| 20
+| 
+|
+|-
+| 60
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Nikhil Naik]]
+| {{cr|IND}}
+| Wicket-Keeper
+| 3
+| Uncapped
+| 20
+| [[Kolkata Knight Riders]]
+| 20
+| KKR
+|KKR, KXIP
+|-
+| 61
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Tom Curran (cricketer)|Tom Curran]]
+| {{cr|ENG}}
+| All-Rounder
+| 5
+| Capped
+| 100
+| [[Rajasthan Royals]]
+| 100
+| 
+| KKR
+|-
+| 62
+| colspan="2"|{{ref label|rounding|REC|REC}} 
+| [[Isuru Udana]]
+| {{cr|LKA}}
+| All-Rounder
+| 
+| Capped
+| 50
+| [[Royal Challengers Bangalore]]
+| 50
+| 
+|
+|}
+
+:{{note label|rounding|ADD|ADD}} '''ADD''': Players who were not part of Original List But Added Into accelerated bidding.
+:{{note label|rounding|ACC|ACC}} '''ACC''': Players who were part of accelerated bidding.
+:{{note label|rounding|REC|REC}} '''REC-1/2/3''': Players unsold originally but brought back for Recall Round-1, 2 or 3.
+:{{note label|rounding|DI-REC|DI-REC}} '''DI-REC-2/3''': Players not called in accelerated process but were brought back for Recall Round-2  or 3.
+: '''*''' : Players were in the squad for the season but did not play any match.
+: '''0''' : Players mentioned as 0 in IPL matches column were part of the squad but did not play any matches.
+
+==Withdrawn players==
+The following players withdrew from the tournament either due to injuries or because of other reasons.
+
+{| class="wikitable sortable" style="font-size:95%"
+|-
+! Player
+! Team
+! Auctioned/Retention Price
+! Reason
+! Withdrawal Announcement date
+! Replacement Player
+! Replacement Player's Price
+! Replacement Player's Base Price
+! Signing date
+! Ref
+|-
+| [[Chris Woakes]]||Delhi Capitals||{{INRConvert|1.5|c|1}}||International Commitment||6 March 2020|| [[Anrich Nortje]]||||{{INRConvert|50|l|1}}||18 August 2020||<ref>{{cite news|url=https://m.cricbuzz.com/cricket-news/113838/delhi-capitals-sign-anrich-nortje-to-replace-chris-woakes|title=Delhi Capitals sign Anrich Nortje to replace Chris Woakes|date=18 August 2020|access-date=19 August 2020}}</ref>
+|-
+| [[Harry Gurney]]||Kolkata Knight Riders||{{INRConvert|75|l|1}}||Shoulder Injury||26 August 2020|| [[Ali Khan (American cricketer)|Ali Khan]] ||||{{INRConvert|20|l|1}}||12 September 2020||<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/29866116/ipl-2020-ali-khan-joins-kolkata-knight-riders-harry-gurney-replacement|title=Ali Khan set to become first player to play in IPL, replaces Harry Gurney in KKR|date=12 September 2020|access-date=12 September 2020}}</ref>
+|-
+| [[Jason Roy]]||Delhi Capitals||{{INRConvert|1.5|c|1}}||Side Strain||27 August 2020|| [[Daniel Sams (cricketer)|Daniel Sams]]||||{{INRConvert|20|l|1}}||27 August 2020||<ref>{{cite news|url=https://www.cricbuzz.com/cricket-news/113955/indian-premier-league-2020-jason-roy-opts-out-of-ipl-2020|title=Daniel Sams replaces Jason Roy at Delhi Capitals|date=28 August 2020|access-date=28 August 2020}}</ref>
+|-
+| [[Suresh Raina]]||Chennai Super Kings||{{INRConvert|11|c|1}}||Personal Reasons||29 August 2020||{{cr|}} ||||||||<ref>{{cite news|url=https://economictimes.indiatimes.com/news/sports/chennai-super-kings-suresh-raina-pulls-out-ipl-citing-personal-reasons/videoshow/77818042.cms|title=Chennai Super Kings'Suresh Raina pulls out of IPL citing personal reasons|date=29 August 2020|access-date=2 September 2020}}</ref>
+|-
+| [[Kane Richardson]]||Royal Challengers Bangalore||{{INRConvert|4.0|c|1}}||Personal Reasons||31 August 2020|| [[Adam Zampa]]||||{{INRConvert|1.5|c|1}}||31 August 2020||<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/29779723/adam-zampa-replaces-kane-richardson-royal-challengers-bangalore|title=Adam Zampa replaces Kane Richardson at Royal Challengers Bangalore|date=31 August 2020|access-date=31 August 2020}}</ref>
+|-
+| [[Lasith Malinga]]||Mumbai Indians||{{INRConvert|2.0|c|1}}||Personal Reasons||2 September 2020|| [[James Pattinson]]||||{{INRConvert|1|c|1}}||2 September 2020||<ref>{{cite news| url= https://m.cricbuzz.com/cricket-news/114021/malinga-to-miss-ipl-2020-pattinson-replaces-him|title=Malinga to miss IPL 2020;Pattinson replaces him|date=2 September 2020|access-date=2 September 2020}}</ref>
+|-
+| [[Harbhajan Singh]]||Chennai Super Kings||{{INRConvert|2|c|1}}||Personal Reasons||4 September 2020||{{cr}} ||||||||<ref>{{cite news|url= https://www.espncricinfo.com/story/_/id/29807715/ipl-2020-csk-harbhajan-singh-opts-due-personal-reasons|title=Harbhajan Singh opts out of IPL 2020 citing personal reasons|date=4 September 2020|access-date=19 September 2020}}</ref>
+|-
+| [[Pravin Tambe]]||Kolkata Knight Riders||{{INRConvert|20|l|1}}||Ineligible due to playing in foreign cricket leagues||4 September 2020||{{cr}} ||||||||
+|-
+| [[Mitchell Marsh]]||Sunrisers Hyderabad||{{INRConvert|2|c}}||Ankle Injury||23 September 2020|| [[Jason Holder]]||||{{INRConvert|75|l|1}}||23 September 2020||<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/29950333/ipl-2020-sunrisers-hyderabad-mitchell-marsh-ruled-ipl-2020-ankle-injury|title=Mitchell Marsh out of IPL 2020, Sunrisers Hyderabad name Jason Holder as replacement|date=23 September 2020|access-date=23 September 2020}}</ref>
+|-
+| [[Amit Mishra]]||Delhi Capitals||{{INRConvert|4|c}}||Finger Injury||5 October 2020|| [[Praveen Dubey]] |||| {{INRConvert|20|l|1}}||19 October 2020||<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/30145840/legspinner-praveen-dubey-replaces-injured-amit-mishra-delhi-capitals|title=Legspinner Praveen Dubey replaces injured Amit Mishra at Delhi Capitals|date=19 October 2020|access-date=19 October 2020}}</ref>
+|-
+|| [[Bhuvneshwar Kumar]]||Sunrisers Hyderabad||{{INRConvert|8.5|c}}||Thigh Injury||5 October 2020|| [[Prithvi Raj (cricketer)|Prithvi Raj Yarra]]||||{{INRConvert|20|l|1}}||5 October 2020||<ref name="prithvi">{{cite tweet|title=Update. Bhuvneshwar Kumar is ruled out of #Dream11IPL 2020 due to injury. We wish him a speedy recovery! Prithvi Raj Yarra will replace Bhuvi for the remainder of the season.|number=1313402952346865665|access-date=6 October 2020|user=SunRisers|date=6 October 2020}}</ref>
+|-
+| [[Ali Khan (American cricketer)|Ali Khan]]||Kolkata Knight Riders||{{INRConvert|20|l|1}}||Side Strain||7 October 2020|| [[Tim Seifert]]||||||19 October 2020||
+|-
+| [[Ishant Sharma]]||Delhi Capitals||{{INRConvert|1.1|c|1}}||Rib Injury||12 October 2020||{{cr|}} ||||||||{{cn|date=October 2026}}
+|-
+| [[Dwayne Bravo]]||Chennai Super Kings||{{INRConvert|6.4|c|1}}||Groin Injury||21 October 2020||{{cr|}} ||||||||<ref>{{cite news|url= https://www.espncricinfo.com/story/_/id/30158875/ipl-2020-csk-allrounder-dwayne-bravo-tournament-groin-injury|title=Dwayne Bravo ruled out of IPL due to Groin Injury|date=21 October 2020|access-date=21 October 2020}}</ref>
+|}
+
+==Support staff changes==
+{| class="wikitable collapsible sortable" style="font-size:95%"
+|-
+!Staff
+!Team
+!Change
+!Role
+!Announcement date
+!Note
+!Ref
+|-
+| [[Jacques Kallis]]
+| rowspan="2" |[[Kolkata Knight Riders]]
+|Parted Ways
+|Head coach
+|14 July 2019
+|Replaced by [[Brendon McCullum]]
+|<ref name="KKRc">{{cite news|url=https://www.thehindu.com/sport/cricket/kkr-parts-ways-with-kallis-katich/article28429561.ece|archive-url=https://web.archive.org/web/20191225022851/https://www.thehindu.com/sport/cricket/kkr-parts-ways-with-kallis-katich/article28429561.ece|url-status=live|archive-date=25 December 2019|title= KKR parts ways with Kallis, Katich |newspaper=The Hindu|date=14 July 2019|url-access=limited|access-date=6 August 2019}}</ref>
+|-
+| [[Simon Katich]]
+|Parted Ways
+|Assistant coach
+|14 July 2019
+|Moved to [[Royal Challengers Bangalore]] replaced by [[Abhishek Nayar]]
+|<ref name="KKRc"/>
+|-
+|-
+| [[Tom Moody]]
+| rowspan="2" |[[Sunrisers Hyderabad]]
+|Parted Ways
+|Head coach
+|19 July 2019
+|Replaced by [[Trevor Bayliss]]
+|<ref name="SRHc">{{cite news|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/sunrisers-hyderabad-rope-in-trevor-bayliss-as-coach/articleshow/70286817.cms|title=Sunrisers Hyderabad rope in Trevor Bayliss as coach|newspaper=Times of India|date=19 July 2019|access-date=6 August 2019}}</ref>
+|-
+| [[Trevor Bayliss]]
+|Appointed 
+|Head coach
+|19 July 2019
+|Replaced [[Tom Moody]]
+|<ref name="SRHc"/>
+|-
+| [[Andrew Leipus]]
+|[[Kolkata Knight Riders]]
+|Resigned
+|Physio
+|19 July 2019
+|Replaced by [[Kamlesh Jain]]
+|<ref>{{cite news|url=https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-physio-andrew-leipus-ends-12-year-stint-with-kkr/articleshow/70293857.cms|title=IPL: Physio Andrew Leipus ends 12-year stint with KKR|newspaper=Times of India|date=19 July 2019|access-date=6 August 2019}}</ref>
+|-
+| [[Patrick Farhart]]
+|[[Delhi Capitals]]
+|Appointed 
+|Head physio
+|2 August 2019
+|Replaced [[Sumeshen Moodley]]
+|<ref>{{cite news|url=https://www.cricbuzz.com/cricket-news/109185/delhi-capitals-appoint-patrick-farhart-as-head-physio|title= Delhi Capitals appoint Patrick Farhart as Head Physio |website=Cricbuzz|date=2 August 2019|access-date=6 August 2019}}</ref>
+|-
+| [[Mike Hesson]]
+| rowspan="4" |[[Kings XI Punjab]]
+|Parted Ways
+|Head coach
+|8 August 2019
+|Replaced by [[Anil Kumble]]
+|<ref>{{cite news|url=https://www.cricbuzz.com/cricket-news/109270/mike-hesson-parts-ways-with-kings-xi-punjab-indian-premier-league-cricket-ipl|title= Mike Hesson parts ways with Kings XI Punjab |website=Cricbuzz|date=8 August 2019|access-date=8 August 2019}}</ref>
+|-
+| [[Sridharan Sriram]]
+|Parted ways
+|Bowling coach
+|23 August 2019
+|Moved to [[Royal Challengers Bangalore]]
+|<ref name="kxip1">{{cite news|url=https://www.hindustantimes.com/cricket/former-india-captain-anil-kumble-in-talks-with-kings-xi-punjab-for-coaching-job-report/story-6zsTL409P2QWxTvt4hSQ5K.html|title=Former India captain Anil Kumble in talks with Kings XI Punjab for coaching job: Report|website=Hindustan Times|date=2 October 2019|access-date=13 October 2019}}</ref>
+|-
+| [[Ryan Harris (cricketer)|Ryan Harris]]
+|Parted ways
+|Bowling coach
+|23 August 2019
+|Replaced by [[Courtney Walsh]]
+|<ref name="kxip1"/>
+|-
+| [[Craig McMillan]]
+|Parted ways
+|Fielding coach
+|23 August 2019
+|Replaced by [[Jonty Rhodes]]
+|<ref name="kxip1"/>
+|-
+| [[Brendon McCullum]]
+|[[Kolkata Knight Riders]]
+|Appointed
+|Head coach
+|15 August 2019
+|Replaced [[Jacques Kallis]]
+|<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/27391339/brendon-mccullum-named-kkr-head-coach|title= Brendon McCullum named KKR head coach |work=ESPNcricinfo|date=15 August 2019|access-date=19 August 2019}}</ref>
+|-
+| [[Simon Helmot]]
+| rowspan="2" |[[Sunrisers Hyderabad]] 
+|Replaced
+|Assistant coach
+|19 August 2019
+|Replaced by [[Brad Haddin]]
+|<ref name="srh2">{{cite news|url=https://www.espncricinfo.com/story/_/id/27418454/sunrisers-hyderabad-rope-brad-haddin-assistant-coach|title= Sunrisers Hyderabad rope in Brad Haddin as assistant coach |work=ESPNcricinfo|date=19 August 2019|access-date=19 August 2019}}</ref>
+|-
+| [[Brad Haddin]]
+|Appointed
+|Assistant coach
+|19 August 2019
+|Replaced [[Simon Helmot]]
+|<ref name="srh2"/>
+|-
+| [[Gary Kirsten]]
+| rowspan="10" |[[Royal Challengers Bangalore]]
+|Parted Ways
+|Head coach
+|23 August 2019
+|Replaced by [[Simon Katich]]
+|<ref name="rcb">{{cite news|url=https://www.espncricinfo.com/story/_/id/27444528/gary-kirsten-ashish-nehra-mike-hesson-simon-katich-in|title= RCB support staff overhaul: Kirsten and Nehra out, Hesson and Katich in |work=ESPNcricinfo|date=23 August 2019|access-date=4 September 2019}}</ref>
+|-
+| [[Ashish Nehra]]
+|Parted Ways
+|Bowling Coach
+|23 August 2019
+|Replaced by [[Adam Griffith]]
+|<ref name="rcb"/>
+|-
+| [[Mike Hesson]]
+|Appointed
+|Director of cricket operations
+|23 August 2019
+|Moved from KXIP
+|<ref name="rcb"/>
+|-
+| [[Simon Katich]]
+|Appointed
+|Head coach
+|23 August 2019
+|Replaced [[Gary Kirsten]] and Moved from KKR
+|<ref name="rcb"/>
+|-
+| [[Adam Griffith]]
+|Appointed
+|Bowling Coach
+|19 September 2019
+|Replaced [[Ashish Nehra]]
+|<ref name="rcb2">{{cite news|url=https://www.hindustantimes.com/cricket/ipl-2020-rcb-induct-sridharan-sriram-shanker-basu-in-support-staff-rejig/story-VXc68J0kUyfDuXBNIPWAPI.html|title= IPL 2020: RCB induct Sridharan Sriram, Shanker Basu in support staff rejig|website=Hindustan Times|date=19 September 2019|access-date=19 September 2019}}</ref>
+|-
+| [[Sridharan Sriram]]
+|Appointed
+|Batting and Spin Bowling Coach
+|19 September 2019
+|Moved from Kings XI Punjab
+|<ref name="rcb2"/>
+|-
+| [[Basu Shanker]]
+|Appointed
+|Strength and conditioning Coach
+|19 September 2019
+|
+|<ref name="rcb2"/>
+|-
+| [[Soumyadeep Pyne]]
+|Appointed
+|Team Manager
+|19 September 2019
+|
+|<ref name="rcb2"/>
+|-
+| [[Malolan Rangarajan]]
+|Appointed
+|Head of Scouting
+|19 September 2019
+|
+|<ref name="rcb2"/>
+|-
+| [[Evan Speechly]]
+|Appointed
+|Physio
+|19 September 2019
+|
+|<ref name="rcb2"/>
+|-
+| [[Abhishek Nayar]]
+| rowspan="4" |[[Kolkata Knight Riders]]
+|promoted as assistant coach
+|Mentor
+|5 October 2019
+|Replaced by [[David Hussey]]
+|<ref name="KKR2">{{cite news|url=https://www.espncricinfo.com/story/_/id/27771134/david-hussey-kyle-mills-join-kolkata-knight-riders-support-staff|title= David Hussey, Kyle Mills join Kolkata Knight Riders support staff |work=ESPNcricinfo|date=5 October 2019 |access-date=5 October 2019}}</ref>
+|-
+| [[Omkar Salvi]]
+|Removed
+|Bowling Coach
+|5 October 2019
+|Replaced by [[Kyle Mills]]
+|<ref name="KKR2"/>
+|-
+| [[David Hussey]]
+|Appointed
+|Chief Mentor 
+|5 October 2019
+|Replaced [[Abhishek Nayar]]
+|<ref name="KKR2"/>
+|-
+| [[Kyle Mills]]
+|Appointed
+|Bowling Coach
+|5 October 2019
+|Replaced [[Omkar Salvi]]
+|<ref name="KKR2"/>
+|-
+| [[Anil Kumble]]
+| rowspan="2" | [[Kings XI Punjab]]
+|Appointed
+|Head coach and Director of Cricket Operations
+|11 October 2019
+|Replaced [[Mike Hesson]] for role of Head Coach
+|<ref>{{cite news|url=https://www.espncricinfo.com/story/_/id/27818751/anil-kumble-appointed-kings-xi-punjab-head-coach|title=Anil Kumble appointed Kings XI Punjab head coach |work=ESPNcricinfo|date=11 October 2019 |access-date=14 October 2019}}</ref><ref name="KXIP2">{{cite news|url=http://timesofindia.indiatimes.com/articleshow/71534650.cms|title=Kings XI Punjab hand over coaching reins to Anil Kumble |website=Times of India|date=11 October 2019 |access-date=14 October 2019}}</ref>
+|-
+|  [[Jonty Rhodes]]
+|Appointed
+| Fielding Coach
+|11 October 2019
+|Replaced [[Craig McMillan]]
+|<ref name="KXIP2"/>
+|-
+|  [[Sourav Ganguly]]
+| [[Delhi Capitals]]
+|Parted ways
+| Advisor
+|15 October 2019
+|Became president of BCCI 
+|<ref>{{cite web|url=https://cricketaddictor.com/cricket/sourav-ganguly-bccis-president-elect-set-to-leave-ipl-franchise-delhi-capitals/|title=Saurav Ganguly BCCI's President elect set to leave IPL franchise|work=Cricket Addictor|date=15 October 2019|access-date=15 October 2019}}</ref>
+|-
+|  [[Navnita Gautam]]
+| [[Royal Challengers Bangalore]]
+| Appointed
+| Massage therapist
+| 17 October 2019
+|Replaced [[Ramesh Mane]]
+|<ref>{{cite web|url=https://www.espncricinfo.com/story/_/id/27870250/navnita-gautam-joins-rcb-becomes-first-woman-support-staffer-ipl|title=Navnita Gautam joins RCB, rare woman support staffer in IPL|work=ESPNcricinfo|date=18 October 2019|access-date=4 November 2019}}</ref>
+|-
+|  [[Paddy Upton]]
+| rowspan="2" | [[Rajasthan Royals]]
+| Parted ways
+| Head coach
+| 21 October 2019
+| Replaced by [[Andrew McDonald (cricketer)|Andrew McDonald]]
+|<ref name="RR1">{{cite web|url=https://www.espncricinfo.com/story/_/id/27893248/andrew-mcdonald-appointed-rajasthan-royals-head-coach|title=Andrew McDonald appointed Rajasthan Royals head coach|work=ESPNcricinfo|date=21 October 2019|access-date=21 October 2019}}</ref>
+|-
+|  [[Andrew McDonald (cricketer)|Andrew McDonald]]
+| Appointed
+| Head coach
+| 21 October 2019
+| Replaced [[Paddy Upton]]
+|<ref name="RR1"/>
+|-
+|  [[Pravin Amre]]
+| rowspan="2" | [[Delhi Capitals]]
+| Parted Ways
+| Talent Scout
+| 21 October 2019
+| Replaced by [[Vijay Dahiya]]
+|<ref name="RR1"/>
+|-
+|  [[Vijay Dahiya]]
+| Appointed
+| Head talent scout
+|21 October 2019
+|Replaced [[Pravin Amre]]
+|<ref name="RR1"/>
+|-
+|  [[Andy Flower]]
+| [[Kings XI Punjab]]
+| Appointed
+| Assistant Coach
+| 19 December 2019
+| 
+|
+|-
+|  [[Wasim Jaffer]]
+| [[Kings XI Punjab]]
+| Appointed
+| Batting Coach
+| 19 December 2019
+| Replaced [[Sridharan Sriram]]
+|<ref>{{cite web|url=https://indianexpress.com/article/sports/ipl/ipl-2020-wasim-jaffer-appointed-as-kxip-batting-coach-6174400/|title=IPL 2020: Wasim Jaffer appointed as KXIP batting coach|access-date=2019-12-25}}</ref>
+|-
+|  [[Pravin Amre]]
+| [[Mumbai Indians]]
+| Appointed
+| Talent Scout
+| 19 December 2019
+|
+|
+|-
+|  [[Ish Sodhi]]
+| rowspan="3" | [[Rajasthan Royals]]
+| Appointed
+| Spin Consultant and operations executive
+| 2 January 2020
+|
+| <ref>{{cite web|url=https://www.hindustantimes.com/cricket/amre-to-coach-mumbai-indians-this-season/story-e8M0BiIcmlZJ9WFfqzYX2L.html|title=Amre to coach Mumbai Indians this season|access-date=2019-12-25}}</ref>
+|-
+|  [[Steffan Jones]]
+| parted ways
+| Fast bowling coach
+| 20 January 2020
+| Replaced by [[Rob Cassell]]
+| <ref name="CassellJones">{{cite web|url=https://www.cricketireland.ie/news/article/rob-cassell-to-leave|title=Rob Cassell to leave Cricket Ireland and take up role in IPL|access-date=23 Jan 2020}}</ref>
+|-
+|  [[Rob Cassell]]
+| Appointed
+| Fast bowling coach
+| 23 January 2020
+| Replaced [[Steffan Jones]]
+| <ref name="CassellJones" />
+|-
+| [[James Foster (cricketer, born 1980)|James Foster]]
+| [[Kolkata Knight Riders]]
+| Appointed
+| Fielding coach
+| 9 February 2020
+|Replaced [[Subhadeep Ghosh]]
+|<ref>{{cite web|url=https://www.thehindu.com/sport/cricket/james-foster-appointed-kolkata-knight-riders-fielding-coach-for-ipl-2020/article30783046.ece |archive-url=https://web.archive.org/web/20200211152234/https://www.thehindu.com/sport/cricket/james-foster-appointed-kolkata-knight-riders-fielding-coach-for-ipl-2020/article30783046.ece |url-status=live |archive-date=11 February 2020 | title=James Foster appointed Kolkata Knight Riders fielding coach for IPL 2020 |url-access=limited |access-date=19 June 2020}}</ref>
+|-
+| [[Ryan Harris (cricketer)|Ryan Harris]]
+|[[Delhi Capitals]]
+|Appointed
+|Fast bowling Coach
+|25 August 2020
+|Replace [[James Hopes]]
+|<ref>{{cite web|url=https://sportstar.thehindu.com/cricket/ipl-2020-ryan-harris-joins-delhi-capitals-as-new-bowling-coach/article32435445.ece | title=IPL 2020: Ryan Harris joins Delhi Capitals as new bowling coach|access-date=25 Aug 2020}}</ref>
+|-
+| [[Pravin Tambe]]
+| [[Kolkata Knight Riders]]
+| Appointed
+| Spin Consultant and operations executive
+| 13 September 2020
+|Replaced [[Carl Crowe]]
+|<ref>{{cite web|url=https://www.indiatoday.in/sports/cricket/story/ipl-2020-pravin-tambe-to-join-kolkata-knight-riders-set-up-tkr-cpl-venky-more-1721368-2020-09-13 | title=IPL 2020: Pravin Tambe joining Kolkata Knight Riders set-up on popular demand, confirms CEO Venky Mysore|access-date=13 Sep 2020}}</ref>
+|}
+
+==References==
+{{Reflist|refs=
+<ref name=article29991128>{{cite web|url=https://sportstar.thehindu.com/cricket/ipl/ipl-2020-all-you-need-to-know-about-players-released-retained-by-teams-slots-left-and-purse-available/article29991128.ece|title=IPL 2020: Complete list of players released, retained by teams, slots left and purse available|access-date=2019-12-25}}</ref>
+}}
+
+==External links==
+{{2020 Indian Premier League}}
+{{Indian Premier League}}
+
+[[Category:Indian Premier League personnel changes]]
+[[Category:2020 Indian Premier League]]
+[[Category:Cricket player auction lists]]

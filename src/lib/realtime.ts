@@ -1,0 +1,89 @@
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+
+type Listener = (payload: string) => void;
+
+const globalForBus = globalThis as unknown as {
+  __iplRoomListeners?: Map<string, Set<Listener>>;
+  __supabaseAdmin?: SupabaseClient;
+};
+
+function getListenersMap(): Map<string, Set<Listener>> {
+  if (!globalForBus.__iplRoomListeners) {
+    globalForBus.__iplRoomListeners = new Map();
+  }
+  return globalForBus.__iplRoomListeners;
+}
+
+export function isSupabaseRealtimeEnabled(): boolean {
+  return Boolean(
+    process.env.NEXT_PUBLIC_SUPABASE_URL &&
+      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+      process.env.SUPABASE_SERVICE_ROLE_KEY
+  );
+}
+
+function getSupabaseAdmin(): SupabaseClient | null {
+  if (!isSupabaseRealtimeEnabled()) return null;
+  if (!globalForBus.__supabaseAdmin) {
+    globalForBus.__supabaseAdmin = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!,
+      { auth: { persistSession: false } }
+    );
+  }
+  return globalForBus.__supabaseAdmin;
+}
+
+export function subscribeRoomEvents(roomCode: string, listener: Listener): () => void {
+  const code = roomCode.toUpperCase();
+  const map = getListenersMap();
+  let set = map.get(code);
+  if (!set) {
+    set = new Set();
+    map.set(code, set);
+  }
+  set.add(listener);
+  return () => {
+    const existing = map.get(code);
+    if (existing) {
+      existing.delete(listener);
+      if (existing.size === 0) map.delete(code);
+    }
+  };
+}
+
+export async function broadcastRoomUpdate(
+  roomCode: string,
+  event: { type: string; lotVersion?: number; message?: string; deleted?: boolean }
+): Promise<void> {
+  const code = roomCode.toUpperCase();
+  const payload = JSON.stringify({ ...event, serverNowMs: Date.now() });
+
+  // Local SSE listeners
+  const set = getListenersMap().get(code);
+  if (set) {
+    for (const listener of set) {
+      try {
+        listener(payload);
+      } catch {
+        // Ignore disconnected stream errors
+      }
+    }
+  }
+
+  // Production Supabase Realtime Broadcast
+  const supabase = getSupabaseAdmin();
+  if (supabase) {
+    try {
+      const channel = supabase.channel(`room:${code}`);
+      await channel.send({
+        type: 'broadcast',
+        event: 'room_update',
+        payload: { ...event, serverNowMs: Date.now() },
+      });
+      await supabase.removeChannel(channel);
+    } catch {
+      // Clients also reconcile via periodic heartbeat/snapshot fetch
+    }
+  }
+}
