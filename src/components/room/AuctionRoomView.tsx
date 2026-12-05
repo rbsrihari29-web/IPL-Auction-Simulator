@@ -28,16 +28,97 @@ import {
 import type { RoomSnapshot } from '@/types/auction';
 import { Badge, Button, Card, Input } from '@/components/ui/primitives';
 
+function computeCountdownSec(
+  isPaused: boolean,
+  phaseExpiresAtMs: number | null,
+  remainingMsOnPause: number | null,
+  clockOffsetMs: number
+): number {
+  if (isPaused) {
+    return Math.max(0, Math.ceil((remainingMsOnPause ?? 0) / 1000));
+  }
+  if (!phaseExpiresAtMs) return 0;
+  const diff = Math.max(0, phaseExpiresAtMs - (Date.now() + clockOffsetMs));
+  return Math.max(0, Math.ceil(diff / 1000));
+}
+
+function useCountdownSeconds(
+  isPaused: boolean,
+  phaseExpiresAtMs: number | null,
+  remainingMsOnPause: number | null,
+  clockOffsetMs: number
+): number {
+  const [sec, setSec] = useState<number>(() =>
+    computeCountdownSec(isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs)
+  );
+
+  useEffect(() => {
+    setSec(computeCountdownSec(isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs));
+    if (isPaused || !phaseExpiresAtMs) return;
+
+    const id = setInterval(() => {
+      const next = computeCountdownSec(isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs);
+      setSec((prev) => (prev === next ? prev : next));
+    }, 100);
+    return () => clearInterval(id);
+  }, [isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs]);
+
+  return sec;
+}
+
+function AuctionCountdownBadge({
+  isPaused,
+  phaseExpiresAtMs,
+  remainingMsOnPause,
+  clockOffsetMs,
+}: {
+  isPaused: boolean;
+  phaseExpiresAtMs: number | null;
+  remainingMsOnPause: number | null;
+  clockOffsetMs: number;
+}) {
+  const sec = useCountdownSeconds(isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs);
+  return (
+    <div
+      className={`flex items-center gap-2 rounded-xl border px-3.5 py-1.5 font-mono text-2xl font-bold tabular-nums ${
+        isPaused
+          ? 'border-amber-500/40 bg-amber-500/10 text-amber-300'
+          : sec <= 3
+            ? 'border-red-500/50 bg-red-500/15 text-red-400'
+            : 'border-slate-700 bg-slate-900 text-white'
+      }`}
+    >
+      <Clock className="h-5 w-5" />
+      {isPaused ? 'PAUSED' : `${sec}s`}
+    </div>
+  );
+}
+
+function AuctionCountdownInline({
+  isPaused,
+  phaseExpiresAtMs,
+  remainingMsOnPause,
+  clockOffsetMs,
+}: {
+  isPaused: boolean;
+  phaseExpiresAtMs: number | null;
+  remainingMsOnPause: number | null;
+  clockOffsetMs: number;
+}) {
+  const sec = useCountdownSeconds(isPaused, phaseExpiresAtMs, remainingMsOnPause, clockOffsetMs);
+  return <>{sec}s to decide</>;
+}
+
 export function AuctionRoomView({
   snapshot,
-  remainingMs,
+  clockOffsetMs,
   statusBanner,
   connectionState,
   onSnapshot,
   onBanner,
 }: {
   snapshot: RoomSnapshot;
-  remainingMs: number;
+  clockOffsetMs: number;
   statusBanner: string | null;
   connectionState: 'connected' | 'reconnecting';
   onSnapshot: (s: RoomSnapshot) => void;
@@ -46,6 +127,7 @@ export function AuctionRoomView({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [poolFilter, setPoolFilter] = useState<'ALL' | 'UPCOMING' | 'SOLD' | 'UNSOLD'>('ALL');
+  const [showAllPool, setShowAllPool] = useState(false);
   const [showTeamsModal, setShowTeamsModal] = useState(false);
   const [confirmEndOpen, setConfirmEndOpen] = useState(false);
   const [counterInputCr, setCounterInputCr] = useState('');
@@ -102,7 +184,6 @@ export function AuctionRoomView({
   const rtmEligibleTeam = teams.find((t) => t.id === room.rtmEligibleTeamId);
 
   const limits = getRuleProfile(room.format).squadLimits;
-  const remainingSecDisplay = Math.max(0, Math.ceil(remainingMs / 1000));
   const iHaveSkipped = Boolean(myTeam && skippedTeamIds.includes(myTeam.id));
   const iAmHighestBidder = Boolean(myTeam && room.currentBidderTeamId === myTeam.id);
 
@@ -134,6 +215,16 @@ export function AuctionRoomView({
     }
     return queue;
   }, [queue, poolFilter]);
+
+  const visibleQueue = useMemo(() => {
+    if (showAllPool || filteredQueue.length <= 80) return filteredQueue;
+    const curIdx = filteredQueue.findIndex((p) => p.status === 'CURRENT');
+    if (curIdx > 10) {
+      const start = Math.max(0, curIdx - 10);
+      return filteredQueue.slice(start, start + 80);
+    }
+    return filteredQueue.slice(0, 80);
+  }, [filteredQueue, showAllPool]);
 
   async function handleBid() {
     unlockAudioContext();
@@ -566,18 +657,12 @@ export function AuctionRoomView({
                     </Badge>
                   </div>
 
-                  <div
-                    className={`flex items-center gap-2 rounded-xl border px-3.5 py-1.5 font-mono text-2xl font-bold tabular-nums ${
-                      room.isPaused
-                        ? 'border-amber-500/40 bg-amber-500/10 text-amber-300'
-                        : remainingSecDisplay <= 3
-                          ? 'border-red-500/50 bg-red-500/15 text-red-400'
-                          : 'border-slate-700 bg-slate-900 text-white'
-                    }`}
-                  >
-                    <Clock className="h-5 w-5" />
-                    {room.isPaused ? 'PAUSED' : `${remainingSecDisplay}s`}
-                  </div>
+                  <AuctionCountdownBadge
+                    isPaused={room.isPaused}
+                    phaseExpiresAtMs={room.phaseExpiresAtMs}
+                    remainingMsOnPause={room.remainingMsOnPause}
+                    clockOffsetMs={clockOffsetMs}
+                  />
                 </div>
 
                 {/* Current Player Card (Strictly Allowed Fields Only) */}
@@ -700,7 +785,12 @@ export function AuctionRoomView({
                         Right To Match (RTM)
                       </span>
                       <span className="font-mono text-xs text-amber-200">
-                        {remainingSecDisplay}s to decide
+                        <AuctionCountdownInline
+                          isPaused={room.isPaused}
+                          phaseExpiresAtMs={room.phaseExpiresAtMs}
+                          remainingMsOnPause={room.remainingMsOnPause}
+                          clockOffsetMs={clockOffsetMs}
+                        />
                       </span>
                     </div>
 
@@ -855,7 +945,7 @@ export function AuctionRoomView({
           </div>
 
           <div className="flex-1 space-y-1.5 overflow-y-auto pr-1">
-            {filteredQueue.map((p) => {
+            {visibleQueue.map((p) => {
               const isCurrent = p.status === 'CURRENT';
               return (
                 <div
@@ -903,6 +993,17 @@ export function AuctionRoomView({
                 </div>
               );
             })}
+            {filteredQueue.length > 80 && (
+              <button
+                type="button"
+                onClick={() => setShowAllPool((v) => !v)}
+                className="w-full rounded-lg border border-slate-800 bg-slate-900/70 py-2 text-center text-xs font-medium text-amber-300 hover:bg-slate-800"
+              >
+                {showAllPool
+                  ? 'Show focused 80 around current lot'
+                  : `Show all ${filteredQueue.length} players`}
+              </button>
+            )}
           </div>
         </Card>
       </main>

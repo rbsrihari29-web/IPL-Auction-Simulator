@@ -105,35 +105,53 @@ export async function cleanupExpiredRooms(): Promise<number> {
   return res.rowCount;
 }
 
-async function buildRoomSnapshotTx(
-  client: DbClient,
-  roomId: string,
-  participantId: string
-): Promise<RoomSnapshot> {
-  const roomRes = await client.query<RoomRow>('SELECT * FROM rooms WHERE id = $1', [roomId]);
-  if (roomRes.rows.length === 0) {
-    throw new AuctionServiceError('Auction room not found or has closed.', 404);
+const globalSeasonNotes = globalThis as unknown as {
+  __iplSeasonNoteCache?: Map<number, string | null>;
+};
+
+function getSeasonNoteCache(): Map<number, string | null> {
+  if (!globalSeasonNotes.__iplSeasonNoteCache) {
+    globalSeasonNotes.__iplSeasonNoteCache = new Map();
   }
-  const room = roomRes.rows[0];
+  return globalSeasonNotes.__iplSeasonNoteCache;
+}
 
-  const seasonRes = await client.query<{ pool_coverage_status: string; notes: string | null }>(
-    'SELECT pool_coverage_status, notes FROM historical_seasons WHERE season_year = $1',
-    [room.season_year]
-  );
-  const seasonNote = seasonRes.rows[0]?.notes ?? null;
+type QueryExecutor = <T = Record<string, unknown>>(
+  sql: string,
+  params?: unknown[]
+) => Promise<{ rows: T[]; rowCount: number }>;
 
-  const partRes = await client.query<{
+async function loadRoomSnapshotWithExecutor(
+  exec: QueryExecutor,
+  room: RoomRow,
+  participantId: string,
+  parallel: boolean
+): Promise<RoomSnapshot> {
+  const roomId = room.id;
+  const noteCache = getSeasonNoteCache();
+  let seasonNote: string | null | undefined = noteCache.get(room.season_year);
+
+  const loadSeasonNote = async (): Promise<string | null> => {
+    if (seasonNote !== undefined) return seasonNote;
+    const seasonRes = await exec<{ pool_coverage_status: string; notes: string | null }>(
+      'SELECT pool_coverage_status, notes FROM historical_seasons WHERE season_year = $1',
+      [room.season_year]
+    );
+    const note = seasonRes.rows[0]?.notes ?? null;
+    if (seasonRes.rows.length > 0) {
+      noteCache.set(room.season_year, note);
+    }
+    return note;
+  };
+
+  type PartRow = {
     id: string;
     display_name: string;
     is_admin: boolean;
     is_ready: boolean;
     is_connected: boolean;
-  }>(
-    'SELECT id, display_name, is_admin, is_ready, is_connected FROM room_participants WHERE room_id = $1 ORDER BY created_at ASC',
-    [roomId]
-  );
-
-  const teamRes = await client.query<{
+  };
+  type TeamRow = {
     id: string;
     franchise_id: string;
     display_name: string;
@@ -150,9 +168,8 @@ async function buildRoomSnapshotTx(
     rtm_cards_total: number;
     rtm_cards_remaining: number;
     retentions_locked: boolean;
-  }>('SELECT * FROM room_teams WHERE room_id = $1 ORDER BY display_name ASC', [roomId]);
-
-  const squadRes = await client.query<{
+  };
+  type SquadRow = {
     id: string;
     team_id: string;
     player_id: string;
@@ -163,10 +180,76 @@ async function buildRoomSnapshotTx(
     is_capped: boolean;
     price_lakhs: number;
     acquired_via: 'RETENTION' | 'AUCTION' | 'RTM' | 'AI_FILL';
-  }>(
-    'SELECT * FROM team_squad_players WHERE room_id = $1 ORDER BY acquired_at ASC',
-    [roomId]
-  );
+  };
+  type QueuePlayerRow = {
+    id: string;
+    pool_entry_id: string;
+    player_id: string;
+    full_name: string;
+    nationality: string;
+    is_overseas: boolean;
+    primary_role: PlayerRole;
+    base_price_lakhs: number;
+    is_capped: boolean;
+    is_marquee: boolean;
+    auction_set: string | null;
+    previous_franchise_id: string | null;
+    queue_order: number;
+    status: 'AVAILABLE' | 'CURRENT' | 'SOLD' | 'UNSOLD' | 'RETAINED';
+    sold_to_team_id: string | null;
+    sold_price_lakhs: number | null;
+    acquired_via: string | null;
+  };
+
+  const qPart = () =>
+    exec<PartRow>(
+      'SELECT id, display_name, is_admin, is_ready, is_connected FROM room_participants WHERE room_id = $1 ORDER BY created_at ASC',
+      [roomId]
+    );
+  const qTeam = () =>
+    exec<TeamRow>('SELECT * FROM room_teams WHERE room_id = $1 ORDER BY display_name ASC', [
+      roomId,
+    ]);
+  const qSquad = () =>
+    exec<SquadRow>(
+      'SELECT * FROM team_squad_players WHERE room_id = $1 ORDER BY acquired_at ASC',
+      [roomId]
+    );
+  const qPlayers = () =>
+    exec<QueuePlayerRow>(
+      'SELECT * FROM room_players WHERE room_id = $1 ORDER BY queue_order ASC',
+      [roomId]
+    );
+  const qSkips = () =>
+    exec<{ team_id: string }>(
+      'SELECT team_id FROM room_lot_skips WHERE room_id = $1 AND lot_index = $2',
+      [roomId, room.current_lot_index]
+    );
+
+  let resolvedNote: string | null;
+  let partRes: { rows: PartRow[] };
+  let teamRes: { rows: TeamRow[] };
+  let squadRes: { rows: SquadRow[] };
+  let playersRes: { rows: QueuePlayerRow[] };
+  let skipRes: { rows: { team_id: string }[] };
+
+  if (parallel) {
+    [resolvedNote, partRes, teamRes, squadRes, playersRes, skipRes] = await Promise.all([
+      loadSeasonNote(),
+      qPart(),
+      qTeam(),
+      qSquad(),
+      qPlayers(),
+      qSkips(),
+    ]);
+  } else {
+    resolvedNote = await loadSeasonNote();
+    partRes = await qPart();
+    teamRes = await qTeam();
+    squadRes = await qSquad();
+    playersRes = await qPlayers();
+    skipRes = await qSkips();
+  }
 
   const squadByTeam = new Map<string, SquadPlayerDTO[]>();
   for (const s of squadRes.rows) {
@@ -234,26 +317,6 @@ async function buildRoomSnapshotTx(
     throw new AuctionServiceError('Unauthorized participant.', 401);
   }
 
-  const playersRes = await client.query<{
-    id: string;
-    pool_entry_id: string;
-    player_id: string;
-    full_name: string;
-    nationality: string;
-    is_overseas: boolean;
-    primary_role: PlayerRole;
-    base_price_lakhs: number;
-    is_capped: boolean;
-    is_marquee: boolean;
-    auction_set: string | null;
-    previous_franchise_id: string | null;
-    queue_order: number;
-    status: 'AVAILABLE' | 'CURRENT' | 'SOLD' | 'UNSOLD' | 'RETAINED';
-    sold_to_team_id: string | null;
-    sold_price_lakhs: number | null;
-    acquired_via: string | null;
-  }>('SELECT * FROM room_players WHERE room_id = $1 ORDER BY queue_order ASC', [roomId]);
-
   const queue: RoomPlayerDTO[] = playersRes.rows.map((p) => ({
     id: p.id,
     poolEntryId: p.pool_entry_id,
@@ -280,17 +343,12 @@ async function buildRoomSnapshotTx(
 
   const currentPlayer = queue.find((q) => q.status === 'CURRENT') ?? null;
 
-  const skipRes = await client.query<{ team_id: string }>(
-    'SELECT team_id FROM room_lot_skips WHERE room_id = $1 AND lot_index = $2',
-    [roomId, room.current_lot_index]
-  );
-
   // Eligible retentions for my claimed franchise (during LOBBY or RETENTION)
   let myEligibleRetentions: PreviousSquadEligiblePlayerDTO[] = [];
   let mySelectedRetentionIds: string[] = [];
   const myTeam = teams.find((t) => t.id === mePart.claimedTeamId);
   if (myTeam && (room.status === 'LOBBY' || room.status === 'RETENTION')) {
-    const prevRes = await client.query<{
+    type PrevRow = {
       player_id: string;
       full_name: string;
       nationality: string;
@@ -299,22 +357,37 @@ async function buildRoomSnapshotTx(
       is_capped: boolean;
       contract_salary_lakhs: number;
       salary_status: 'verified' | 'reported' | 'estimated';
-    }>(
-      `SELECT
-         ps.player_id,
-         hp.full_name,
-         hp.nationality,
-         hp.is_overseas,
-         hp.primary_role,
-         ps.is_capped,
-         ps.contract_salary_lakhs,
-         ps.salary_status
-       FROM previous_season_squads ps
-       JOIN historical_players hp ON hp.id = ps.player_id
-       WHERE ps.auction_year = $1 AND ps.franchise_id = $2
-       ORDER BY ps.contract_salary_lakhs DESC, hp.full_name ASC`,
-      [room.season_year, myTeam.franchiseId]
-    );
+    };
+    const qPrev = () =>
+      exec<PrevRow>(
+        `SELECT
+           ps.player_id,
+           hp.full_name,
+           hp.nationality,
+           hp.is_overseas,
+           hp.primary_role,
+           ps.is_capped,
+           ps.contract_salary_lakhs,
+           ps.salary_status
+         FROM previous_season_squads ps
+         JOIN historical_players hp ON hp.id = ps.player_id
+         WHERE ps.auction_year = $1 AND ps.franchise_id = $2
+         ORDER BY ps.contract_salary_lakhs DESC, hp.full_name ASC`,
+        [room.season_year, myTeam.franchiseId]
+      );
+    const qSel = () =>
+      exec<{ player_id: string }>(
+        `SELECT player_id
+         FROM room_retentions
+         WHERE room_id = $1 AND team_id = $2
+         ORDER BY retention_slot ASC NULLS LAST, created_at ASC`,
+        [roomId, myTeam.id]
+      );
+
+    const [prevRes, selRes] = parallel
+      ? await Promise.all([qPrev(), qSel()])
+      : [await qPrev(), await qSel()];
+
     myEligibleRetentions = prevRes.rows.map((r) => ({
       playerId: r.player_id,
       fullName: r.full_name,
@@ -325,14 +398,6 @@ async function buildRoomSnapshotTx(
       contractSalaryLakhs: r.contract_salary_lakhs,
       salaryStatus: r.salary_status,
     }));
-
-    const selRes = await client.query<{ player_id: string }>(
-      `SELECT player_id
-       FROM room_retentions
-       WHERE room_id = $1 AND team_id = $2
-       ORDER BY retention_slot ASC NULLS LAST, created_at ASC`,
-      [roomId, myTeam.id]
-    );
     mySelectedRetentionIds = selRes.rows.map((r) => r.player_id);
   }
 
@@ -364,7 +429,7 @@ async function buildRoomSnapshotTx(
       phaseStartedAtMs: toMs(room.phase_started_at),
       phaseExpiresAtMs: toMs(room.phase_expires_at),
       remainingMsOnPause: room.remaining_ms_on_pause,
-      poolCoverageNote: seasonNote,
+      poolCoverageNote: resolvedNote,
     },
     me: {
       participantId: mePart.id,
@@ -382,21 +447,35 @@ async function buildRoomSnapshotTx(
   };
 }
 
+async function buildRoomSnapshotTx(
+  client: DbClient,
+  roomId: string,
+  participantId: string
+): Promise<RoomSnapshot> {
+  const roomRes = await client.query<RoomRow>('SELECT * FROM rooms WHERE id = $1', [roomId]);
+  if (roomRes.rows.length === 0) {
+    throw new AuctionServiceError('Auction room not found or has closed.', 404);
+  }
+  return loadRoomSnapshotWithExecutor(
+    (sql, params) => client.query(sql, params),
+    roomRes.rows[0],
+    participantId,
+    false
+  );
+}
+
 export async function getRoomSnapshot(
   roomCode: string,
   participantId: string
 ): Promise<RoomSnapshot> {
-  await ensureHistoricalDataSeeded();
-  return runInTransaction(async (client) => {
-    const res = await client.query<{ id: string }>(
-      'SELECT id FROM rooms WHERE room_code = $1',
-      [roomCode.toUpperCase()]
-    );
-    if (res.rows.length === 0) {
-      throw new AuctionServiceError('Room not found or has closed.', 404);
-    }
-    return buildRoomSnapshotTx(client, res.rows[0].id, participantId);
-  });
+  const res = await dbQuery<RoomRow>(
+    'SELECT * FROM rooms WHERE room_code = $1',
+    [roomCode.toUpperCase()]
+  );
+  if (res.rows.length === 0) {
+    throw new AuctionServiceError('Room not found or has closed.', 404);
+  }
+  return loadRoomSnapshotWithExecutor(dbQuery, res.rows[0], participantId, true);
 }
 
 export async function createRoom(params: {

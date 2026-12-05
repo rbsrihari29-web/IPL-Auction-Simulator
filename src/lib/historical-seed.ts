@@ -92,28 +92,28 @@ export async function ensureHistoricalDataSeeded(): Promise<void> {
     globalSeedState.__iplSeedPromise = (async () => {
       const dataset = loadHistoricalDatasetFromDisk();
 
-      const existing = await dbQuery<{ cnt: string | number }>(
-        'SELECT COUNT(*) AS cnt FROM historical_seasons'
+      const countsRes = await dbQuery<{
+        seasons_cnt: string | number;
+        prev_cnt: string | number;
+        pool_cnt: string | number;
+        players_cnt: string | number;
+        rules_cnt: string | number;
+      }>(
+        `SELECT
+           (SELECT COUNT(*) FROM historical_seasons) AS seasons_cnt,
+           (SELECT COUNT(*) FROM previous_season_squads) AS prev_cnt,
+           (SELECT COUNT(*) FROM historical_auction_pools) AS pool_cnt,
+           (SELECT COUNT(*) FROM historical_players) AS players_cnt,
+           (SELECT COUNT(*) FROM auction_rule_configs) AS rules_cnt`
       );
-      const prevCntRes = await dbQuery<{ cnt: string | number }>(
-        'SELECT COUNT(*) AS cnt FROM previous_season_squads'
-      );
-      const poolCntRes = await dbQuery<{ cnt: string | number }>(
-        'SELECT COUNT(*) AS cnt FROM historical_auction_pools'
-      );
-      const playerCntRes = await dbQuery<{ cnt: string | number }>(
-        'SELECT COUNT(*) AS cnt FROM historical_players'
-      );
-      const ruleCnt = await dbQuery<{ cnt: string | number }>(
-        'SELECT COUNT(*) AS cnt FROM auction_rule_configs'
-      );
+      const counts = countsRes.rows[0];
 
       if (
-        Number(existing.rows[0]?.cnt ?? 0) >= 19 &&
-        Number(ruleCnt.rows[0]?.cnt ?? 0) >= 2 &&
-        Number(prevCntRes.rows[0]?.cnt ?? 0) === dataset.previousSeasonSquads.length &&
-        Number(poolCntRes.rows[0]?.cnt ?? 0) === dataset.auctionPools.length &&
-        Number(playerCntRes.rows[0]?.cnt ?? 0) === dataset.players.length
+        Number(counts?.seasons_cnt ?? 0) >= 19 &&
+        Number(counts?.rules_cnt ?? 0) >= 2 &&
+        Number(counts?.prev_cnt ?? 0) === dataset.previousSeasonSquads.length &&
+        Number(counts?.pool_cnt ?? 0) === dataset.auctionPools.length &&
+        Number(counts?.players_cnt ?? 0) === dataset.players.length
       ) {
         return;
       }
@@ -295,7 +295,10 @@ export async function ensureHistoricalDataSeeded(): Promise<void> {
           );
         }
       });
-    })();
+    })().catch((err) => {
+      globalSeedState.__iplSeedPromise = undefined;
+      throw err;
+    });
   }
   return globalSeedState.__iplSeedPromise;
 }

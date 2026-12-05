@@ -21,25 +21,54 @@ export default function RoomPage({
   const [error, setError] = useState<string | null>(null);
   const [statusBanner, setStatusBanner] = useState<string | null>(null);
   const [connectionState, setConnectionState] = useState<'connected' | 'reconnecting'>('connected');
-  const [remainingMs, setRemainingMs] = useState<number>(0);
+  const [clockOffsetMs, setClockOffsetMs] = useState<number>(0);
 
   const clockOffsetRef = useRef<number>(0);
+  const bestRttRef = useRef<number>(Infinity);
+  const fetchInFlightRef = useRef<boolean>(false);
   const tickInFlightRef = useRef<boolean>(false);
+  const lastTickAttemptAtRef = useRef<number>(0);
   const lastAiTriggeredVersionRef = useRef<number>(0);
 
   useEffect(() => {
     params.then((p) => setRoomCode(p.code.toUpperCase()));
   }, [params]);
 
-  const applySnapshot = useCallback((next: RoomSnapshot) => {
-    clockOffsetRef.current = next.serverNowMs - Date.now();
-    setSnapshot(next);
-  }, []);
+  const applySnapshot = useCallback(
+    (next: RoomSnapshot, timing?: { reqStartMs: number; reqEndMs: number }) => {
+      if (timing) {
+        const rtt = Math.max(0, timing.reqEndMs - timing.reqStartMs);
+        const estimatedClientMid = timing.reqStartMs + rtt / 2;
+        const sampleOffset = next.serverNowMs - estimatedClientMid;
+        // Prefer low-latency samples so slow network spikes never skew the countdown clock
+        if (bestRttRef.current === Infinity || rtt <= bestRttRef.current + 150) {
+          bestRttRef.current = Math.min(bestRttRef.current, rtt);
+          clockOffsetRef.current = sampleOffset;
+          setClockOffsetMs(sampleOffset);
+        }
+      } else if (bestRttRef.current === Infinity) {
+        const fallbackOffset = next.serverNowMs - Date.now();
+        clockOffsetRef.current = fallbackOffset;
+        setClockOffsetMs(fallbackOffset);
+      }
+
+      setSnapshot((prev) => {
+        if (prev && prev.room.id === next.room.id && next.room.lotVersion < prev.room.lotVersion) {
+          return prev;
+        }
+        return next;
+      });
+    },
+    []
+  );
 
   const fetchLatestSnapshot = useCallback(async () => {
-    if (!roomCode) return;
+    if (!roomCode || fetchInFlightRef.current) return;
+    fetchInFlightRef.current = true;
+    const reqStartMs = Date.now();
     try {
       const res = await fetch(`/api/rooms/${roomCode}`, { cache: 'no-store' });
+      const reqEndMs = Date.now();
       const data = await res.json();
       if (!res.ok) {
         setError(data.error ?? 'Unable to load room.');
@@ -47,11 +76,12 @@ export default function RoomPage({
       } else {
         setError(null);
         setConnectionState('connected');
-        applySnapshot(data.snapshot);
+        applySnapshot(data.snapshot, { reqStartMs, reqEndMs });
       }
     } catch {
       setConnectionState('reconnecting');
     } finally {
+      fetchInFlightRef.current = false;
       setLoading(false);
     }
   }, [roomCode, applySnapshot]);
@@ -63,38 +93,10 @@ export default function RoomPage({
     }
   }, [roomCode, fetchLatestSnapshot]);
 
-  // Real-time transport: Supabase Realtime (if configured) + SSE fallback
+  // Real-time transport: Supabase Realtime (if configured) + SSE / fast poll fallback
   useEffect(() => {
     if (!roomCode) return;
 
-    const es = new EventSource(`/api/rooms/${roomCode}/events`);
-    es.onopen = () => setConnectionState('connected');
-    es.onmessage = (evt) => {
-      try {
-        const payload = JSON.parse(evt.data) as {
-          type?: string;
-          message?: string;
-          deleted?: boolean;
-        };
-        if (payload.deleted) {
-          setError('This room was closed by the admin.');
-          return;
-        }
-        if (payload.message) {
-          setStatusBanner(payload.message);
-        }
-        if (payload.type && payload.type !== 'CONNECTED') {
-          void fetchLatestSnapshot();
-        }
-      } catch {
-        // Ignore malformed pings
-      }
-    };
-    es.onerror = () => {
-      setConnectionState('reconnecting');
-    };
-
-    // Optional Supabase Realtime subscription in production
     let cleanupSupabase: (() => void) | undefined;
     let supabaseActive = false;
     const rawSbUrl = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim().replace(/^["'](.*)["']$/, '$1').trim();
@@ -128,8 +130,37 @@ export default function RoomPage({
       }
     }
 
-    // Periodic heartbeat + state reconciliation (handles disconnects & Vercel SSE limits cleanly)
-    const pollIntervalMs = supabaseActive ? 10_000 : 2_000;
+    // Only keep an EventSource SSE stream open when Supabase Realtime isn't active
+    let es: EventSource | null = null;
+    if (!supabaseActive) {
+      es = new EventSource(`/api/rooms/${roomCode}/events`);
+      es.onopen = () => setConnectionState('connected');
+      es.onmessage = (evt) => {
+        try {
+          const payload = JSON.parse(evt.data) as {
+            type?: string;
+            message?: string;
+            deleted?: boolean;
+          };
+          if (payload.deleted) {
+            setError('This room was closed by the admin.');
+            return;
+          }
+          if (payload.message) {
+            setStatusBanner(payload.message);
+          }
+          if (payload.type && payload.type !== 'CONNECTED') {
+            void fetchLatestSnapshot();
+          }
+        } catch {
+          // Ignore malformed pings
+        }
+      };
+      // Do not flash 'reconnecting' on normal serverless SSE recycles; fetchLatestSnapshot owns connectionState
+    }
+
+    // Periodic heartbeat + state reconciliation (handles disconnects & serverless instances cleanly)
+    const pollIntervalMs = supabaseActive ? 8_000 : 2_000;
     let tickCount = 0;
     const hb = setInterval(() => {
       tickCount++;
@@ -140,7 +171,7 @@ export default function RoomPage({
     }, pollIntervalMs);
 
     return () => {
-      es.close();
+      es?.close();
       cleanupSupabase?.();
       clearInterval(hb);
     };
@@ -151,31 +182,30 @@ export default function RoomPage({
   const roomPhase = snapshot?.room.auctionPhase;
   const roomLotVersion = snapshot?.room.lotVersion;
   const roomExpiresAtMs = snapshot?.room.phaseExpiresAtMs;
-  const roomRemainingPauseMs = snapshot?.room.remainingMsOnPause;
 
-  // Synchronized countdown + idempotent expiry tick
+  // Idempotent server-authoritative expiry check (does NOT trigger React re-renders every tick)
   useEffect(() => {
-    if (roomStatus !== 'ACTIVE') return;
+    if (roomStatus !== 'ACTIVE' || roomIsPaused || !roomExpiresAtMs) return;
 
-    const updateTimer = () => {
-      if (roomIsPaused) {
-        setRemainingMs(roomRemainingPauseMs ?? 0);
-        return;
-      }
-      if (!roomExpiresAtMs) {
-        setRemainingMs(0);
-        return;
-      }
+    const checkExpiry = () => {
       const serverNow = Date.now() + clockOffsetRef.current;
-      const diff = Math.max(0, roomExpiresAtMs - serverNow);
-      setRemainingMs(diff);
+      const diff = roomExpiresAtMs - serverNow;
+      const nowLocal = Date.now();
 
-      if (diff <= 0 && !tickInFlightRef.current) {
+      if (
+        diff <= -120 &&
+        !tickInFlightRef.current &&
+        nowLocal - lastTickAttemptAtRef.current >= 900
+      ) {
         tickInFlightRef.current = true;
+        lastTickAttemptAtRef.current = nowLocal;
+        const reqStartMs = nowLocal;
         fetch(`/api/rooms/${roomCode}/tick`, { method: 'POST' })
-          .then((r) => r.json())
-          .then((data) => {
-            if (data.snapshot) applySnapshot(data.snapshot);
+          .then((r) => r.json().then((data) => ({ ok: r.ok, data })))
+          .then(({ ok, data }) => {
+            if (ok && data.snapshot) {
+              applySnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
+            }
             if (data.message) setStatusBanner(data.message);
           })
           .catch(() => {})
@@ -185,17 +215,10 @@ export default function RoomPage({
       }
     };
 
-    updateTimer();
-    const id = setInterval(updateTimer, 150);
+    checkExpiry();
+    const id = setInterval(checkExpiry, 250);
     return () => clearInterval(id);
-  }, [
-    roomStatus,
-    roomIsPaused,
-    roomExpiresAtMs,
-    roomRemainingPauseMs,
-    roomCode,
-    applySnapshot,
-  ]);
+  }, [roomStatus, roomIsPaused, roomExpiresAtMs, roomCode, applySnapshot]);
 
   // Trigger server-authoritative AI step cleanly during active bidding
   useEffect(() => {
@@ -213,6 +236,7 @@ export default function RoomPage({
     const timer = setTimeout(() => {
       if (lastAiTriggeredVersionRef.current === targetVersion) return;
       lastAiTriggeredVersionRef.current = targetVersion;
+      const reqStartMs = Date.now();
 
       fetch(`/api/rooms/${roomCode}/ai-step`, {
         method: 'POST',
@@ -222,7 +246,7 @@ export default function RoomPage({
         .then((r) => r.json())
         .then((data) => {
           if (data.acted && data.snapshot) {
-            applySnapshot(data.snapshot);
+            applySnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
             if (data.message) setStatusBanner(data.message);
           }
         })
@@ -232,7 +256,7 @@ export default function RoomPage({
             lastAiTriggeredVersionRef.current = 0;
           }
         });
-    }, 550);
+    }, 300);
 
     return () => clearTimeout(timer);
   }, [roomStatus, roomIsPaused, roomPhase, roomLotVersion, roomCode, applySnapshot]);
@@ -279,7 +303,7 @@ export default function RoomPage({
   return (
     <AuctionRoomView
       snapshot={snapshot}
-      remainingMs={remainingMs}
+      clockOffsetMs={clockOffsetMs}
       statusBanner={statusBanner}
       connectionState={connectionState}
       onSnapshot={applySnapshot}
