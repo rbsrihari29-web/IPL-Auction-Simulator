@@ -14,10 +14,14 @@ function getListenersMap(): Map<string, Set<Listener>> {
   return globalForBus.__iplRoomListeners;
 }
 
+function getSupabaseUrl(): string | undefined {
+  return (process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL)?.trim();
+}
+
 export function isSupabaseRealtimeEnabled(): boolean {
   return Boolean(
-    process.env.NEXT_PUBLIC_SUPABASE_URL &&
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    getSupabaseUrl() &&
+      (process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.SUPABASE_ANON_KEY) &&
       process.env.SUPABASE_SERVICE_ROLE_KEY
   );
 }
@@ -26,8 +30,8 @@ function getSupabaseAdmin(): SupabaseClient | null {
   if (!isSupabaseRealtimeEnabled()) return null;
   if (!globalForBus.__supabaseAdmin) {
     globalForBus.__supabaseAdmin = createClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.SUPABASE_SERVICE_ROLE_KEY!,
+      getSupabaseUrl()!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!.trim(),
       { auth: { persistSession: false } }
     );
   }

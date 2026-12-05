@@ -31,10 +31,20 @@ function getGlobalState(): GlobalDbState {
 }
 
 function getDatabaseUrl(): string | null {
-  const raw = process.env.DATABASE_URL?.trim();
-  if (!raw) return null;
-  const unquoted = raw.replace(/^["'](.*)["']$/, '$1').trim();
-  return unquoted.length > 0 ? unquoted : null;
+  const candidates = [
+    process.env.DATABASE_URL,
+    process.env.POSTGRES_URL,
+    process.env.POSTGRES_PRISMA_URL,
+    process.env.SUPABASE_DB_URL,
+    process.env.POSTGRES_URL_NON_POOLING,
+  ];
+  for (const candidate of candidates) {
+    const raw = candidate?.trim();
+    if (!raw) continue;
+    const unquoted = raw.replace(/^["'](.*)["']$/, '$1').trim();
+    if (unquoted.length > 0) return unquoted;
+  }
+  return null;
 }
 
 function isRemotePostgres(): boolean {
@@ -47,8 +57,9 @@ async function getPglite(): Promise<PGlite> {
     if (process.env.NODE_ENV === 'test' || process.env.PGLITE_MEMORY === '1') {
       state.pglite = new PGlite('memory://');
     } else if (process.env.VERCEL === '1') {
+      const envLabel = process.env.VERCEL_ENV || 'production';
       throw new Error(
-        'DATABASE_URL is not configured in Vercel Environment Variables. Add your Supabase PostgreSQL connection string in Vercel -> Settings -> Environment Variables and redeploy.'
+        `DATABASE_URL is not configured in Vercel Environment Variables (env: ${envLabel}). Add DATABASE_URL (or connect Supabase in Vercel Integrations for POSTGRES_URL) under Project Settings -> Environment Variables, then click Redeploy.`
       );
     } else {
       const dataDir = path.resolve(process.cwd(), '.data', 'pglite');

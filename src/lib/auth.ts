@@ -27,7 +27,13 @@ function getSessionSecret(): string {
           g.__iplSimDevSecret = generated;
         }
       } catch {
-        g.__iplSimDevSecret = crypto.randomBytes(32).toString('hex');
+        const seedMaterial =
+          process.env.SUPABASE_SERVICE_ROLE_KEY ||
+          process.env.DATABASE_URL ||
+          process.env.POSTGRES_URL;
+        g.__iplSimDevSecret = seedMaterial
+          ? crypto.createHash('sha256').update(`ipl-sim:${seedMaterial}`).digest('hex')
+          : crypto.randomBytes(32).toString('hex');
       }
     }
   }
