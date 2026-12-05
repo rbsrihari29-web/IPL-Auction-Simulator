@@ -38,9 +38,10 @@ export default function RoomPage({
     (next: RoomSnapshot, timing?: { reqStartMs: number; reqEndMs: number }) => {
       if (timing) {
         const rtt = Math.max(0, timing.reqEndMs - timing.reqStartMs);
-        const estimatedClientMid = timing.reqStartMs + rtt / 2;
-        const sampleOffset = next.serverNowMs - estimatedClientMid;
-        // Prefer low-latency samples so slow network spikes never skew the countdown clock
+        // serverNowMs is captured right at the end of DB work before response returns,
+        // so it aligns closely with reqEndMs minus the short one-way response transit time.
+        const estimatedOneWayReturn = Math.min(rtt / 4, 150);
+        const sampleOffset = next.serverNowMs - (timing.reqEndMs - estimatedOneWayReturn);
         if (bestRttRef.current === Infinity || rtt <= bestRttRef.current + 150) {
           bestRttRef.current = Math.min(bestRttRef.current, rtt);
           clockOffsetRef.current = sampleOffset;

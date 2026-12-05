@@ -85,6 +85,15 @@ interface RoomRow {
   phase_expires_at: string | Date | null;
   remaining_ms_on_pause: number | null;
   admin_participant_id: string | null;
+  db_now_ms?: number | string;
+}
+
+const ROOM_SELECT_WITH_NOW =
+  'SELECT *, (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms FROM rooms';
+
+function getRoomDbNowMs(room: RoomRow): number {
+  const n = room.db_now_ms !== undefined ? Number(room.db_now_ms) : NaN;
+  return Number.isFinite(n) && n > 0 ? n : Date.now();
 }
 
 function toMs(val: string | Date | null | undefined): number | null {
@@ -407,7 +416,7 @@ async function loadRoomSnapshotWithExecutor(
       : null;
 
   return {
-    serverNowMs: Date.now(),
+    serverNowMs: getRoomDbNowMs(room),
     room: {
       id: room.id,
       roomCode: room.room_code,
@@ -452,7 +461,7 @@ async function buildRoomSnapshotTx(
   roomId: string,
   participantId: string
 ): Promise<RoomSnapshot> {
-  const roomRes = await client.query<RoomRow>('SELECT * FROM rooms WHERE id = $1', [roomId]);
+  const roomRes = await client.query<RoomRow>(`${ROOM_SELECT_WITH_NOW} WHERE id = $1`, [roomId]);
   if (roomRes.rows.length === 0) {
     throw new AuctionServiceError('Auction room not found or has closed.', 404);
   }
@@ -464,12 +473,62 @@ async function buildRoomSnapshotTx(
   );
 }
 
+/**
+ * Re-anchor phase_started_at / phase_expires_at right before transaction COMMIT using
+ * Postgres clock_timestamp(), so SQL round-trips inside the transaction do not eat
+ * seconds off the visible 5s/10s/15s countdown timer.
+ */
+async function anchorFreshTimerOnSnapshotTx(
+  client: DbClient,
+  snapshot: RoomSnapshot,
+  durationMs?: number
+): Promise<RoomSnapshot> {
+  if (
+    snapshot.room.status !== 'ACTIVE' ||
+    snapshot.room.isPaused ||
+    snapshot.room.phaseExpiresAtMs === null
+  ) {
+    return snapshot;
+  }
+
+  const targetDurationMs =
+    durationMs ??
+    (snapshot.room.auctionPhase === 'BIDDING'
+      ? snapshot.room.bidTimerSeconds * 1000
+      : snapshot.room.rtmTimerSeconds * 1000);
+
+  const clampedMs = Math.max(1000, Math.round(targetDurationMs));
+  const res = await client.query<{
+    started_ms: number | string;
+    expires_ms: number | string;
+    db_now_ms: number | string;
+  }>(
+    `UPDATE rooms
+     SET phase_started_at = clock_timestamp(),
+         phase_expires_at = clock_timestamp() + ($1::bigint * INTERVAL '1 millisecond')
+     WHERE id = $2
+     RETURNING
+       (EXTRACT(EPOCH FROM phase_started_at) * 1000)::double precision AS started_ms,
+       (EXTRACT(EPOCH FROM phase_expires_at) * 1000)::double precision AS expires_ms,
+       (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms`,
+    [clampedMs, snapshot.room.id]
+  );
+
+  if (res.rows.length > 0) {
+    const row = res.rows[0];
+    snapshot.room.phaseStartedAtMs = Number(row.started_ms);
+    snapshot.room.phaseExpiresAtMs = Number(row.expires_ms);
+    snapshot.serverNowMs = Number(row.db_now_ms);
+  }
+  return snapshot;
+}
+
 export async function getRoomSnapshot(
   roomCode: string,
   participantId: string
 ): Promise<RoomSnapshot> {
   const res = await dbQuery<RoomRow>(
-    'SELECT * FROM rooms WHERE room_code = $1',
+    `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1`,
     [roomCode.toUpperCase()]
   );
   if (res.rows.length === 0) {
@@ -759,8 +818,8 @@ async function openNextAvailableLotTx(
          current_bidder_team_id = NULL,
          rtm_eligible_team_id = NULL,
          rtm_counter_bid_lakhs = NULL,
-         phase_started_at = NOW(),
-         phase_expires_at = NOW() + ($3::int * INTERVAL '1 second'),
+         phase_started_at = clock_timestamp(),
+         phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
          remaining_ms_on_pause = NULL,
          lot_version = lot_version + 1,
          last_activity_at = NOW()
@@ -881,6 +940,7 @@ export async function startAuction(params: {
         `UPDATE rooms SET status = 'RETENTION', lot_version = lot_version + 1, last_activity_at = NOW() WHERE id = $1`,
         [room.id]
       );
+      return buildRoomSnapshotTx(client, room.id, params.participantId);
     } else {
       // No previous season (2008): zero retentions, zero RTM cards, open Lot 1 immediately
       await client.query(
@@ -888,9 +948,9 @@ export async function startAuction(params: {
         [room.id]
       );
       await openNextAvailableLotTx(client, room);
+      const snap = await buildRoomSnapshotTx(client, room.id, params.participantId);
+      return anchorFreshTimerOnSnapshotTx(client, snap);
     }
-
-    return buildRoomSnapshotTx(client, room.id, params.participantId);
   });
 
   await broadcastRoomUpdate(code, { type: 'AUCTION_STARTED', lotVersion: snapshot.room.lotVersion });
@@ -1071,13 +1131,14 @@ export async function submitRetentions(params: {
 
     if (Number(unlockedHumans.rows[0].cnt) === 0) {
       await finalizeAiRetentionsAndOpenBiddingTx(client, room);
+      const snap = await buildRoomSnapshotTx(client, room.id, params.participantId);
+      return anchorFreshTimerOnSnapshotTx(client, snap);
     } else {
       await client.query('UPDATE rooms SET lot_version = lot_version + 1, last_activity_at = NOW() WHERE id = $1', [
         room.id,
       ]);
+      return buildRoomSnapshotTx(client, room.id, params.participantId);
     }
-
-    return buildRoomSnapshotTx(client, room.id, params.participantId);
   });
 
   await broadcastRoomUpdate(code, {
@@ -1177,7 +1238,8 @@ export async function adminProceedToBidding(params: {
     }
 
     await finalizeAiRetentionsAndOpenBiddingTx(client, room);
-    return buildRoomSnapshotTx(client, room.id, params.participantId);
+    const snap = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    return anchorFreshTimerOnSnapshotTx(client, snap);
   });
 
   await broadcastRoomUpdate(code, {
@@ -1373,8 +1435,8 @@ async function resolveHammerOrOpenRtmTx(
              current_bidder_team_id = $2,
              rtm_eligible_team_id = $3,
              rtm_counter_bid_lakhs = NULL,
-             phase_started_at = NOW(),
-             phase_expires_at = NOW() + ($4::int * INTERVAL '1 second'),
+             phase_started_at = clock_timestamp(),
+             phase_expires_at = clock_timestamp() + ($4::int * INTERVAL '1 second'),
              lot_version = lot_version + 1,
              last_activity_at = NOW()
          WHERE id = $5`,
@@ -1488,8 +1550,8 @@ async function handleRtmAskDecisionTx(
   await client.query(
     `UPDATE rooms
      SET auction_phase = 'RTM_COUNTER_BID',
-         phase_started_at = NOW(),
-         phase_expires_at = NOW() + ($1::int * INTERVAL '1 second'),
+         phase_started_at = clock_timestamp(),
+         phase_expires_at = clock_timestamp() + ($1::int * INTERVAL '1 second'),
          lot_version = lot_version + 1,
          last_activity_at = NOW()
      WHERE id = $2`,
@@ -1508,8 +1570,8 @@ async function handleRtmCounterBidTx(
     `UPDATE rooms
      SET auction_phase = 'RTM_FINAL_MATCH',
          rtm_counter_bid_lakhs = $1,
-         phase_started_at = NOW(),
-         phase_expires_at = NOW() + ($2::int * INTERVAL '1 second'),
+         phase_started_at = clock_timestamp(),
+         phase_expires_at = clock_timestamp() + ($2::int * INTERVAL '1 second'),
          lot_version = lot_version + 1,
          last_activity_at = NOW()
      WHERE id = $3`,
@@ -1545,11 +1607,12 @@ export async function placeBid(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
 
     if (params.idempotencyKey) {
       const idem = await client.query(
@@ -1578,7 +1641,7 @@ export async function placeBid(params: {
     }
 
     const expiresMs = toMs(room.phase_expires_at);
-    if (expiresMs !== null && Date.now() > expiresMs + 300) {
+    if (expiresMs !== null && dbNowMs > expiresMs + 300) {
       throw new AuctionServiceError('Bid timer has already expired for this lot.', 409);
     }
 
@@ -1635,15 +1698,18 @@ export async function placeBid(params: {
       `UPDATE rooms
        SET current_bid_lakhs = $1,
            current_bidder_team_id = $2,
-           phase_started_at = NOW(),
-           phase_expires_at = NOW() + ($3::int * INTERVAL '1 second'),
+           phase_started_at = clock_timestamp(),
+           phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
            lot_version = lot_version + 1,
            last_activity_at = NOW()
        WHERE id = $4`,
       [nextBid, team.id, room.bid_timer_seconds, room.id]
     );
 
-    const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const snapshot = await anchorFreshTimerOnSnapshotTx(
+      client,
+      await buildRoomSnapshotTx(client, room.id, params.participantId)
+    );
     return { snapshot, message: `${team.short_code} bid placed.` };
   });
 
@@ -1662,11 +1728,12 @@ export async function skipLot(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
     if (room.status !== 'ACTIVE' || room.auction_phase !== 'BIDDING' || room.is_paused) {
       throw new AuctionServiceError('Cannot skip right now.', 409);
     }
@@ -1728,15 +1795,19 @@ export async function skipLot(params: {
         );
         message = outcome.message || message;
       }
+      const snapshot = await anchorFreshTimerOnSnapshotTx(
+        client,
+        await buildRoomSnapshotTx(client, room.id, params.participantId)
+      );
+      return { snapshot, message };
     } else {
       await client.query(
         'UPDATE rooms SET lot_version = lot_version + 1, last_activity_at = NOW() WHERE id = $1',
         [room.id]
       );
+      const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
+      return { snapshot, message };
     }
-
-    const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
-    return { snapshot, message };
   });
 
   await broadcastRoomUpdate(code, {
@@ -1755,11 +1826,12 @@ export async function runAiStep(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
 
     if (
       room.status !== 'ACTIVE' ||
@@ -1798,15 +1870,18 @@ export async function runAiStep(params: {
       `UPDATE rooms
        SET current_bid_lakhs = $1,
            current_bidder_team_id = $2,
-           phase_started_at = NOW(),
-           phase_expires_at = NOW() + ($3::int * INTERVAL '1 second'),
+           phase_started_at = clock_timestamp(),
+           phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
            lot_version = lot_version + 1,
            last_activity_at = NOW()
        WHERE id = $4`,
       [nextAi.bidLakhs, nextAi.team.id, room.bid_timer_seconds, room.id]
     );
 
-    const after = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const after = await anchorFreshTimerOnSnapshotTx(
+      client,
+      await buildRoomSnapshotTx(client, room.id, params.participantId)
+    );
     return { snapshot: after, acted: true, message: `${nextAi.team.shortCode} placed an AI bid.` };
   });
 
@@ -1827,14 +1902,15 @@ export async function tickAuctionExpiry(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
 
     const expiresMs = toMs(room.phase_expires_at);
-    if (room.status !== 'ACTIVE' || room.is_paused || !expiresMs || Date.now() < expiresMs) {
+    if (room.status !== 'ACTIVE' || room.is_paused || !expiresMs || dbNowMs < expiresMs) {
       return {
         snapshot: await buildRoomSnapshotTx(client, room.id, params.participantId),
         advanced: false,
@@ -1862,7 +1938,10 @@ export async function tickAuctionExpiry(params: {
       message = await handleRtmFinalMatchTx(client, room, false);
     }
 
-    const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const snapshot = await anchorFreshTimerOnSnapshotTx(
+      client,
+      await buildRoomSnapshotTx(client, room.id, params.participantId)
+    );
     return { snapshot, advanced: true, message };
   });
 
@@ -1885,11 +1964,12 @@ export async function submitRtmAction(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
 
     if (room.status !== 'ACTIVE' || room.is_paused) {
       throw new AuctionServiceError('Auction is not active.', 409);
@@ -1986,7 +2066,10 @@ export async function submitRtmAction(params: {
       throw new AuctionServiceError('Room is not currently in an RTM decision phase.', 409);
     }
 
-    const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const snapshot = await anchorFreshTimerOnSnapshotTx(
+      client,
+      await buildRoomSnapshotTx(client, room.id, params.participantId)
+    );
     return { snapshot, message };
   });
 
@@ -2007,24 +2090,26 @@ export async function adminControlAction(params: {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
     const roomRes = await client.query<RoomRow>(
-      'SELECT * FROM rooms WHERE room_code = $1 FOR UPDATE',
+      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
       [code]
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
+    const dbNowMs = getRoomDbNowMs(room);
 
     if (room.admin_participant_id !== params.participantId) {
       throw new AuctionServiceError('Only the room admin can perform this action.', 403);
     }
 
     let message = '';
+    let anchorDurationMs: number | null = null;
 
     if (params.action === 'PAUSE') {
       if (room.status !== 'ACTIVE' || room.is_paused) {
         throw new AuctionServiceError('Auction cannot be paused in its current state.');
       }
-      const expiresMs = toMs(room.phase_expires_at) ?? Date.now();
-      const remaining = Math.max(1000, expiresMs - Date.now());
+      const expiresMs = toMs(room.phase_expires_at) ?? dbNowMs;
+      const remaining = Math.max(1000, expiresMs - dbNowMs);
       await client.query(
         `UPDATE rooms
          SET is_paused = TRUE,
@@ -2043,14 +2128,15 @@ export async function adminControlAction(params: {
       await client.query(
         `UPDATE rooms
          SET is_paused = FALSE,
-             phase_started_at = NOW(),
-             phase_expires_at = NOW() + ($1::int * INTERVAL '1 millisecond'),
+             phase_started_at = clock_timestamp(),
+             phase_expires_at = clock_timestamp() + ($1::int * INTERVAL '1 millisecond'),
              remaining_ms_on_pause = NULL,
              lot_version = lot_version + 1,
              last_activity_at = NOW()
          WHERE id = $2`,
         [remaining, room.id]
       );
+      anchorDurationMs = remaining;
       message = 'Auction resumed.';
     } else if (params.action === 'SET_TIMER') {
       const nextSec = params.bidTimerSeconds;
@@ -2060,17 +2146,18 @@ export async function adminControlAction(params: {
       // Safely apply new timer without resetting highest bid or current player!
       if (room.status === 'ACTIVE' && room.auction_phase === 'BIDDING' && !room.is_paused) {
         const expiresMs = toMs(room.phase_expires_at);
-        const capMs = Date.now() + nextSec * 1000;
+        const capMs = dbNowMs + nextSec * 1000;
         if (expiresMs && expiresMs > capMs) {
           await client.query(
             `UPDATE rooms
              SET bid_timer_seconds = $1,
-                 phase_expires_at = NOW() + ($1::int * INTERVAL '1 second'),
+                 phase_expires_at = clock_timestamp() + ($1::int * INTERVAL '1 second'),
                  lot_version = lot_version + 1,
                  last_activity_at = NOW()
              WHERE id = $2`,
             [nextSec, room.id]
           );
+          anchorDurationMs = nextSec * 1000;
         } else {
           await client.query(
             `UPDATE rooms
@@ -2292,7 +2379,11 @@ export async function adminControlAction(params: {
       message = 'Auction ended early. Final squads generated.';
     }
 
-    const snapshot = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const rawSnap = await buildRoomSnapshotTx(client, room.id, params.participantId);
+    const snapshot =
+      anchorDurationMs !== null
+        ? await anchorFreshTimerOnSnapshotTx(client, rawSnap, anchorDurationMs)
+        : rawSnap;
     return { snapshot, message };
   });
 
