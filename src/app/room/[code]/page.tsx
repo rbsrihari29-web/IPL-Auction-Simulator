@@ -29,6 +29,20 @@ export default function RoomPage({
   const tickInFlightRef = useRef<boolean>(false);
   const lastTickAttemptAtRef = useRef<number>(0);
   const lastAiTriggeredVersionRef = useRef<number>(0);
+  const humanActionInFlightRef = useRef<boolean>(false);
+  const aiStepTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const handleHumanMutationStart = useCallback(() => {
+    humanActionInFlightRef.current = true;
+    if (aiStepTimerRef.current) {
+      clearTimeout(aiStepTimerRef.current);
+      aiStepTimerRef.current = null;
+    }
+  }, []);
+
+  const handleHumanMutationEnd = useCallback(() => {
+    humanActionInFlightRef.current = false;
+  }, []);
 
   useEffect(() => {
     params.then((p) => setRoomCode(p.code.toUpperCase()));
@@ -183,12 +197,19 @@ export default function RoomPage({
   const roomPhase = snapshot?.room.auctionPhase;
   const roomLotVersion = snapshot?.room.lotVersion;
   const roomExpiresAtMs = snapshot?.room.phaseExpiresAtMs;
+  const roomBidTimerSec = snapshot?.room.bidTimerSeconds ?? 10;
+  const highestBidderTeamId = snapshot?.room.currentBidderTeamId ?? null;
+  const highestBidderIsAi = Boolean(
+    highestBidderTeamId &&
+      snapshot?.teams.find((t) => t.id === highestBidderTeamId)?.isAi
+  );
 
   // Idempotent server-authoritative expiry check (does NOT trigger React re-renders every tick)
   useEffect(() => {
     if (roomStatus !== 'ACTIVE' || roomIsPaused || !roomExpiresAtMs) return;
 
     const checkExpiry = () => {
+      if (humanActionInFlightRef.current) return;
       const serverNow = Date.now() + clockOffsetRef.current;
       const diff = roomExpiresAtMs - serverNow;
       const nowLocal = Date.now();
@@ -201,7 +222,14 @@ export default function RoomPage({
         tickInFlightRef.current = true;
         lastTickAttemptAtRef.current = nowLocal;
         const reqStartMs = nowLocal;
-        fetch(`/api/rooms/${roomCode}/tick`, { method: 'POST' })
+        fetch(`/api/rooms/${roomCode}/tick`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            expectedLotVersion: roomLotVersion,
+            expectedPhase: roomPhase,
+          }),
+        })
           .then((r) => r.json().then((data) => ({ ok: r.ok, data })))
           .then(({ ok, data }) => {
             if (ok && data.snapshot) {
@@ -219,7 +247,7 @@ export default function RoomPage({
     checkExpiry();
     const id = setInterval(checkExpiry, 250);
     return () => clearInterval(id);
-  }, [roomStatus, roomIsPaused, roomExpiresAtMs, roomCode, applySnapshot]);
+  }, [roomStatus, roomIsPaused, roomExpiresAtMs, roomLotVersion, roomPhase, roomCode, applySnapshot]);
 
   // Trigger server-authoritative AI step cleanly during active bidding
   useEffect(() => {
@@ -234,7 +262,18 @@ export default function RoomPage({
     if (lastAiTriggeredVersionRef.current === roomLotVersion) return;
 
     const targetVersion = roomLotVersion;
+    const delayMs = highestBidderIsAi
+      ? 200
+      : roomBidTimerSec <= 5
+        ? 550
+        : 750;
+
+    if (aiStepTimerRef.current) {
+      clearTimeout(aiStepTimerRef.current);
+    }
     const timer = setTimeout(() => {
+      aiStepTimerRef.current = null;
+      if (humanActionInFlightRef.current) return;
       if (lastAiTriggeredVersionRef.current === targetVersion) return;
       lastAiTriggeredVersionRef.current = targetVersion;
       const reqStartMs = Date.now();
@@ -246,7 +285,7 @@ export default function RoomPage({
       })
         .then((r) => r.json())
         .then((data) => {
-          if (data.acted && data.snapshot) {
+          if (!humanActionInFlightRef.current && data.acted && data.snapshot) {
             applySnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
             if (data.message) setStatusBanner(data.message);
           }
@@ -257,10 +296,25 @@ export default function RoomPage({
             lastAiTriggeredVersionRef.current = 0;
           }
         });
-    }, 300);
+    }, delayMs);
+    aiStepTimerRef.current = timer;
 
-    return () => clearTimeout(timer);
-  }, [roomStatus, roomIsPaused, roomPhase, roomLotVersion, roomCode, applySnapshot]);
+    return () => {
+      clearTimeout(timer);
+      if (aiStepTimerRef.current === timer) {
+        aiStepTimerRef.current = null;
+      }
+    };
+  }, [
+    roomStatus,
+    roomIsPaused,
+    roomPhase,
+    roomLotVersion,
+    roomBidTimerSec,
+    highestBidderIsAi,
+    roomCode,
+    applySnapshot,
+  ]);
 
   if (loading) {
     return (
@@ -309,6 +363,8 @@ export default function RoomPage({
       connectionState={connectionState}
       onSnapshot={applySnapshot}
       onBanner={setStatusBanner}
+      onMutationStart={handleHumanMutationStart}
+      onMutationEnd={handleHumanMutationEnd}
     />
   );
 }

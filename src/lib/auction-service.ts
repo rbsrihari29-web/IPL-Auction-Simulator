@@ -1444,13 +1444,15 @@ async function resolveHammerOrOpenRtmTx(
       );
 
       // If AI owns Team A (RTM holder), resolve Step 1 automatically!
+      let rtmMsg = `RTM decision requested from ${prevTeam.short_code} for ${lot.full_name}.`;
       if (prevTeam.is_ai) {
-        await resolveAiRtmIfApplicableTx(client, room.id);
+        const aiMsg = await resolveAiRtmIfApplicableTx(client, room.id);
+        if (aiMsg) rtmMsg = aiMsg;
       }
 
       return {
         eventType: 'RTM_REQUIRED',
-        message: `RTM decision requested from ${prevTeam.short_code} for ${lot.full_name}.`,
+        message: rtmMsg,
       };
     }
   }
@@ -1464,18 +1466,22 @@ async function resolveHammerOrOpenRtmTx(
   };
 }
 
-async function resolveAiRtmIfApplicableTx(client: DbClient, roomId: string): Promise<void> {
+async function resolveAiRtmIfApplicableTx(
+  client: DbClient,
+  roomId: string
+): Promise<string | null> {
+  let latestMsg: string | null = null;
   // Run up to 3 transitions in case both Team A and Team B are AI!
   for (let step = 0; step < 3; step++) {
     const roomRes = await client.query<RoomRow>('SELECT * FROM rooms WHERE id = $1', [roomId]);
     const room = roomRes.rows[0];
-    if (!room || room.status !== 'ACTIVE' || room.is_paused) return;
+    if (!room || room.status !== 'ACTIVE' || room.is_paused) return latestMsg;
     if (
       room.auction_phase !== 'RTM_ASK_ORIGINAL' &&
       room.auction_phase !== 'RTM_COUNTER_BID' &&
       room.auction_phase !== 'RTM_FINAL_MATCH'
     ) {
-      return;
+      return latestMsg;
     }
 
     const fakePartIdRes = await client.query<{ id: string }>(
@@ -1483,16 +1489,16 @@ async function resolveAiRtmIfApplicableTx(client: DbClient, roomId: string): Pro
       [roomId]
     );
     const snap = await buildRoomSnapshotTx(client, roomId, fakePartIdRes.rows[0].id);
-    if (!snap.currentPlayer) return;
+    if (!snap.currentPlayer) return latestMsg;
 
     const teamA = snap.teams.find((t) => t.id === room.rtm_eligible_team_id);
     const teamB = snap.teams.find((t) => t.id === room.current_bidder_team_id);
-    if (!teamA || !teamB) return;
+    if (!teamA || !teamB) return latestMsg;
 
     const remainingPool = snap.queue.filter((q) => q.status === 'AVAILABLE');
 
     if (room.auction_phase === 'RTM_ASK_ORIGINAL') {
-      if (!teamA.isAi) return;
+      if (!teamA.isAi) return latestMsg;
       const wantsRtm = decideAiRtmAsk({
         roomId: room.id,
         team: teamA,
@@ -1501,9 +1507,9 @@ async function resolveAiRtmIfApplicableTx(client: DbClient, roomId: string): Pro
         currentBidLakhs: room.current_bid_lakhs!,
         format: room.format,
       });
-      await handleRtmAskDecisionTx(client, room, wantsRtm);
+      latestMsg = await handleRtmAskDecisionTx(client, room, wantsRtm);
     } else if (room.auction_phase === 'RTM_COUNTER_BID') {
-      if (!teamB.isAi) return;
+      if (!teamB.isAi) return latestMsg;
       const counter = decideAiRtmCounterBid({
         roomId: room.id,
         team: teamB,
@@ -1512,9 +1518,9 @@ async function resolveAiRtmIfApplicableTx(client: DbClient, roomId: string): Pro
         currentBidLakhs: room.current_bid_lakhs!,
         format: room.format,
       });
-      await handleRtmCounterBidTx(client, room, counter);
+      latestMsg = await handleRtmCounterBidTx(client, room, counter);
     } else if (room.auction_phase === 'RTM_FINAL_MATCH') {
-      if (!teamA.isAi) return;
+      if (!teamA.isAi) return latestMsg;
       const targetPrice = room.rtm_counter_bid_lakhs ?? room.current_bid_lakhs!;
       const matches = decideAiRtmFinalMatch({
         roomId: room.id,
@@ -1524,9 +1530,10 @@ async function resolveAiRtmIfApplicableTx(client: DbClient, roomId: string): Pro
         counterBidLakhs: targetPrice,
         format: room.format,
       });
-      await handleRtmFinalMatchTx(client, room, matches);
+      latestMsg = await handleRtmFinalMatchTx(client, room, matches);
     }
   }
+  return latestMsg;
 }
 
 async function handleRtmAskDecisionTx(
@@ -1603,6 +1610,8 @@ export async function placeBid(params: {
   participantId: string;
   idempotencyKey?: string;
   expectedLotVersion?: number;
+  expectedPoolEntryId?: string;
+  expectedCurrentBidLakhs?: number | null;
 }): Promise<{ snapshot: RoomSnapshot; message: string }> {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
@@ -1633,7 +1642,16 @@ export async function placeBid(params: {
     if (room.is_paused) {
       throw new AuctionServiceError('Auction is currently paused by the admin.', 409);
     }
-    if (
+    if (params.expectedPoolEntryId !== undefined || params.expectedCurrentBidLakhs !== undefined) {
+      if (
+        (params.expectedPoolEntryId !== undefined &&
+          params.expectedPoolEntryId !== room.current_pool_entry_id) ||
+        (params.expectedCurrentBidLakhs !== undefined &&
+          params.expectedCurrentBidLakhs !== room.current_bid_lakhs)
+      ) {
+        throw new AuctionServiceError('Auction state updated; please review the latest bid.', 409);
+      }
+    } else if (
       params.expectedLotVersion !== undefined &&
       params.expectedLotVersion !== room.lot_version
     ) {
@@ -1641,7 +1659,7 @@ export async function placeBid(params: {
     }
 
     const expiresMs = toMs(room.phase_expires_at);
-    if (expiresMs !== null && dbNowMs > expiresMs + 300) {
+    if (expiresMs !== null && dbNowMs > expiresMs + 500) {
       throw new AuctionServiceError('Bid timer has already expired for this lot.', 409);
     }
 
@@ -1724,6 +1742,8 @@ export async function placeBid(params: {
 export async function skipLot(params: {
   roomCode: string;
   participantId: string;
+  expectedLotIndex?: number;
+  expectedLotVersion?: number;
 }): Promise<{ snapshot: RoomSnapshot; message: string }> {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
@@ -1733,9 +1753,17 @@ export async function skipLot(params: {
     );
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
-    const dbNowMs = getRoomDbNowMs(room);
     if (room.status !== 'ACTIVE' || room.auction_phase !== 'BIDDING' || room.is_paused) {
       throw new AuctionServiceError('Cannot skip right now.', 409);
+    }
+    if (
+      params.expectedLotIndex !== undefined &&
+      params.expectedLotIndex !== room.current_lot_index
+    ) {
+      return {
+        snapshot: await buildRoomSnapshotTx(client, room.id, params.participantId),
+        message: 'Lot already advanced.',
+      };
     }
 
     const teamRes = await client.query<{ id: string }>(
@@ -1866,7 +1894,12 @@ export async function runAiStep(params: {
       return { snapshot: snap, acted: false };
     }
 
-    await client.query(
+    const updatedRes = await client.query<{
+      lot_version: number;
+      started_ms: number | string;
+      expires_ms: number | string;
+      db_now_ms: number | string;
+    }>(
       `UPDATE rooms
        SET current_bid_lakhs = $1,
            current_bidder_team_id = $2,
@@ -1874,15 +1907,30 @@ export async function runAiStep(params: {
            phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
            lot_version = lot_version + 1,
            last_activity_at = NOW()
-       WHERE id = $4`,
+       WHERE id = $4
+       RETURNING
+         lot_version,
+         (EXTRACT(EPOCH FROM phase_started_at) * 1000)::double precision AS started_ms,
+         (EXTRACT(EPOCH FROM phase_expires_at) * 1000)::double precision AS expires_ms,
+         (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms`,
       [nextAi.bidLakhs, nextAi.team.id, room.bid_timer_seconds, room.id]
     );
 
-    const after = await anchorFreshTimerOnSnapshotTx(
-      client,
-      await buildRoomSnapshotTx(client, room.id, params.participantId)
-    );
-    return { snapshot: after, acted: true, message: `${nextAi.team.shortCode} placed an AI bid.` };
+    if (updatedRes.rows.length > 0) {
+      const u = updatedRes.rows[0];
+      snap.room.currentBidLakhs = nextAi.bidLakhs;
+      snap.room.currentBidderTeamId = nextAi.team.id;
+      snap.room.nextLegalBidLakhs = getNextLegalBidLakhs(
+        nextAi.bidLakhs,
+        snap.currentPlayer.basePriceLakhs,
+        room.format
+      );
+      snap.room.lotVersion = u.lot_version;
+      snap.room.phaseStartedAtMs = Number(u.started_ms);
+      snap.room.phaseExpiresAtMs = Number(u.expires_ms);
+      snap.serverNowMs = Number(u.db_now_ms);
+    }
+    return { snapshot: snap, acted: true, message: `${nextAi.team.shortCode} placed an AI bid.` };
   });
 
   if (res.acted) {
@@ -1898,6 +1946,8 @@ export async function runAiStep(params: {
 export async function tickAuctionExpiry(params: {
   roomCode: string;
   participantId: string;
+  expectedLotVersion?: number;
+  expectedPhase?: string;
 }): Promise<{ snapshot: RoomSnapshot; advanced: boolean; message?: string }> {
   const code = params.roomCode.toUpperCase();
   const res = await runInTransaction(async (client) => {
@@ -1908,6 +1958,16 @@ export async function tickAuctionExpiry(params: {
     if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
     const room = roomRes.rows[0];
     const dbNowMs = getRoomDbNowMs(room);
+
+    if (
+      (params.expectedLotVersion !== undefined && params.expectedLotVersion !== room.lot_version) ||
+      (params.expectedPhase !== undefined && params.expectedPhase !== room.auction_phase)
+    ) {
+      return {
+        snapshot: await buildRoomSnapshotTx(client, room.id, params.participantId),
+        advanced: false,
+      };
+    }
 
     const expiresMs = toMs(room.phase_expires_at);
     if (room.status !== 'ACTIVE' || room.is_paused || !expiresMs || dbNowMs < expiresMs) {
@@ -1932,7 +1992,8 @@ export async function tickAuctionExpiry(params: {
     } else if (room.auction_phase === 'RTM_COUNTER_BID') {
       // Timeout = No counter-bid increase -> move to final RTM check at existing bid
       message = await handleRtmCounterBidTx(client, room, null);
-      await resolveAiRtmIfApplicableTx(client, room.id);
+      const aiMsg = await resolveAiRtmIfApplicableTx(client, room.id);
+      if (aiMsg) message = aiMsg;
     } else if (room.auction_phase === 'RTM_FINAL_MATCH') {
       // Timeout = Decline final match
       message = await handleRtmFinalMatchTx(client, room, false);
@@ -2000,7 +2061,8 @@ export async function submitRtmAction(params: {
       }
       message = await handleRtmAskDecisionTx(client, room, params.decision === 'YES');
       if (params.decision === 'YES') {
-        await resolveAiRtmIfApplicableTx(client, room.id);
+        const aiMsg = await resolveAiRtmIfApplicableTx(client, room.id);
+        if (aiMsg) message = aiMsg;
       }
     } else if (room.auction_phase === 'RTM_COUNTER_BID') {
       if (myTeam.id !== room.current_bidder_team_id) {
@@ -2033,7 +2095,8 @@ export async function submitRtmAction(params: {
         if (!elig.ok) throw new AuctionServiceError(elig.reason, 409);
       }
       message = await handleRtmCounterBidTx(client, room, params.counterBidLakhs ?? null);
-      await resolveAiRtmIfApplicableTx(client, room.id);
+      const aiMsg = await resolveAiRtmIfApplicableTx(client, room.id);
+      if (aiMsg) message = aiMsg;
     } else if (room.auction_phase === 'RTM_FINAL_MATCH') {
       if (myTeam.id !== room.rtm_eligible_team_id) {
         throw new AuctionServiceError('Only the RTM-eligible franchise can match or decline.', 403);

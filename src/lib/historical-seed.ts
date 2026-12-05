@@ -264,6 +264,16 @@ export async function ensureHistoricalDataSeeded(): Promise<void> {
           );
         }
 
+        // Purge obsolete duplicate pool entries (e.g. merged aliases) not referenced by any active room
+        await client.query(
+          `DELETE FROM historical_auction_pools
+           WHERE id != ALL($1::text[])
+             AND NOT EXISTS (
+               SELECT 1 FROM room_players rp WHERE rp.pool_entry_id = historical_auction_pools.id
+             )`,
+          [dataset.auctionPools.map((p) => p.id)]
+        );
+
         // 6. Previous Season Squads
         for (let i = 0; i < dataset.previousSeasonSquads.length; i += batchSize) {
           const chunk = dataset.previousSeasonSquads.slice(i, i + batchSize);

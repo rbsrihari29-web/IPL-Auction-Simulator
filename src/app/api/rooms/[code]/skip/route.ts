@@ -13,9 +13,17 @@ export async function POST(
     if (!auth) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
+    const body = (await request.json().catch(() => ({}))) as {
+      expectedLotIndex?: number;
+      expectedLotVersion?: number;
+    };
     const result = await skipLot({
       roomCode: code,
       participantId: auth.participantId,
+      expectedLotIndex:
+        typeof body.expectedLotIndex === 'number' ? body.expectedLotIndex : undefined,
+      expectedLotVersion:
+        typeof body.expectedLotVersion === 'number' ? body.expectedLotVersion : undefined,
     });
     return NextResponse.json(result);
   } catch (err) {

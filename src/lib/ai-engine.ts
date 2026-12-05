@@ -21,9 +21,9 @@ const PERSONALITIES: AiPersonality[] = [
 ];
 
 const TARGET_ROLE_QUOTAS: Record<PlayerRole, { min: number; ideal: number; max: number }> = {
-  Batter: { min: 5, ideal: 6, max: 8 },
-  Bowler: { min: 5, ideal: 6, max: 8 },
-  'All-Rounder': { min: 3, ideal: 5, max: 7 },
+  Batter: { min: 5, ideal: 6, max: 7 },
+  Bowler: { min: 5, ideal: 6, max: 7 },
+  'All-Rounder': { min: 3, ideal: 5, max: 6 },
   Wicketkeeper: { min: 2, ideal: 3, max: 4 },
 };
 
@@ -103,10 +103,40 @@ export function estimateAiMaxValuationLakhs(params: {
   const currentRoleCount = roleCounts[player.primaryRole] ?? 0;
   const quota = TARGET_ROLE_QUOTAS[player.primaryRole];
 
-  // If role is already over-saturated and we still have plenty of slots left, pass
-  if (currentRoleCount >= quota.max && team.squadCount >= limits.minPlayers - 2) {
+  let missingMinOtherRoles = 0;
+  for (const role of ['Batter', 'Bowler', 'All-Rounder', 'Wicketkeeper'] as const) {
+    if (role === player.primaryRole) continue;
+    missingMinOtherRoles += Math.max(0, TARGET_ROLE_QUOTAS[role].min - (roleCounts[role] ?? 0));
+  }
+
+  const remainingSlotsMax = limits.maxPlayers - team.squadCount;
+  const emergencyLowPool =
+    team.squadCount < limits.minPlayers &&
+    remainingPool.length <= (limits.minPlayers - team.squadCount) * 2;
+
+  // Hard role-balance caps: never hoard one role past max, and always preserve slots for missing roles
+  if (currentRoleCount >= quota.max && !emergencyLowPool) {
     return 0;
   }
+  if (currentRoleCount >= quota.min && remainingSlotsMax - 1 < missingMinOtherRoles && !emergencyLowPool) {
+    return 0;
+  }
+  if (
+    currentRoleCount >= quota.ideal &&
+    missingMinOtherRoles >= 2 &&
+    !player.isMarquee &&
+    !emergencyLowPool
+  ) {
+    return 0;
+  }
+
+  // Reserve reasonable budget for missing mandatory roles so teams stay balanced across the auction
+  const extraReserveForMissingRoles =
+    missingMinOtherRoles > 0 && currentRoleCount >= quota.min ? missingMinOtherRoles * 100 : 0;
+  const effectiveMaxSpend =
+    team.remainingPurseLakhs > player.basePriceLakhs + extraReserveForMissingRoles
+      ? Math.min(safeBudget, team.remainingPurseLakhs - extraReserveForMissingRoles)
+      : safeBudget;
 
   // Count remaining available players in same role for scarcity check
   const remainingSameRole = remainingPool.filter(
@@ -137,14 +167,16 @@ export function estimateAiMaxValuationLakhs(params: {
 
   // 2. Role need multiplier
   let roleNeedMultiplier = 1.0;
-  if (currentRoleCount < quota.min) {
+  if (currentRoleCount === 0) {
+    roleNeedMultiplier = 1.4;
+  } else if (currentRoleCount < quota.min) {
     roleNeedMultiplier = 1.25;
   } else if (currentRoleCount < quota.ideal) {
-    roleNeedMultiplier = 1.05;
+    roleNeedMultiplier = 0.9;
   } else if (currentRoleCount < quota.max) {
-    roleNeedMultiplier = 0.72;
+    roleNeedMultiplier = 0.55;
   } else {
-    roleNeedMultiplier = 0.45;
+    roleNeedMultiplier = 0.35;
   }
 
   // Scarcity boost when few comparable players remain and team still needs this role
@@ -202,7 +234,7 @@ export function estimateAiMaxValuationLakhs(params: {
 
   const jitter = 0.85 + u * 0.3;
   const rawMax = tierAnchorLakhs * roleNeedMultiplier * personalityFactor * pacingScale * jitter;
-  const bounded = Math.min(safeBudget, roundToBidStep(rawMax));
+  const bounded = Math.min(effectiveMaxSpend, roundToBidStep(rawMax));
 
   // Must at least cover base price to enter
   if (bounded < player.basePriceLakhs) return 0;
@@ -560,6 +592,7 @@ export function pickBestAiEarlyEndPlayer(params: {
 
   const roleCounts = countRoles(team);
   const minReservePerSlot = 20;
+  const remainingSlotsMax = limits.maxPlayers - team.squadCount;
 
   let candidates: Array<{ player: RoomPlayerDTO; score: number }> = [];
 
@@ -576,14 +609,25 @@ export function pickBestAiEarlyEndPlayer(params: {
       continue;
     }
 
+    let missingOtherRoles = 0;
+    for (const role of ['Batter', 'Bowler', 'All-Rounder', 'Wicketkeeper'] as const) {
+      if (role === p.primaryRole) continue;
+      missingOtherRoles += Math.max(0, TARGET_ROLE_QUOTAS[role].min - (roleCounts[role] ?? 0));
+    }
+
     let score = 0;
 
-    // 1. Role need priority
+    // 1. Strong role balance priority
     const rc = roleCounts[p.primaryRole] ?? 0;
     const quota = TARGET_ROLE_QUOTAS[p.primaryRole];
-    if (rc < quota.min) score += 45;
-    else if (rc < quota.ideal) score += 20;
-    else if (rc >= quota.max) score -= 25;
+    if (rc === 0) score += 130;
+    else if (rc < quota.min) score += 90;
+    else if (rc < quota.ideal) score += 30;
+    else if (rc >= quota.max) score -= 140;
+
+    if (rc >= quota.min && remainingSlotsMax - 1 < missingOtherRoles) {
+      score -= 180;
+    }
 
     // 2. Nationality allocation: if Indian players are scarce & team has overseas room, pick overseas!
     if (p.isOverseas && ovSlotsLeft > 0 && indianScarce) {

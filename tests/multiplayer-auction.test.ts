@@ -483,4 +483,50 @@ describe('Multiplayer Auction Engine & Persistence (PostgreSQL Integration)', ()
       }
     }
   });
+
+  it('ignores stale skip requests with old expectedLotIndex so subsequent lots are never skipped accidentally', async () => {
+    const host = await createRoom({
+      displayName: 'Host',
+      seasonYear: 2025,
+      format: 'MEGA',
+      bidTimerSeconds: 5,
+    });
+    const myTeam = host.snapshot.teams[0];
+    await claimFranchise({
+      roomCode: host.roomCode,
+      participantId: host.snapshot.me.participantId,
+      teamId: myTeam.id,
+    });
+    await startAuction({
+      roomCode: host.roomCode,
+      participantId: host.snapshot.me.participantId,
+    });
+    const active = await adminProceedToBidding({
+      roomCode: host.roomCode,
+      participantId: host.snapshot.me.participantId,
+    });
+
+    const firstLotIdx = active.room.currentLotIndex;
+    expect(firstLotIdx).toBe(1);
+
+    // Skip Lot #1 cleanly
+    const afterFirstSkip = await skipLot({
+      roomCode: host.roomCode,
+      participantId: host.snapshot.me.participantId,
+      expectedLotIndex: firstLotIdx,
+    });
+    const nextIdx = afterFirstSkip.snapshot.room.currentLotIndex;
+    expect(nextIdx).toBeGreaterThanOrEqual(1);
+
+    // Even if in RTM or already on Lot #2, sending expectedLotIndex = 1 again must NEVER skip Lot #2!
+    if (afterFirstSkip.snapshot.room.auctionPhase === 'BIDDING' && nextIdx > firstLotIdx) {
+      const stale = await skipLot({
+        roomCode: host.roomCode,
+        participantId: host.snapshot.me.participantId,
+        expectedLotIndex: firstLotIdx,
+      });
+      expect(stale.snapshot.room.currentLotIndex).toBe(nextIdx);
+      expect(stale.message).toMatch(/already advanced/i);
+    }
+  });
 });

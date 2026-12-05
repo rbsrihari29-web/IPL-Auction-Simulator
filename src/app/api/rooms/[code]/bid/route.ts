@@ -20,6 +20,8 @@ export async function POST(
     const body = (await request.json()) as {
       idempotencyKey?: string;
       expectedLotVersion?: number;
+      expectedPoolEntryId?: string;
+      expectedCurrentBidLakhs?: number | null;
     };
 
     const result = await placeBid({
@@ -28,6 +30,12 @@ export async function POST(
       idempotencyKey: body.idempotencyKey,
       expectedLotVersion:
         typeof body.expectedLotVersion === 'number' ? body.expectedLotVersion : undefined,
+      expectedPoolEntryId:
+        typeof body.expectedPoolEntryId === 'string' ? body.expectedPoolEntryId : undefined,
+      expectedCurrentBidLakhs:
+        body.expectedCurrentBidLakhs === null || typeof body.expectedCurrentBidLakhs === 'number'
+          ? body.expectedCurrentBidLakhs
+          : undefined,
     });
     return NextResponse.json(result);
   } catch (err) {

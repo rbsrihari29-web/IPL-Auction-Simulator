@@ -96,5 +96,17 @@ describe('Historical IPL Data (2008–2026)', () => {
     );
     expect(dhoni2026?.contractSalaryLakhs).toBe(400);
     expect(dhoni2026?.isCapped).toBe(false);
+
+    const byId = new Map(dataset.players.map((p) => [p.id, p]));
+    expect(byId.get('shahbaz-ahmed')?.primaryRole).toBe('All-Rounder');
+    expect(byId.has('shahbaz-ahamad')).toBe(false);
+    expect(byId.get('nitish-kumar-reddy')?.primaryRole).toBe('All-Rounder');
+    expect(byId.get('mahesh-pithiya')?.primaryRole).toBe('Bowler');
+    expect(byId.get('sarfaraz-khan')?.primaryRole).toBe('Batter');
+    expect(byId.get('jake-fraser-mcgurk')?.primaryRole).toBe('Batter');
+    expect(byId.get('jake-fraser-mcgurk')?.nationality).toBe('Australia');
+    expect(byId.get('jofra-archer')?.primaryRole).toBe('Bowler');
+    expect(byId.get('taskin-ahmed')?.nationality).toBe('Bangladesh');
+    expect(byId.get('taskin-ahmed')?.isOverseas).toBe(true);
   });
 });

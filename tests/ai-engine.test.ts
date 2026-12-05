@@ -183,4 +183,63 @@ describe('Strategic AI Franchise Engine', () => {
       expect(sold.finalPriceLakhs).toBeLessThanOrEqual(12000);
     }
   });
+
+  it('prevents AI from hoarding bowlers when squad lacks batters and wicketkeepers', () => {
+    const bowlerSquad = Array.from({ length: 7 }, (_, i) => ({
+      id: `b-${i}`,
+      playerId: `b-${i}`,
+      fullName: `Bowler ${i}`,
+      nationality: 'India',
+      isOverseas: false,
+      primaryRole: 'Bowler' as const,
+      isCapped: true,
+      priceLakhs: 200,
+      acquiredVia: 'AUCTION' as const,
+    }));
+
+    const bowlerHeavyTeam = makeTeam({
+      id: 't-heavy',
+      squadCount: 7,
+      remainingPurseLakhs: 9000,
+      squad: bowlerSquad,
+    });
+
+    const anotherBowler = makePlayer({
+      id: 'lot-bowl-8',
+      playerId: 'bowl-8',
+      fullName: 'Eighth Bowler',
+      primaryRole: 'Bowler',
+      basePriceLakhs: 50,
+    });
+
+    const maxForEighthBowler = estimateAiMaxValuationLakhs({
+      roomId: 'r-balance',
+      team: bowlerHeavyTeam,
+      player: anotherBowler,
+      remainingPool: Array.from({ length: 40 }, (_, i) =>
+        makePlayer({ id: `pool-${i}`, playerId: `pool-${i}`, status: 'AVAILABLE' })
+      ),
+      format: 'MEGA',
+    });
+    expect(maxForEighthBowler).toBe(0);
+
+    const neededBatter = makePlayer({
+      id: 'lot-bat-1',
+      playerId: 'bat-1',
+      fullName: 'First Batter',
+      primaryRole: 'Batter',
+      basePriceLakhs: 100,
+    });
+
+    const maxForNeededBatter = estimateAiMaxValuationLakhs({
+      roomId: 'r-balance',
+      team: bowlerHeavyTeam,
+      player: neededBatter,
+      remainingPool: Array.from({ length: 40 }, (_, i) =>
+        makePlayer({ id: `pool-${i}`, playerId: `pool-${i}`, status: 'AVAILABLE' })
+      ),
+      format: 'MEGA',
+    });
+    expect(maxForNeededBatter).toBeGreaterThanOrEqual(100);
+  });
 });

@@ -116,13 +116,17 @@ export function AuctionRoomView({
   connectionState,
   onSnapshot,
   onBanner,
+  onMutationStart,
+  onMutationEnd,
 }: {
   snapshot: RoomSnapshot;
   clockOffsetMs: number;
   statusBanner: string | null;
   connectionState: 'connected' | 'reconnecting';
-  onSnapshot: (s: RoomSnapshot) => void;
+  onSnapshot: (s: RoomSnapshot, timing?: { reqStartMs: number; reqEndMs: number }) => void;
   onBanner: (msg: string) => void;
+  onMutationStart?: () => void;
+  onMutationEnd?: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -228,9 +232,11 @@ export function AuctionRoomView({
 
   async function handleBid() {
     unlockAudioContext();
-    if (!myBidEligibility.ok || busy) return;
+    if (!myBidEligibility.ok || busy || !currentPlayer) return;
     setError(null);
     setBusy(true);
+    onMutationStart?.();
+    const reqStartMs = Date.now();
     try {
       const idempotencyKey = `${me.participantId}-${room.currentLotIndex}-${room.lotVersion}-${Date.now()}`;
       const res = await fetch(`/api/rooms/${room.roomCode}/bid`, {
@@ -239,15 +245,18 @@ export function AuctionRoomView({
         body: JSON.stringify({
           idempotencyKey,
           expectedLotVersion: room.lotVersion,
+          expectedPoolEntryId: currentPlayer.poolEntryId,
+          expectedCurrentBidLakhs: room.currentBidLakhs,
         }),
       });
       const data = await res.json();
       if (!res.ok) setError(data.error ?? 'Bid rejected.');
       else {
-        onSnapshot(data.snapshot);
+        onSnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
         if (data.message) onBanner(data.message);
       }
     } finally {
+      onMutationEnd?.();
       setBusy(false);
     }
   }
@@ -257,17 +266,25 @@ export function AuctionRoomView({
     if (busy || iAmHighestBidder || iHaveSkipped || room.isPaused || room.auctionPhase !== 'BIDDING') return;
     setError(null);
     setBusy(true);
+    onMutationStart?.();
+    const reqStartMs = Date.now();
     try {
       const res = await fetch(`/api/rooms/${room.roomCode}/skip`, {
         method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          expectedLotIndex: room.currentLotIndex,
+          expectedLotVersion: room.lotVersion,
+        }),
       });
       const data = await res.json();
       if (!res.ok) setError(data.error ?? 'Could not skip.');
       else {
-        onSnapshot(data.snapshot);
+        onSnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
         if (data.message) onBanner(data.message);
       }
     } finally {
+      onMutationEnd?.();
       setBusy(false);
     }
   }
@@ -874,6 +891,12 @@ export function AuctionRoomView({
 
                     {room.auctionPhase === 'RTM_FINAL_MATCH' && (
                       <div>
+                        <p className="mb-1 text-xs text-slate-300">
+                          {(room.rtmCounterBidLakhs ?? room.currentBidLakhs ?? 0) >
+                          (room.currentBidLakhs ?? 0)
+                            ? `${highestBidderTeam?.displayName} raised counter-bid from ${formatLakhs(room.currentBidLakhs)} to ${formatLakhs(room.rtmCounterBidLakhs)}.`
+                            : `${highestBidderTeam?.displayName} kept the bid at ${formatLakhs(room.currentBidLakhs)} (no raise).`}
+                        </p>
                         <p className="text-sm font-medium text-white">
                           Final RTM Match: Does {rtmEligibleTeam?.displayName} want to match{' '}
                           <span className="font-mono font-bold text-amber-300">

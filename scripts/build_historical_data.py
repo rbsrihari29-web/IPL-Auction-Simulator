@@ -263,6 +263,17 @@ PLAYER_NAME_ALIASES = {
     "donavon ferreira": "Donovan Ferreira",
     "donovan ferreira": "Donovan Ferreira",
     "kunal rathore": "Kunal Singh Rathore",
+    "shahbaz ahamad": "Shahbaz Ahmed",
+    "syed khaleel ahmed": "Khaleel Ahmed",
+    "philip salt": "Phil Salt",
+    "joshua philippe": "Josh Philippe",
+    "kona srikar bharat": "K. S. Bharat",
+    "upendra singh yadav": "Upendra Yadav",
+    "carlos brath15000000e": "Carlos Brathwaite",
+    "mark adnair": "Mark Adair",
+    "pathum nissaanka": "Pathum Nissanka",
+    "shamrah brooks": "Shamarh Brooks",
+    "jon russ jaggesar": "Jon-Russ Jaggesar",
     "kunal singh rathore": "Kunal Singh Rathore",
     "mujeeb rahman": "Mujeeb Ur Rahman",
     "mujeeb ur rahman": "Mujeeb Ur Rahman",
@@ -461,6 +472,107 @@ KNOWN_SINGLE_ERA_COUNTRIES = {
     "marlon-samuels": ("West Indies", "All-Rounder"),
     "misbah-ul-haq": ("Pakistan", "Batter"),
     "hashim-amla": ("South Africa", "Batter"),
+    "taskin-ahmed": ("Bangladesh", "Bowler"),
+    "shoriful-islam": ("Bangladesh", "Bowler"),
+    "marnus-labuschagne": ("Australia", "Batter"),
+    "usman-khawaja": ("Australia", "Batter"),
+    "kusal-perera": ("Sri Lanka", "Wicketkeeper"),
+    "niroshan-dickwella": ("Sri Lanka", "Wicketkeeper"),
+    "josh-philippe": ("Australia", "Wicketkeeper"),
+    "andre-fletcher": ("West Indies", "Wicketkeeper"),
+    "ben-mcdermott": ("Australia", "Wicketkeeper"),
+    "jayden-seales": ("West Indies", "Bowler"),
+    "roston-chase": ("West Indies", "All-Rounder"),
+    "paul-stirling": ("Ireland", "All-Rounder"),
+    "qais-ahmad": ("Afghanistan", "Bowler"),
+    "waqar-salamkheil": ("Afghanistan", "Bowler"),
+    "zahir-khan": ("Afghanistan", "Bowler"),
+    "hazratullah-zazai": ("Afghanistan", "Batter"),
+    "saqib-mahmood": ("England", "Bowler"),
+    "laurie-evans": ("England", "Batter"),
+    "hayden-kerr": ("Australia", "All-Rounder"),
+    "kennar-lewis": ("West Indies", "Wicketkeeper"),
+    "jacob-lintott": ("England", "Bowler"),
+    "tanveer-sangha": ("Australia", "Bowler"),
+    "avishka-fernando": ("Sri Lanka", "Batter"),
+    "pathum-nissanka": ("Sri Lanka", "Batter"),
+    "shamarh-brooks": ("West Indies", "Batter"),
+    "zubayr-hamza": ("South Africa", "Batter"),
+    "kurtis-patterson": ("Australia", "Batter"),
+    "hashmatullah-shahidi": ("Afghanistan", "Batter"),
+    "gulbadin-naib": ("Afghanistan", "All-Rounder"),
+    "neil-wagner": ("New Zealand", "Bowler"),
+    "alex-ross": ("Australia", "Batter"),
+    "adithya-ashok": ("New Zealand", "Bowler"),
+    "curtis-campher": ("Ireland", "All-Rounder"),
+    "craig-overton": ("England", "All-Rounder"),
+    "samit-patel": ("England", "All-Rounder"),
+    "darcy-short": ("Australia", "All-Rounder"),
+    "jack-wildermuth": ("Australia", "All-Rounder"),
+    "hamish-bennett": ("New Zealand", "Bowler"),
+    "daryn-dupavillon": ("South Africa", "Bowler"),
+    "hamid-hassan": ("Afghanistan", "Bowler"),
+    "joel-paris": ("Australia", "Bowler"),
+    "blair-tickner": ("New Zealand", "Bowler"),
+    "jake-weatherald": ("Australia", "Batter"),
+    "matt-kelly": ("Australia", "Bowler"),
+    "mark-adair": ("Ireland", "All-Rounder"),
+    "hilton-cartwright": ("Australia", "All-Rounder"),
+    "gareth-delany": ("Ireland", "All-Rounder"),
+    "danushka-gunatilaka": ("Sri Lanka", "Batter"),
+    "anaru-kitchen": ("New Zealand", "All-Rounder"),
+    "dhananjaya-lakshan": ("Sri Lanka", "All-Rounder"),
+    "andile-phehlukwayo": ("South Africa", "All-Rounder"),
+    "seekkuge-prasanna": ("Sri Lanka", "All-Rounder"),
+    "raymon-reifer": ("West Indies", "All-Rounder"),
+    "migael-pretorius": ("South Africa", "All-Rounder"),
+    "ruben-trumpelmann": ("Namibia", "Bowler"),
+    "brad-wheal": ("Scotland", "Bowler"),
+    "nathan-mcandrew": ("Australia", "Bowler"),
+    "ali-khan": ("USA", "Bowler"),
+    "lewis-gregory": ("England", "All-Rounder"),
+    "cam-fletcher": ("New Zealand", "Wicketkeeper"),
+    "janneman-malan": ("South Africa", "Batter"),
+    "todd-astle": ("New Zealand", "Bowler"),
+    "akila-dhananjaya": ("Sri Lanka", "Bowler"),
+    "hayden-walsh": ("West Indies", "Bowler"),
+    "jon-russ-jaggesar": ("West Indies", "Bowler"),
+    "jofra-archer": ("England", "Bowler"),
+    "ben-duckett": ("England", "Batter"),
+    "josh-inglis": ("Australia", "Wicketkeeper"),
+    "jake-fraser-mcgurk": ("Australia", "Batter"),
+    "william-salzmann": ("Australia", "All-Rounder"),
+}
+
+# Verified role corrections where raw Wikipedia/CSV tables misclassified well-known players
+KNOWN_ROLE_OVERRIDES = {
+    "shahbaz-ahmed": "All-Rounder",
+    "nitish-kumar-reddy": "All-Rounder",
+    "mahesh-pithiya": "Bowler",
+    "bhagmender-lather": "All-Rounder",
+    "darshan-misal": "All-Rounder",
+    "william-salzmann": "All-Rounder",
+    "sarfaraz-khan": "Batter",
+    "jake-fraser-mcgurk": "Batter",
+    "jofra-archer": "Bowler",
+    "shivam-mavi": "Bowler",
+    "vignesh-puthur": "Bowler",
+    "akeal-hosein": "Bowler",
+    "harshal-patel": "Bowler",
+    "kyle-jamieson": "Bowler",
+    "ben-duckett": "Batter",
+}
+
+KNOWN_BOWLER_STYLE_OVERRIDES = {
+    "shahbaz-ahmed": "Spin",
+    "mahesh-pithiya": "Spin",
+    "vignesh-puthur": "Spin",
+    "akeal-hosein": "Spin",
+    "jofra-archer": "Fast",
+    "shivam-mavi": "Fast",
+    "harshal-patel": "Fast",
+    "kyle-jamieson": "Fast",
+    "taskin-ahmed": "Fast",
 }
 
 # Indian international players active before 2014 (so 2008-2013 signings/squads are accurately marked Capped)
@@ -688,13 +800,24 @@ def normalize_country(raw: str) -> Tuple[str, bool]:
 
 def normalize_role(raw: str, set_name: str = "") -> str:
     combined = f"{raw} {set_name}".lower()
-    if "wicket" in combined or "wk" in combined or "keeper" in combined:
+    if "wicket" in combined or "keeper" in combined or re.search(r"\bu?wk\d*\b", combined):
         return "Wicketkeeper"
-    if "all-round" in combined or "all round" in combined or "allround" in combined or "al1" in combined or "al2" in combined or "ual" in combined:
+    if (
+        "all-round" in combined
+        or "all round" in combined
+        or "allround" in combined
+        or re.search(r"\bu?al\d*\b", combined)
+    ):
         return "All-Rounder"
-    if "bowl" in combined or "pacer" in combined or "spin" in combined or "fast" in combined or "fa1" in combined or "sp1" in combined or "ufa" in combined or "usp" in combined:
+    if (
+        "bowl" in combined
+        or "pacer" in combined
+        or "spin" in combined
+        or "fast" in combined
+        or re.search(r"\bu?(?:fa|sp)\d*\b", combined)
+    ):
         return "Bowler"
-    if "bat" in combined or "ba1" in combined or "ba2" in combined or "uba" in combined:
+    if "bat" in combined or re.search(r"\bu?ba\d*\b", combined):
         return "Batter"
     return "Batter"
 
@@ -970,11 +1093,13 @@ def build_dataset() -> Dict[str, Any]:
             return ""
         if pid in KNOWN_SINGLE_ERA_COUNTRIES:
             known_nat, known_role = KNOWN_SINGLE_ERA_COUNTRIES[pid]
-            if not nationality or nationality == "India":
+            if not nationality or nationality in ("India", "Overseas", "Barbados"):
                 nationality = known_nat
                 is_overseas = known_nat != "India"
             if not role or role == "Batter":
                 role = known_role
+        if pid in KNOWN_ROLE_OVERRIDES:
+            role = KNOWN_ROLE_OVERRIDES[pid]
         if pid not in players_registry:
             nat = nationality or "India"
             ovs = is_overseas if is_overseas is not None else (nat != "India")
@@ -987,10 +1112,12 @@ def build_dataset() -> Dict[str, Any]:
             }
         else:
             existing = players_registry[pid]
-            if nationality and existing["nationality"] == "India" and nationality != "India":
+            if nationality and existing["nationality"] in ("India", "Overseas", "Barbados") and nationality not in ("India", "Overseas", "Barbados"):
                 existing["nationality"] = nationality
                 existing["isOverseas"] = True
-            if role and existing["primaryRole"] == "Batter" and role != "Batter":
+            if pid in KNOWN_ROLE_OVERRIDES:
+                existing["primaryRole"] = KNOWN_ROLE_OVERRIDES[pid]
+            elif role and existing["primaryRole"] == "Batter" and role != "Batter":
                 existing["primaryRole"] = role
         return pid
 
@@ -1619,7 +1746,7 @@ def build_dataset() -> Dict[str, Any]:
         pid = entry["playerId"]
         role = players_registry[pid]["primaryRole"]
         is_cap = entry["isCapped"]
-        b_style = known_bowler_style.get(pid)
+        b_style = KNOWN_BOWLER_STYLE_OVERRIDES.get(pid) or known_bowler_style.get(pid)
         if not b_style and role == "Bowler":
             if "spin" in raw_low or re.search(r"\b(u?sp\d*)\b", raw_low):
                 b_style = "Spin"
