@@ -1,3 +1,4 @@
+import { after } from 'next/server';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 type Listener = (payload: string) => void;
@@ -91,19 +92,26 @@ export async function broadcastRoomUpdate(
     }
   }
 
-  // Production Supabase Realtime Broadcast
+  // Production Supabase Realtime Broadcast — schedule via Next.js after() so mutations return immediately
   const supabase = getSupabaseAdmin();
   if (supabase) {
+    const sendBroadcast = async () => {
+      try {
+        const channel = supabase.channel(`room:${code}`);
+        await channel.send({
+          type: 'broadcast',
+          event: 'room_update',
+          payload: { ...event, serverNowMs: Date.now() },
+        });
+        await supabase.removeChannel(channel);
+      } catch {
+        // Clients also reconcile via periodic heartbeat/snapshot fetch
+      }
+    };
     try {
-      const channel = supabase.channel(`room:${code}`);
-      await channel.send({
-        type: 'broadcast',
-        event: 'room_update',
-        payload: { ...event, serverNowMs: Date.now() },
-      });
-      await supabase.removeChannel(channel);
+      after(sendBroadcast);
     } catch {
-      // Clients also reconcile via periodic heartbeat/snapshot fetch
+      void sendBroadcast();
     }
   }
 }

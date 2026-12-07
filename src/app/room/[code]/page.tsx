@@ -30,18 +30,26 @@ export default function RoomPage({
   const lastTickAttemptAtRef = useRef<number>(0);
   const lastAiTriggeredVersionRef = useRef<number>(0);
   const humanActionInFlightRef = useRef<boolean>(false);
+  const lastHumanActionAtRef = useRef<number>(0);
   const aiStepTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const aiStepAbortRef = useRef<AbortController | null>(null);
 
   const handleHumanMutationStart = useCallback(() => {
     humanActionInFlightRef.current = true;
+    lastHumanActionAtRef.current = Date.now();
     if (aiStepTimerRef.current) {
       clearTimeout(aiStepTimerRef.current);
       aiStepTimerRef.current = null;
+    }
+    if (aiStepAbortRef.current) {
+      aiStepAbortRef.current.abort();
+      aiStepAbortRef.current = null;
     }
   }, []);
 
   const handleHumanMutationEnd = useCallback(() => {
     humanActionInFlightRef.current = false;
+    lastHumanActionAtRef.current = Date.now();
   }, []);
 
   useEffect(() => {
@@ -113,7 +121,8 @@ export default function RoomPage({
     if (!roomCode) return;
 
     let cleanupSupabase: (() => void) | undefined;
-    let supabaseActive = false;
+    let supabaseConfigured = false;
+    let supabaseSubscribed = false;
     const rawSbUrl = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim().replace(/^["'](.*)["']$/, '$1').trim();
     const rawSbKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY?.trim().replace(/^["'](.*)["']$/, '$1').trim();
     if (rawSbUrl && rawSbKey) {
@@ -132,11 +141,13 @@ export default function RoomPage({
               if (payload?.message) setStatusBanner(payload.message);
               void fetchLatestSnapshot();
             })
-            .subscribe();
+            .subscribe((status) => {
+              supabaseSubscribed = status === 'SUBSCRIBED';
+            });
           cleanupSupabase = () => {
             void client.removeChannel(channel);
           };
-          supabaseActive = true;
+          supabaseConfigured = true;
         } else {
           console.warn('Ignoring invalid NEXT_PUBLIC_SUPABASE_URL protocol:', parsed.protocol);
         }
@@ -145,9 +156,9 @@ export default function RoomPage({
       }
     }
 
-    // Only keep an EventSource SSE stream open when Supabase Realtime isn't active
+    // Only keep an EventSource SSE stream open when Supabase Realtime isn't configured
     let es: EventSource | null = null;
-    if (!supabaseActive) {
+    if (!supabaseConfigured) {
       es = new EventSource(`/api/rooms/${roomCode}/events`);
       es.onopen = () => setConnectionState('connected');
       es.onmessage = (evt) => {
@@ -174,16 +185,17 @@ export default function RoomPage({
       // Do not flash 'reconnecting' on normal serverless SSE recycles; fetchLatestSnapshot owns connectionState
     }
 
-    // Periodic heartbeat + state reconciliation (handles disconnects & serverless instances cleanly)
-    const pollIntervalMs = supabaseActive ? 8_000 : 2_000;
+    // Periodic heartbeat + fast reconciliation so updates stay responsive across serverless instances
     let tickCount = 0;
     const hb = setInterval(() => {
       tickCount++;
-      if (supabaseActive || tickCount % 5 === 0) {
+      if (!supabaseSubscribed || tickCount % 2 === 0) {
+        void fetchLatestSnapshot();
+      }
+      if (tickCount % 5 === 0) {
         void fetch(`/api/rooms/${roomCode}/heartbeat`, { method: 'POST' }).catch(() => {});
       }
-      void fetchLatestSnapshot();
-    }, pollIntervalMs);
+    }, 1_500);
 
     return () => {
       es?.close();
@@ -198,11 +210,6 @@ export default function RoomPage({
   const roomLotVersion = snapshot?.room.lotVersion;
   const roomExpiresAtMs = snapshot?.room.phaseExpiresAtMs;
   const roomBidTimerSec = snapshot?.room.bidTimerSeconds ?? 10;
-  const highestBidderTeamId = snapshot?.room.currentBidderTeamId ?? null;
-  const highestBidderIsAi = Boolean(
-    highestBidderTeamId &&
-      snapshot?.teams.find((t) => t.id === highestBidderTeamId)?.isAi
-  );
 
   // Idempotent server-authoritative expiry check (does NOT trigger React re-renders every tick)
   useEffect(() => {
@@ -249,9 +256,18 @@ export default function RoomPage({
     return () => clearInterval(id);
   }, [roomStatus, roomIsPaused, roomExpiresAtMs, roomLotVersion, roomPhase, roomCode, applySnapshot]);
 
+  // Elect one connected client (Admin if online, else first connected participant) to drive AI steps
+  const aiDriverId = snapshot
+    ? snapshot.participants.find((p) => p.isAdmin && p.isConnected)?.id ??
+      snapshot.participants.find((p) => p.isConnected)?.id ??
+      snapshot.me.participantId
+    : null;
+  const isAiDriver = Boolean(snapshot && aiDriverId === snapshot.me.participantId);
+
   // Trigger server-authoritative AI step cleanly during active bidding
   useEffect(() => {
     if (
+      !isAiDriver ||
       roomStatus !== 'ACTIVE' ||
       roomIsPaused ||
       roomPhase !== 'BIDDING' ||
@@ -262,11 +278,9 @@ export default function RoomPage({
     if (lastAiTriggeredVersionRef.current === roomLotVersion) return;
 
     const targetVersion = roomLotVersion;
-    const delayMs = highestBidderIsAi
-      ? 200
-      : roomBidTimerSec <= 5
-        ? 550
-        : 750;
+    const baseDelayMs = roomBidTimerSec <= 5 ? 750 : 1050;
+    const msSinceHumanAction = Date.now() - lastHumanActionAtRef.current;
+    const delayMs = Math.max(baseDelayMs, msSinceHumanAction < 1200 ? 1200 - msSinceHumanAction : 0);
 
     if (aiStepTimerRef.current) {
       clearTimeout(aiStepTimerRef.current);
@@ -276,12 +290,16 @@ export default function RoomPage({
       if (humanActionInFlightRef.current) return;
       if (lastAiTriggeredVersionRef.current === targetVersion) return;
       lastAiTriggeredVersionRef.current = targetVersion;
+
+      const controller = new AbortController();
+      aiStepAbortRef.current = controller;
       const reqStartMs = Date.now();
 
       fetch(`/api/rooms/${roomCode}/ai-step`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ expectedLotVersion: targetVersion }),
+        signal: controller.signal,
       })
         .then((r) => r.json())
         .then((data) => {
@@ -291,9 +309,14 @@ export default function RoomPage({
           }
         })
         .catch(() => {
-          // Allow retry if network call failed
+          // Allow retry if network call failed or was aborted for a human bid
           if (lastAiTriggeredVersionRef.current === targetVersion) {
             lastAiTriggeredVersionRef.current = 0;
+          }
+        })
+        .finally(() => {
+          if (aiStepAbortRef.current === controller) {
+            aiStepAbortRef.current = null;
           }
         });
     }, delayMs);
@@ -306,12 +329,12 @@ export default function RoomPage({
       }
     };
   }, [
+    isAiDriver,
     roomStatus,
     roomIsPaused,
     roomPhase,
     roomLotVersion,
     roomBidTimerSec,
-    highestBidderIsAi,
     roomCode,
     applySnapshot,
   ]);

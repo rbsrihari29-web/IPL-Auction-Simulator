@@ -1659,7 +1659,7 @@ export async function placeBid(params: {
     }
 
     const expiresMs = toMs(room.phase_expires_at);
-    if (expiresMs !== null && dbNowMs > expiresMs + 500) {
+    if (expiresMs !== null && dbNowMs > expiresMs + 800) {
       throw new AuctionServiceError('Bid timer has already expired for this lot.', 409);
     }
 
@@ -1712,7 +1712,12 @@ export async function placeBid(params: {
       [room.id, room.current_lot_index, team.id]
     );
 
-    await client.query(
+    const updRes = await client.query<{
+      lot_version: number;
+      started_ms: number | string;
+      expires_ms: number | string;
+      db_now_ms: number | string;
+    }>(
       `UPDATE rooms
        SET current_bid_lakhs = $1,
            current_bidder_team_id = $2,
@@ -1720,23 +1725,50 @@ export async function placeBid(params: {
            phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
            lot_version = lot_version + 1,
            last_activity_at = NOW()
-       WHERE id = $4`,
+       WHERE id = $4
+       RETURNING
+         lot_version,
+         (EXTRACT(EPOCH FROM phase_started_at) * 1000)::double precision AS started_ms,
+         (EXTRACT(EPOCH FROM phase_expires_at) * 1000)::double precision AS expires_ms,
+         (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms`,
       [nextBid, team.id, room.bid_timer_seconds, room.id]
     );
 
-    const snapshot = await anchorFreshTimerOnSnapshotTx(
-      client,
-      await buildRoomSnapshotTx(client, room.id, params.participantId)
-    );
-    return { snapshot, message: `${team.short_code} bid placed.` };
+    return {
+      updated: updRes.rows[0],
+      nextBid,
+      basePriceLakhs: lot.base_price_lakhs,
+      format: room.format,
+      teamId: team.id,
+      teamCode: team.short_code,
+      snapshot: null as RoomSnapshot | null,
+      message: `${team.short_code} bid placed.`,
+    };
   });
+
+  // Load full snapshot cleanly in parallel AFTER releasing the row lock
+  const snapshot =
+    res.snapshot ?? (await getRoomSnapshot(code, params.participantId));
+  if (res.updated) {
+    snapshot.room.currentBidLakhs = res.nextBid;
+    snapshot.room.currentBidderTeamId = res.teamId;
+    snapshot.room.nextLegalBidLakhs = getNextLegalBidLakhs(
+      res.nextBid,
+      res.basePriceLakhs,
+      res.format
+    );
+    snapshot.room.lotVersion = Math.max(snapshot.room.lotVersion, res.updated.lot_version);
+    snapshot.room.phaseStartedAtMs = Number(res.updated.started_ms);
+    snapshot.room.phaseExpiresAtMs = Number(res.updated.expires_ms);
+    snapshot.serverNowMs = Number(res.updated.db_now_ms);
+  }
 
   await broadcastRoomUpdate(code, {
     type: 'BID_PLACED',
-    lotVersion: res.snapshot.room.lotVersion,
+    lotVersion: snapshot.room.lotVersion,
     message: res.message,
   });
-  return res;
+  return { snapshot, message: res.message };
 }
 
 export async function skipLot(params: {
@@ -1852,95 +1884,96 @@ export async function runAiStep(params: {
   expectedLotVersion: number;
 }): Promise<{ snapshot: RoomSnapshot; acted: boolean; message?: string }> {
   const code = params.roomCode.toUpperCase();
-  const res = await runInTransaction(async (client) => {
-    const roomRes = await client.query<RoomRow>(
-      `${ROOM_SELECT_WITH_NOW} WHERE room_code = $1 FOR UPDATE`,
-      [code]
-    );
-    if (roomRes.rows.length === 0) throw new AuctionServiceError('Room not found.', 404);
-    const room = roomRes.rows[0];
-    const dbNowMs = getRoomDbNowMs(room);
 
-    if (
-      room.status !== 'ACTIVE' ||
-      room.is_paused ||
-      room.auction_phase !== 'BIDDING' ||
-      room.lot_version !== params.expectedLotVersion
-    ) {
-      return {
-        snapshot: await buildRoomSnapshotTx(client, room.id, params.participantId),
-        acted: false,
-      };
-    }
+  // Read snapshot in parallel WITHOUT holding a FOR UPDATE lock so human bids are never blocked!
+  const snap = await getRoomSnapshot(code, params.participantId);
+  if (
+    snap.room.status !== 'ACTIVE' ||
+    snap.room.isPaused ||
+    snap.room.auctionPhase !== 'BIDDING' ||
+    snap.room.lotVersion !== params.expectedLotVersion ||
+    !snap.currentPlayer
+  ) {
+    return { snapshot: snap, acted: false };
+  }
 
-    const snap = await buildRoomSnapshotTx(client, room.id, params.participantId);
-    if (!snap.currentPlayer) {
-      return { snapshot: snap, acted: false };
-    }
-
-    const skippedSet = new Set(snap.skippedTeamIds);
-    const nextAi = pickNextAiBidder({
-      roomId: room.id,
-      teams: snap.teams,
-      skippedTeamIds: skippedSet,
-      player: snap.currentPlayer,
-      remainingPool: snap.queue.filter((q) => q.status === 'AVAILABLE'),
-      currentBidLakhs: room.current_bid_lakhs,
-      currentBidderTeamId: room.current_bidder_team_id,
-      format: room.format,
-    });
-
-    if (!nextAi) {
-      return { snapshot: snap, acted: false };
-    }
-
-    const updatedRes = await client.query<{
-      lot_version: number;
-      started_ms: number | string;
-      expires_ms: number | string;
-      db_now_ms: number | string;
-    }>(
-      `UPDATE rooms
-       SET current_bid_lakhs = $1,
-           current_bidder_team_id = $2,
-           phase_started_at = clock_timestamp(),
-           phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
-           lot_version = lot_version + 1,
-           last_activity_at = NOW()
-       WHERE id = $4
-       RETURNING
-         lot_version,
-         (EXTRACT(EPOCH FROM phase_started_at) * 1000)::double precision AS started_ms,
-         (EXTRACT(EPOCH FROM phase_expires_at) * 1000)::double precision AS expires_ms,
-         (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms`,
-      [nextAi.bidLakhs, nextAi.team.id, room.bid_timer_seconds, room.id]
-    );
-
-    if (updatedRes.rows.length > 0) {
-      const u = updatedRes.rows[0];
-      snap.room.currentBidLakhs = nextAi.bidLakhs;
-      snap.room.currentBidderTeamId = nextAi.team.id;
-      snap.room.nextLegalBidLakhs = getNextLegalBidLakhs(
-        nextAi.bidLakhs,
-        snap.currentPlayer.basePriceLakhs,
-        room.format
-      );
-      snap.room.lotVersion = u.lot_version;
-      snap.room.phaseStartedAtMs = Number(u.started_ms);
-      snap.room.phaseExpiresAtMs = Number(u.expires_ms);
-      snap.serverNowMs = Number(u.db_now_ms);
-    }
-    return { snapshot: snap, acted: true, message: `${nextAi.team.shortCode} placed an AI bid.` };
+  const skippedSet = new Set(snap.skippedTeamIds);
+  const nextAi = pickNextAiBidder({
+    roomId: snap.room.id,
+    teams: snap.teams,
+    skippedTeamIds: skippedSet,
+    player: snap.currentPlayer,
+    remainingPool: snap.queue.filter((q) => q.status === 'AVAILABLE'),
+    currentBidLakhs: snap.room.currentBidLakhs,
+    currentBidderTeamId: snap.room.currentBidderTeamId,
+    format: snap.room.format,
   });
 
-  if (res.acted) {
-    await broadcastRoomUpdate(code, {
-      type: 'BID_PLACED',
-      lotVersion: res.snapshot.room.lotVersion,
-      message: res.message,
-    });
+  if (!nextAi) {
+    return { snapshot: snap, acted: false };
   }
-  return res;
+
+  // Atomic optimistic CAS write: only succeeds if lot_version is still expectedLotVersion and timer has not expired!
+  const updatedRes = await dbQuery<{
+    lot_version: number;
+    started_ms: number | string;
+    expires_ms: number | string;
+    db_now_ms: number | string;
+  }>(
+    `UPDATE rooms
+     SET current_bid_lakhs = $1,
+         current_bidder_team_id = $2,
+         phase_started_at = clock_timestamp(),
+         phase_expires_at = clock_timestamp() + ($3::int * INTERVAL '1 second'),
+         lot_version = lot_version + 1,
+         last_activity_at = NOW()
+     WHERE id = $4
+       AND status = 'ACTIVE'
+       AND is_paused = FALSE
+       AND auction_phase = 'BIDDING'
+       AND lot_version = $5
+       AND (phase_expires_at IS NULL OR phase_expires_at > clock_timestamp())
+     RETURNING
+       lot_version,
+       (EXTRACT(EPOCH FROM phase_started_at) * 1000)::double precision AS started_ms,
+       (EXTRACT(EPOCH FROM phase_expires_at) * 1000)::double precision AS expires_ms,
+       (EXTRACT(EPOCH FROM clock_timestamp()) * 1000)::double precision AS db_now_ms`,
+    [
+      nextAi.bidLakhs,
+      nextAi.team.id,
+      snap.room.bidTimerSeconds,
+      snap.room.id,
+      params.expectedLotVersion,
+    ]
+  );
+
+  if (updatedRes.rows.length === 0) {
+    // A human bid, skip, or expiry happened while we evaluated — yield cleanly!
+    const latest = await getRoomSnapshot(code, params.participantId);
+    return { snapshot: latest, acted: false };
+  }
+
+  const u = updatedRes.rows[0];
+  snap.room.currentBidLakhs = nextAi.bidLakhs;
+  snap.room.currentBidderTeamId = nextAi.team.id;
+  snap.room.nextLegalBidLakhs = getNextLegalBidLakhs(
+    nextAi.bidLakhs,
+    snap.currentPlayer.basePriceLakhs,
+    snap.room.format
+  );
+  snap.room.lotVersion = u.lot_version;
+  snap.room.phaseStartedAtMs = Number(u.started_ms);
+  snap.room.phaseExpiresAtMs = Number(u.expires_ms);
+  snap.serverNowMs = Number(u.db_now_ms);
+
+  const msg = `${nextAi.team.shortCode} placed an AI bid.`;
+  await broadcastRoomUpdate(code, {
+    type: 'BID_PLACED',
+    lotVersion: snap.room.lotVersion,
+    message: msg,
+  });
+
+  return { snapshot: snap, acted: true, message: msg };
 }
 
 export async function tickAuctionExpiry(params: {

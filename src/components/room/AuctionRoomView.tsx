@@ -179,6 +179,10 @@ export function AuctionRoomView({
   }, [queue, teams, isMuted]);
 
   useEffect(() => {
+    setError(null);
+  }, [room.lotVersion, room.currentLotIndex]);
+
+  useEffect(() => {
     if (!soldCelebration) return;
     const t = setTimeout(() => setSoldCelebration(null), 3600);
     return () => clearTimeout(t);
@@ -250,8 +254,12 @@ export function AuctionRoomView({
         }),
       });
       const data = await res.json();
-      if (!res.ok) setError(data.error ?? 'Bid rejected.');
-      else {
+      if (!res.ok) {
+        if (data.snapshot) {
+          onSnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
+        }
+        setError(data.error ?? 'Bid rejected.');
+      } else {
         onSnapshot(data.snapshot, { reqStartMs, reqEndMs: Date.now() });
         if (data.message) onBanner(data.message);
       }
